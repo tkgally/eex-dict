@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-11-29] closure | competitive to definite: eight family adjectives
+
+Run 20261129T151920Z-fhmh3t, cycle 4. `closure` source empty, so eight `family` rows (words named in word-family boxes): `competitive` (with competition; wanting to win; in business), `confusing` (with a *confusing*/*confused* learner error), `cross` (British, *angry*), `crystal-clear` (easy to understand; see-through; of sound or pictures, added after review; *crystal clear* variant), `cultural` (of a society; of the arts), `damaged` (harmed; of a person), `deadly` (causing death; very great; very effective), `definite` (fixed; real and clear; sure). Transcriptions verified, `crystal-clear` British 2/3. 26 decisions, none blocking: 21 applied, 5 rejected (four objections to the `comparative with more` code and the script-written inflection note; *deadly* meaning boring). Four NO-SENSE back-links placed by hand on `confused`, `broken`, `clear`, `sure`. Spend: US$0.23.
+
 ## [2026-11-29] review | coverage pass: most, name, natural, near
 
 Run 20261129T151048Z-fhmh3t, cycle 3. B1 coverage pass on four band-1 words (441 done). Before the panel: `natural-adj` gains a fifth sense, of parents (*her natural mother*). After it: `most-adv` loses a usage note and an adaptation note that only repeated its senses; sense 4 is now *nearly; almost*; *at most* stays in `most-det`. `name-v` gets a non-circular first definition (*decide what someone or something will be called*), a fuller core idea, and loses an adaptation note that repeated a learner error. `natural-adj` loses a doubtful claim about cats and an invented learner error; *false* is replaced by *forced* as an antonym (mirror removed from `false-adj`). `near-adj` gets a plain sense-3 definition (*almost, but not quite, the thing named*), a corrected core idea, and loses the repeated *nearby* advice. 39 decisions: 34 applied, 5 rejected. Spend: US$0.17.
