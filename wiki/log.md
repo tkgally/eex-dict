@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-11-29] build | capable to Christian: eight queue adjectives
+
+Run 20261129T064808Z-8o0gtq, cycle 3. Eight band-2 adjectives, under the cap so each could be full: `capable` (able to do; skilled), `capital` (of a letter; of a crime; British old-fashioned *excellent*), `casual` (relaxed; of clothes; not serious; of work, British and Australian, with a false-friends note), `cautious` (avoiding risk; of a judgment), `challenging` (difficult; questioning), `cheerful`, `chief` (most important; top position), `Christian` (of the religion; of a person; kind). Panel: 40 issues, 3 blocking, all applied (a misleading *casual encounter* claim; *largest* in `chief`; `Christian` sense 1 wrongly attributive only). 28 applied, 12 rejected (mostly *comparative with more*, house rule). Mirrors placed by hand in `difficult-adj` and `easy-adj` sense 1. Spend US$0.24.
+
 ## [2026-11-29] review | coverage pass: maybe, mind, minute, more
 
 Run 20261129T063702Z-8o0gtq, cycle 2. B1 coverage pass on four band-1 words. Before the panel: `maybe-adv` gains *maybe so*, and its grammar adaptation note (a repeat) is removed; `more-adv` gains *all the more*, *the more..., the more...*, *more like*; `minute-n` gains an angle sense (technical) and *one minute ..., the next ...*; `mind-n` gains *blow someone's mind*, *in your right mind*, *in your mind's eye*, *have a mind of your own*, *mind over matter*. My additions of *bear something in mind* and *spring to mind* repeated variants already given and were removed. Panel: 49 issues, 3 blocking: two applied (`mind-n` example, the `more-adv` *more than* definition), one rejected (*more or less* already lives in `more-det`). Several one-fact-one-field repeats cut. *Peace of mind* and *frame of mind* already exist; *state of mind* is queued for `state-n`. Spend US$0.24.
