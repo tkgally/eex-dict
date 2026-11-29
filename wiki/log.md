@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-11-29] build | civil to committed: eight queue adjectives
+
+Run 20261129T145846Z-fhmh3t, cycle 2. Eight band-2 adjectives, under the cap of twelve so each could be full: `civil` (of citizens, with a subsense for *civil war*; in law; polite), `cloudy` (sky; not clear), `clumsy` (moving; of objects; without skill), `colored` (with a usage note warning that the word is offensive of people), `colorful` (bright; interesting; *colorful language*), `combined` (together, with *a combined washer and dryer*; in total), `coming` (*the coming weeks*, *this coming Friday*), `committed` (loyal; in a relationship; already promised, with a subsense for money and time). All transcriptions verified 4/4 and 3/3. 44 decisions: 36 applied, 8 rejected; reviewers caught a muddled `colored` definition, *civil war* lumped with *civil wedding*, and money examples outside a person-only sense. Seven NO-SENSE back-links placed by hand; `civil`/`criminal` now `compare` both ways. Spend: US$0.22.
+
 ## [2026-11-29] site | build and check: 79 of 79
 
 Run 20261129T145259Z-fhmh3t, cycle 1. Pre-flight: no open pull requests, no open entry reports, empty inbox; all eight `claude/*` branches fully absorbed (the one new name, `claude/clever-lovelace-8o0gtq`, added to the prune list in `reviews/needs_curator.txt`). `next_mode.py` chose site (highest scheduler debt). `build_site.py`: 4,814 entries on 4,007 headword pages, no drafts withheld, 8,734 files. `site_check.py`: 79 checks at phone and desktop widths, 0 failed, including no sideways scroll at 360 px on all 4,013 pages. No template or tool changes needed. Spend: US$0.
