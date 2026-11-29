@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-11-29] review | coverage pass: most, name, natural, near
+
+Run 20261129T151048Z-fhmh3t, cycle 3. B1 coverage pass on four band-1 words (441 done). Before the panel: `natural-adj` gains a fifth sense, of parents (*her natural mother*). After it: `most-adv` loses a usage note and an adaptation note that only repeated its senses; sense 4 is now *nearly; almost*; *at most* stays in `most-det`. `name-v` gets a non-circular first definition (*decide what someone or something will be called*), a fuller core idea, and loses an adaptation note that repeated a learner error. `natural-adj` loses a doubtful claim about cats and an invented learner error; *false* is replaced by *forced* as an antonym (mirror removed from `false-adj`). `near-adj` gets a plain sense-3 definition (*almost, but not quite, the thing named*), a corrected core idea, and loses the repeated *nearby* advice. 39 decisions: 34 applied, 5 rejected. Spend: US$0.17.
+
 ## [2026-11-29] build | civil to committed: eight queue adjectives
 
 Run 20261129T145846Z-fhmh3t, cycle 2. Eight band-2 adjectives, under the cap of twelve so each could be full: `civil` (of citizens, with a subsense for *civil war*; in law; polite), `cloudy` (sky; not clear), `clumsy` (moving; of objects; without skill), `colored` (with a usage note warning that the word is offensive of people), `colorful` (bright; interesting; *colorful language*), `combined` (together, with *a combined washer and dryer*; in total), `coming` (*the coming weeks*, *this coming Friday*), `committed` (loyal; in a relationship; already promised, with a subsense for money and time). All transcriptions verified 4/4 and 3/3. 44 decisions: 36 applied, 8 rejected; reviewers caught a muddled `colored` definition, *civil war* lumped with *civil wedding*, and money examples outside a person-only sense. Seven NO-SENSE back-links placed by hand; `civil`/`criminal` now `compare` both ways. Spend: US$0.22.
