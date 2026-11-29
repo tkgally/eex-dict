@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-11-29] site | build and check: 79 of 79
+
+Run 20261129T145259Z-fhmh3t, cycle 1. Pre-flight: no open pull requests, no open entry reports, empty inbox; all eight `claude/*` branches fully absorbed (the one new name, `claude/clever-lovelace-8o0gtq`, added to the prune list in `reviews/needs_curator.txt`). `next_mode.py` chose site (highest scheduler debt). `build_site.py`: 4,814 entries on 4,007 headword pages, no drafts withheld, 8,734 files. `site_check.py`: 79 checks at phone and desktop widths, 0 failed, including no sideways scroll at 360 px on all 4,013 pages. No template or tool changes needed. Spend: US$0.
+
 ## [2026-11-29] build | capable to Christian: eight queue adjectives
 
 Run 20261129T064808Z-8o0gtq, cycle 3. Eight band-2 adjectives, under the cap so each could be full: `capable` (able to do; skilled), `capital` (of a letter; of a crime; British old-fashioned *excellent*), `casual` (relaxed; of clothes; not serious; of work, British and Australian, with a false-friends note), `cautious` (avoiding risk; of a judgment), `challenging` (difficult; questioning), `cheerful`, `chief` (most important; top position), `Christian` (of the religion; of a person; kind). Panel: 40 issues, 3 blocking, all applied (a misleading *casual encounter* claim; *largest* in `chief`; `Christian` sense 1 wrongly attributive only). 28 applied, 12 rejected (mostly *comparative with more*, house rule). Mirrors placed by hand in `difficult-adj` and `easy-adj` sense 1. Spend US$0.24.

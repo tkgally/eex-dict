@@ -1,10 +1,10 @@
 # NEXT.md — baton (cap 60 lines and 1,000 words; rewrite, don't append; history lives in wiki/log.md)
 
-*Rewritten 2026-11-29 after run 8o0gtq, cycle 3 (build).*
+*Rewritten 2026-11-29 after run fhmh3t, cycle 1 (site).*
 
 ## State
 
-- 4,814 entries, all `reviewed`. Site checked 2026-11-22. Milestone 1 done; closure open, bands 1 and 2 only (A3); `closure` source empty; `family` rows now, then `crossref`. Weekly digest written 2026-11-28; next due 2026-12-05.
+- 4,814 entries, all `reviewed`. Site checked 2026-11-29. Milestone 1 done; closure open, bands 1 and 2 only (A3); `closure` source empty; `family` rows now, then `crossref`. Weekly digest written 2026-11-28; next due 2026-12-05.
 - Spend 2026-11-29: US$0.83 of US$15 so far. Originality: last 2026-11-27.
 - Reviewer A: Claude, $0; on failure `--roles reviewer-a`. Reviewer B and pronunciation-1: [model-refresh](wiki/decisions/model-refresh-2026-10-25.md).
 
@@ -37,6 +37,6 @@
 
 ## For the owner
 
-- Latest report: `journal/2026-11-29.md`; weekly digest `journal/digest-2026-11-28.md`.
+- Latest report: `journal/2026-11-29-2.md`; weekly digest `journal/digest-2026-11-28.md`.
 - Left for a session with you (ruling 6): pronunciation disputes in `reviews/needs_curator.txt`; the ten-entry samples in `journal/digest-2026-10-31.md`, `-11-07.md`, `-11-14.md`, `-11-21.md`, and `-11-28.md`.
-- Site: <https://tkgally.github.io/eex-dict/>
+- Site: tkgally.github.io/eex-dict
