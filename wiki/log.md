@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-11-29] review | coverage pass: maybe, mind, minute, more
+
+Run 20261129T063702Z-8o0gtq, cycle 2. B1 coverage pass on four band-1 words. Before the panel: `maybe-adv` gains *maybe so*, and its grammar adaptation note (a repeat) is removed; `more-adv` gains *all the more*, *the more..., the more...*, *more like*; `minute-n` gains an angle sense (technical) and *one minute ..., the next ...*; `mind-n` gains *blow someone's mind*, *in your right mind*, *in your mind's eye*, *have a mind of your own*, *mind over matter*. My additions of *bear something in mind* and *spring to mind* repeated variants already given and were removed. Panel: 49 issues, 3 blocking: two applied (`mind-n` example, the `more-adv` *more than* definition), one rejected (*more or less* already lives in `more-det`). Several one-fact-one-field repeats cut. *Peace of mind* and *frame of mind* already exist; *state of mind* is queued for `state-n`. Spend US$0.24.
+
 ## [2026-11-29] build | collaborate to broke: twelve queue entries
 
 Run 20261129T062110Z-8o0gtq, cycle 1. Twelve band-2 queue rows: `collaborate-v` (work together; help an enemy), `resist-v` (fight against; stop yourself; not be harmed), `academy-n` (four senses, including a secondary-school sense added after review), `accuracy-n`, `aggression-n` (angry behavior; between countries; trying to win), `ambition-n`, `caravan-n` (traveling group; British vehicle), `cracker-n` (food; British party cracker), `fair-n` (fun event, now with farm shows; trade fair), `zip-code-n`, `astonished-adj`, `broke-adj`. Panel: 29 issues, 0 blocking; 24 applied, 5 rejected (the slur sense of *cracker*, style guide section 13; *comparative with more*, house rule; *go for broke* belongs under `go-v`). `academy-n` went back to reviewer A after its new sense. Mirror `caravan-n` placed by hand in `trailer-n` sense 2 (its see-also removed: one fact, one field). Spend US$0.35.
