@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-11-30] build | complicated to democratic: twelve band-2 adjectives
+
+Run 20261130T062131Z-6pu0t0, cycle 1. Twelve queue adjectives built and reviewed: `complicated`, `concerned` (worried; involved; about a subject; caring about), `constant`, `convinced`, `covered`, `critical` (four senses), `crucial`, `cute`, `damp`, `decent`, `delighted`, `democratic`. Panel: 66 issues, 8 blocking; 40 decisions logged (32 apply, 8 reject, 0 escalate). Both reviewers cited house rule 22: `convinced-adj` keeps only the attributive sense (*a convinced supporter*), with a usage note pointing to `convince-v`; the dangling synonym on `satisfied-adj` was removed by hand. Eleven `NO-SENSE` back-links placed or dropped by hand (`essential`, `serious`, `attractive`, `dry`, `acceptable`, `pleased` gain links; `negative`/`positive`/`honest`/`kind` dropped from the new entries). Spend US$0.35.
+
 ## [2026-11-29] closure | competitive to definite: eight family adjectives
 
 Run 20261129T151920Z-fhmh3t, cycle 4. `closure` source empty, so eight `family` rows (words named in word-family boxes): `competitive` (with competition; wanting to win; in business), `confusing` (with a *confusing*/*confused* learner error), `cross` (British, *angry*), `crystal-clear` (easy to understand; see-through; of sound or pictures, added after review; *crystal clear* variant), `cultural` (of a society; of the arts), `damaged` (harmed; of a person), `deadly` (causing death; very great; very effective), `definite` (fixed; real and clear; sure). Transcriptions verified, `crystal-clear` British 2/3. 26 decisions, none blocking: 21 applied, 5 rejected (four objections to the `comparative with more` code and the script-written inflection note; *deadly* meaning boring). Four NO-SENSE back-links placed by hand on `confused`, `broken`, `clear`, `sure`. Spend: US$0.23.
