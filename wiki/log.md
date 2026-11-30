@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-11-30] originality | ten sampled fields, one rewrite
+
+Run 20261130T064925Z-6pu0t0, cycle 3. Ten fields sampled; exact-phrase web searches plus one reviewer-b question (US$0.005). Verdicts: original 7, generic-overlap 2 (`important-adj` *having a lot of power or influence*, `mile-n` *a very long distance*), rewrite 1: `shirt-n` sense 1 ran close to a learner dictionary's *with sleeves and usually with a collar and buttons down the front* (the reviewer called it original; search decides). Rewritten, reviewed (0 blocking; 6 decisions, 5 apply, 1 reject): the `clothing` domain dropped, the usage note and pronunciation adaptation note trimmed of repeats. Record: `reviews/originality/2026-11-30.md`. Spend US$0.04.
+
 ## [2026-11-30] review | coverage pass: nice, no, not, now, number
 
 Run 20261130T063913Z-6pu0t0, cycle 2. B1 coverage pass on five band-1 words (446 done). Before the panel: `nice-adj` gains a usage line on *Nice to meet you* versus *Nice meeting you*; `not-adv` a subsense for *not to* and *not* + *-ing* and a learner error (*told me don't go*); `now-adv` subsenses for *just now* and comforting *now, now*; `number-n` a plural subsense (*good with numbers*) and a grammar sense. After it: `no-interj` gains sense 6 (correcting yourself); `number-n` sense 2 no longer defined with *amount* (blocking), subsense 1b (*sales numbers*), phrases *number one* and *by the numbers*; the `no-abbr` synonym and its mirror dropped; four-word signposts shortened. Panel: 45 issues, 2 blocking; 50 decisions (39 apply, 11 reject). Spend US$0.24.
