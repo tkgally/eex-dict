@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-11-30] review | coverage pass: nice, no, not, now, number
+
+Run 20261130T063913Z-6pu0t0, cycle 2. B1 coverage pass on five band-1 words (446 done). Before the panel: `nice-adj` gains a usage line on *Nice to meet you* versus *Nice meeting you*; `not-adv` a subsense for *not to* and *not* + *-ing* and a learner error (*told me don't go*); `now-adv` subsenses for *just now* and comforting *now, now*; `number-n` a plural subsense (*good with numbers*) and a grammar sense. After it: `no-interj` gains sense 6 (correcting yourself); `number-n` sense 2 no longer defined with *amount* (blocking), subsense 1b (*sales numbers*), phrases *number one* and *by the numbers*; the `no-abbr` synonym and its mirror dropped; four-word signposts shortened. Panel: 45 issues, 2 blocking; 50 decisions (39 apply, 11 reject). Spend US$0.24.
+
 ## [2026-11-30] build | complicated to democratic: twelve band-2 adjectives
 
 Run 20261130T062131Z-6pu0t0, cycle 1. Twelve queue adjectives built and reviewed: `complicated`, `concerned` (worried; involved; about a subject; caring about), `constant`, `convinced`, `covered`, `critical` (four senses), `crucial`, `cute`, `damp`, `decent`, `delighted`, `democratic`. Panel: 66 issues, 8 blocking; 40 decisions logged (32 apply, 8 reject, 0 escalate). Both reviewers cited house rule 22: `convinced-adj` keeps only the attributive sense (*a convinced supporter*), with a usage note pointing to `convince-v`; the dangling synonym on `satisfied-adj` was removed by hand. Eleven `NO-SENSE` back-links placed or dropped by hand (`essential`, `serious`, `attractive`, `dry`, `acceptable`, `pleased` gain links; `negative`/`positive`/`honest`/`kind` dropped from the new entries). Spend US$0.35.
