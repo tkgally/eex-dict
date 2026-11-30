@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-11-30] lint | hundred-and-twenty-first pass
+
+Run 20261130T065401Z-6pu0t0, cycle 4. Caps and links clean. `crossref.py --all --apply` added five word-family back-links (`cloudy`, `colorful`, `coming`, `cross`, `definite`); three `NO-SENSE` synonyms placed by hand (`cloudy-adj` 1 to `gray-adj`, `definite-adj` 2 to `hard-adj`, `oppose-v` 1 to `resist-v`). Five merged claim files pruned. Band vote on 56 unbanded rows (US$0.0075), no splits; all now pending. Reports: 7 promises, 315 circular definitions (mostly harmless), 1,123 missing-sense pairs (the C1 audit backlog). Precision: no new switch-offs. `band_vote.py settle` without `--votes` fails when only `votes-unbanded.tsv` exists; pass `--votes votes-unbanded.tsv`. No duplicate curator lines; index matches the notes.
+
 ## [2026-11-30] originality | ten sampled fields, one rewrite
 
 Run 20261130T064925Z-6pu0t0, cycle 3. Ten fields sampled; exact-phrase web searches plus one reviewer-b question (US$0.005). Verdicts: original 7, generic-overlap 2 (`important-adj` *having a lot of power or influence*, `mile-n` *a very long distance*), rewrite 1: `shirt-n` sense 1 ran close to a learner dictionary's *with sleeves and usually with a collar and buttons down the front* (the reviewer called it original; search decides). Rewritten, reviewed (0 blocking; 6 decisions, 5 apply, 1 reject): the `clothing` domain dropped, the usage note and pronunciation adaptation note trimmed of repeats. Record: `reviews/originality/2026-11-30.md`. Spend US$0.04.

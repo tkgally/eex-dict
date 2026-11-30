@@ -2,7 +2,7 @@
   "_doc": "OpenRouter spending ledger, see wiki/conventions.md section 5. Written only by tools/spend.py: 'check --cost' refuses an estimate that would exceed daily_cap_usd for the current UTC day, 'record --cost' appends the billed usage.cost of a call. At UTC midnight the day's total moves into history and spent_usd/calls reset. Amounts are US dollars rounded to 6 decimals.",
   "daily_cap_usd": 15.0,
   "date": "2026-11-30",
-  "spent_usd": 0.632922,
+  "spent_usd": 0.640424,
   "calls": [
     {
       "ts": "2026-11-30T06:25:35Z",
@@ -363,6 +363,33 @@
       "cost_usd": 0.035758,
       "tokens_in": 5409,
       "tokens_out": 2494
+    },
+    {
+      "ts": "2026-11-30T06:55:09Z",
+      "run_id": "20261130T065401Z-6pu0t0",
+      "purpose": "band-vote:chunk000",
+      "model": "openai/gpt-5.6-terra",
+      "cost_usd": 0.004556,
+      "tokens_in": 862,
+      "tokens_out": 236
+    },
+    {
+      "ts": "2026-11-30T06:55:10Z",
+      "run_id": "20261130T065401Z-6pu0t0",
+      "purpose": "band-vote:chunk000",
+      "model": "google/gemini-3.8-flash",
+      "cost_usd": 0.002134,
+      "tokens_in": 910,
+      "tokens_out": 387
+    },
+    {
+      "ts": "2026-11-30T06:55:18Z",
+      "run_id": "20261130T065401Z-6pu0t0",
+      "purpose": "band-vote:chunk000",
+      "model": "deepseek/deepseek-v4-pro",
+      "cost_usd": 0.000812,
+      "tokens_in": 833,
+      "tokens_out": 341
     }
   ],
   "history": {
