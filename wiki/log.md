@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-01] build | twelve band-2 adjectives, detailed to dominant
+
+Run 20261201T064415Z-j7djpv, cycle 2. Built and reviewed `detailed`, `determined`, `developed`, `developing`, `devoted`, `disappointing`, `disgusted`, `disgusting`, `distinct`, `diverse`, `dizzy`, `dominant` (all `-adj`). `detailed-adj` American IPA disputed (CMU disagreed): now `dɪˈteɪld`, with `ˈdi.teɪld` as a variant. Panel: 78 issues, 13 blocking, over two rounds (`distinct-adj` and `developed-adj` got new senses and were read again); 78 decisions (54 apply, 24 reject, 0 escalate). Main fixes: *dizzy speed* replaced (natives say *dizzying*); *distinct* split into different, noticeable, and definite (*a distinct possibility*); animal and genetics claims removed from `dominant-adj` examples; *developed* gained a built-on sense; false-friend note on `diverse-adj` dropped as inaccurate. Eight `NO-SENSE` back-links placed by hand. Spend US$0.37.
+
 ## [2026-12-01] build | twelve band-2 entries, cheer to designer
 
 Run 20261201T062052Z-j7djpv, cycle 1. Built and reviewed `cheer-v`, `cheer-n`, `caution-n`, `civil-war-n`, `civilian-n`, `postcode-n`, `astonishing-adj`, `competent-adj`, `dedicated-adj`, `depressed-adj`, `depressing-adj`, `designer-adj`. `civilian-n` British IPA disputed twice, verified as `sɪˈvɪl.jən`. Panel: 51 issues, 7 blocking; 62 decisions (43 apply, 19 reject, 0 escalate). Main fixes: attributive *civilian* moved out to `civilian-adj` (queued); circular *designer* definition; police *caution* is official, not spoken. Added senses (*cheer* chant, *caution* warning, *competent* in law) went back through the panel. *Err on the side of caution* stays under `side-n` (keyword rule); `caution-n` points there. Six `NO-SENSE` back-links placed by hand. Spend US$0.43.
