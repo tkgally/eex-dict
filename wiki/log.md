@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-01] build | twelve band-2 entries, cheer to designer
+
+Run 20261201T062052Z-j7djpv, cycle 1. Built and reviewed `cheer-v`, `cheer-n`, `caution-n`, `civil-war-n`, `civilian-n`, `postcode-n`, `astonishing-adj`, `competent-adj`, `dedicated-adj`, `depressed-adj`, `depressing-adj`, `designer-adj`. `civilian-n` British IPA disputed twice, verified as `sɪˈvɪl.jən`. Panel: 51 issues, 7 blocking; 62 decisions (43 apply, 19 reject, 0 escalate). Main fixes: attributive *civilian* moved out to `civilian-adj` (queued); circular *designer* definition; police *caution* is official, not spoken. Added senses (*cheer* chant, *caution* warning, *competent* in law) went back through the panel. *Err on the side of caution* stays under `side-n` (keyword rule); `caution-n` points there. Six `NO-SENSE` back-links placed by hand. Spend US$0.43.
+
 ## [2026-11-30] lint | hundred-and-twenty-first pass
 
 Run 20261130T065401Z-6pu0t0, cycle 4. Caps and links clean. `crossref.py --all --apply` added five word-family back-links (`cloudy`, `colorful`, `coming`, `cross`, `definite`); three `NO-SENSE` synonyms placed by hand (`cloudy-adj` 1 to `gray-adj`, `definite-adj` 2 to `hard-adj`, `oppose-v` 1 to `resist-v`). Five merged claim files pruned. Band vote on 56 unbanded rows (US$0.0075), no splits; all now pending. Reports: 7 promises, 315 circular definitions (mostly harmless), 1,123 missing-sense pairs (the C1 audit backlog). Precision: no new switch-offs. `band_vote.py settle` without `--votes` fails when only `votes-unbanded.tsv` exists; pass `--votes votes-unbanded.tsv`. No duplicate curator lines; index matches the notes.
