@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-01] review | coverage pass on nurse, object, o'clock, of, and off
+
+Run 20261201T070057Z-j7djpv, cycle 3. B1 coverage pass (451 done). Added: *an object lesson* (`object-n`); `of-prep` naming (*the month of*), position (*north of*), and taking-away (*robbed of*, *free of*) senses, superlatives in sense 2; `off-prep` from-someone (*bought it off a neighbor*), source (*runs off a battery*), and removed (*off the menu*) senses, part-from-whole in sense 1. `nurse-n` sense 2 no longer says *woman*, labeled British. Duplicate adaptation notes trimmed in `object-n`, `oclock-adv`, `of-prep`, `off-prep`. Panel in two rounds: 72 issues, 4 blocking; 72 decisions (56 apply, 16 reject). One `NO-SENSE` link (`from-prep` 2 compare) placed by hand. Spend US$0.32.
+
 ## [2026-12-01] build | twelve band-2 adjectives, detailed to dominant
 
 Run 20261201T064415Z-j7djpv, cycle 2. Built and reviewed `detailed`, `determined`, `developed`, `developing`, `devoted`, `disappointing`, `disgusted`, `disgusting`, `distinct`, `diverse`, `dizzy`, `dominant` (all `-adj`). `detailed-adj` American IPA disputed (CMU disagreed): now `dɪˈteɪld`, with `ˈdi.teɪld` as a variant. Panel: 78 issues, 13 blocking, over two rounds (`distinct-adj` and `developed-adj` got new senses and were read again); 78 decisions (54 apply, 24 reject, 0 escalate). Main fixes: *dizzy speed* replaced (natives say *dizzying*); *distinct* split into different, noticeable, and definite (*a distinct possibility*); animal and genetics claims removed from `dominant-adj` examples; *developed* gained a built-on sense; false-friend note on `diverse-adj` dropped as inaccurate. Eight `NO-SENSE` back-links placed by hand. Spend US$0.37.
