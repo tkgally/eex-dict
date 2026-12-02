@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-02] build | twelve band-2 adjectives, educational to established
+
+Run 20261202T064443Z-iw0cec, cycle 3. Built and reviewed `educational`, `efficient`, `elementary`, `embarrassed`, `embarrassing`, `engaged`, `enjoyable`, `enormous`, `entire`, `environmental`, `equipped`, `established`. 51 issues (5 blocking); 47 decisions (35 applied, 12 rejected, most of the rejections reviewer A calling `comparative with more` not a code). `engaged-adj` split *busy* (*engaged in talks*, formal) from *interested* (*engaged students*); `environmental-adj` lost *attributive only*; `established-adj` sense 2 now covers companies as well as people; a health-claim example replaced before review. See-also items that repeated `word_family` removed in five entries. Six NO-SENSE back-links placed by hand, two weak antonyms dropped instead. Spend: US$0.60.
+
 ## [2026-12-02] review | coverage pass on offer, office, often, oh, and oil
 
 Run 20261202T063639Z-iw0cec, cycle 2. B1 coverage pass (456 done). Added: `offer-v` religious sense (*offer a prayer*) and *offer no resistance*; `office-n` department sense (*the tax office*) and a subsense for the people (*the whole office*); `oh-interj` emphasis sense (*Oh, definitely*) and interest (*Oh? Where?*), plus a pointer to `zero-num` for *oh* in numbers. `often-adv`: two checkable-claim examples replaced, phrase definitions tightened, a duplicate pronunciation note and an invented learner error removed. `oil-n`: *strike oil* defined in one line. `snake-oil-n` queued. `give-v` now lists `offer-v` under compare, not synonyms. 51 issues (6 blocking); 47 decisions (38 applied, 9 rejected). Spend: US$0.43.
