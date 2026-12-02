@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-02] closure | eight word-family adjectives, European to existing
+
+Run 20261202T065639Z-iw0cec, cycle 4. Closure from `family` rows: built and reviewed `European`, `everyday`, `evident`, `excessive`, `exclusive`, `executive`, `exhausting`, `existing` (eight, under the cap, to keep the run's last cycle within context). 28 issues (9 blocking); 27 decisions (20 applied, 7 rejected). Review added `european-adj` sense 3 (the European Union) and `exclusive-adj` sense 5 (*exclusive of tax*); *mutually exclusive* now shown as the normal form of sense 4; `evident-adj` lost *predicative only* (*with evident pleasure*). `executive-adj` British IPA changed to `ɪɡˈzek.jə.tɪv` (now verified). Five NO-SENSE back-links placed by hand. Spend: US$0.41.
+
 ## [2026-12-02] build | twelve band-2 adjectives, educational to established
 
 Run 20261202T064443Z-iw0cec, cycle 3. Built and reviewed `educational`, `efficient`, `elementary`, `embarrassed`, `embarrassing`, `engaged`, `enjoyable`, `enormous`, `entire`, `environmental`, `equipped`, `established`. 51 issues (5 blocking); 47 decisions (35 applied, 12 rejected, most of the rejections reviewer A calling `comparative with more` not a code). `engaged-adj` split *busy* (*engaged in talks*, formal) from *interested* (*engaged students*); `environmental-adj` lost *attributive only*; `established-adj` sense 2 now covers companies as well as people; a health-claim example replaced before review. See-also items that repeated `word_family` removed in five entries. Six NO-SENSE back-links placed by hand, two weak antonyms dropped instead. Spend: US$0.60.
