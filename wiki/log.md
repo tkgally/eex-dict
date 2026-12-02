@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-02] build | twelve band-2 adjectives, down to educated
+
+Run 20261202T062133Z-iw0cec, cycle 1. Built and reviewed `down`, `downtown`, `dramatic`, `dreadful`, `dressed`, `dried`, `dusty`, `dying`, `earlier`, `east`, `eastern`, `educated` (all adjectives). Reviewers raised 73 issues, 11 blocking; 59 decisions logged (52 applied, 7 rejected). Coverage gains from review: `down-adj` gained *lower amount* (*sales are down*), *going down* (*the down escalator*), and *willing* (*I'm down*); `dying-adj` gained *fading* (*a dying fire*); `dusty-adj` gained *old-fashioned*. *The dying* treated as a noun use (house rule 23), moved to the usage note. `east-adj` defined by the sun's direction, not the noun. `downtown-adj` American IPA disputed (stress shift before a noun); flagged, curator line. Twelve NO-SENSE back-links placed by hand. Spend: US$0.72.
+
 ## [2026-12-01] review | coverage pass on nurse, object, o'clock, of, and off
 
 Run 20261201T070057Z-j7djpv, cycle 3. B1 coverage pass (451 done). Added: *an object lesson* (`object-n`); `of-prep` naming (*the month of*), position (*north of*), and taking-away (*robbed of*, *free of*) senses, superlatives in sense 2; `off-prep` from-someone (*bought it off a neighbor*), source (*runs off a battery*), and removed (*off the menu*) senses, part-from-whole in sense 1. `nurse-n` sense 2 no longer says *woman*, labeled British. Duplicate adaptation notes trimmed in `object-n`, `oclock-adv`, `of-prep`, `off-prep`. Panel in two rounds: 72 issues, 4 blocking; 72 decisions (56 apply, 16 reject). One `NO-SENSE` link (`from-prep` 2 compare) placed by hand. Spend US$0.32.
