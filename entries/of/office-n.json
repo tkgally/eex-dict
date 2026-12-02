@@ -50,7 +50,7 @@
     "currency": [],
     "attitude": []
   },
-  "core_idea": "An office is a place where people work, especially at desks, or where a service is given, and also an important official job.",
+  "core_idea": "An office is a place where people work, especially at desks, or where a service is given; it can also be a part of an organization, or an important official job.",
   "senses": [
     {
       "n": 1,
@@ -86,11 +86,6 @@
           "text": "Our office is on the third floor.",
           "note": null,
           "pattern": null
-        },
-        {
-          "text": "The whole office went out for lunch to celebrate.",
-          "note": "the people who work there",
-          "pattern": null
         }
       ],
       "collocations": [
@@ -114,11 +109,16 @@
           ]
         },
         {
+          "type": "noun + noun",
+          "items": [
+            "a home office"
+          ]
+        },
+        {
           "type": "adjective + noun",
           "items": [
             "a head office",
             "a main office",
-            "a home office",
             "a busy office"
           ]
         },
@@ -134,15 +134,45 @@
       "antonyms": [],
       "compare": [
         {
-          "slug": "surgery-n",
-          "note": null
-        },
-        {
           "slug": "workplace-n",
           "note": null
         }
       ],
-      "subsenses": [],
+      "subsenses": [
+        {
+          "letter": "a",
+          "definition": "all the people who work in an office",
+          "explanation": null,
+          "grammar": {
+            "countability": "singular only",
+            "transitivity": null,
+            "codes": [
+              "singular or plural verb"
+            ],
+            "patterns": []
+          },
+          "labels": {
+            "register": [],
+            "region": [],
+            "domain": [],
+            "currency": [],
+            "attitude": []
+          },
+          "examples": [
+            {
+              "text": "The whole office went out for lunch to celebrate.",
+              "note": "the people who work there",
+              "pattern": null
+            },
+            {
+              "text": "Don't tell the whole office about it!",
+              "note": null,
+              "pattern": null
+            }
+          ],
+          "collocations": []
+        }
+      ],
       "adaptation": {
         "semantic": null,
         "grammar": null,
@@ -202,7 +232,12 @@
       ],
       "synonyms": [],
       "antonyms": [],
-      "compare": [],
+      "compare": [
+        {
+          "slug": "surgery-n",
+          "note": null
+        }
+      ],
       "subsenses": [],
       "adaptation": {
         "semantic": null,
@@ -215,6 +250,72 @@
     },
     {
       "n": 3,
+      "signpost": "department",
+      "definition": "a part of a government or a large organization that does a particular job",
+      "explanation": null,
+      "grammar": {
+        "countability": "countable",
+        "transitivity": null,
+        "codes": [],
+        "patterns": []
+      },
+      "labels": {
+        "register": [],
+        "region": [],
+        "domain": [],
+        "currency": [],
+        "attitude": []
+      },
+      "pronunciation": null,
+      "examples": [
+        {
+          "text": "I called the tax office to ask about my refund.",
+          "note": null,
+          "pattern": null
+        },
+        {
+          "text": "The company's press office answers questions from reporters.",
+          "note": null,
+          "pattern": null
+        },
+        {
+          "text": "She got a letter from the passport office last week.",
+          "note": null,
+          "pattern": null
+        }
+      ],
+      "collocations": [
+        {
+          "type": "noun + noun",
+          "items": [
+            "the tax office",
+            "the press office",
+            "the passport office",
+            "a government office"
+          ]
+        },
+        {
+          "type": "adjective + noun",
+          "items": [
+            "a regional office"
+          ]
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "compare": [],
+      "subsenses": [],
+      "adaptation": {
+        "semantic": null,
+        "grammar": null,
+        "culture": null,
+        "false_friends": null,
+        "pronunciation": null
+      },
+      "l1": {}
+    },
+    {
+      "n": 4,
       "signpost": "position",
       "definition": "an important job or position, especially in government",
       "explanation": null,
@@ -319,7 +420,7 @@
     }
   ],
   "synonym_discrimination": null,
-  "usage_note": "American English says **doctor's office** or **dentist's office** for the place where a doctor or dentist sees people; British English says **surgery**. A *home office* is a room in someone's house used for work.",
+  "usage_note": "American English says **doctor's office** or **dentist's office** for the place where a doctor or dentist sees people; British English says **surgery**.",
   "learner_errors": [
     {
       "incorrect": "I go to office every day.",
@@ -352,7 +453,7 @@
   "l1": {},
   "provenance": {
     "created": "2026-10-06T01:14:25Z",
-    "modified": "2026-11-26T06:40:42Z",
+    "modified": "2026-12-02T06:42:21Z",
     "drafted_by": "anthropic/claude-sonnet-5",
     "run_id": "20261006T011043Z-rm8z5o",
     "reviews": [
@@ -394,6 +495,26 @@
         "file": "reviews/20261016T124458Z-enf23s/office-n.json",
         "ok": 43,
         "issues": 0,
+        "blocking": 0
+      },
+      {
+        "run_id": "20261202T063639Z-iw0cec",
+        "role": "reviewer-a",
+        "model": "claude-cli/claude-sonnet-5-5",
+        "date": "2026-12-02",
+        "file": "reviews/20261202T063639Z-iw0cec/office-n.json",
+        "ok": 50,
+        "issues": 4,
+        "blocking": 0
+      },
+      {
+        "run_id": "20261202T063639Z-iw0cec",
+        "role": "reviewer-b",
+        "model": "google/gemini-4-argon",
+        "date": "2026-12-02",
+        "file": "reviews/20261202T063639Z-iw0cec/office-n.json",
+        "ok": 51,
+        "issues": 3,
         "blocking": 0
       }
     ],

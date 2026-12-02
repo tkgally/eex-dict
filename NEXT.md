@@ -1,11 +1,11 @@
 # NEXT.md — baton (cap 60 lines and 1,000 words; rewrite, don't append; history lives in wiki/log.md)
 
-*Rewritten 2026-12-02 after run iw0cec, cycle 1 (build).*
+*Rewritten 2026-12-02 after run iw0cec, cycle 2 (review).*
 
 ## State
 
 - 4,878 entries, all `reviewed`. Site checked 2026-11-29. Milestone 1 done; closure open, bands 1 and 2 only (A3); `closure` source empty; `family` rows now, then `crossref`. Weekly digest written 2026-11-28; next due 2026-12-05.
-- Spend 2026-12-02: US$0.72 of US$15 so far. Originality: last 2026-11-30 (`shirt-n` rewritten).
+- Spend 2026-12-02: US$1.15 of US$15 so far. Originality: last 2026-11-30 (`shirt-n` rewritten).
 - Reviewer A: Claude, $0; on failure `--roles reviewer-a`. Reviewer B and pronunciation-1: [model-refresh](wiki/decisions/model-refresh-2026-10-25.md).
 
 ## Queue (top-down)
@@ -13,7 +13,7 @@
 0. **The owner's rulings of 2026-10-24** ([status](wiki/decisions/owner-rulings-2026-10-24.md)). For the Routine, in order:
    1. **C1 audit**: mirror links with no note, at most 40 a batch; `crossref.py --missing-senses` lists the candidates. A reference to a phrase goes in `see_also` with a note.
    2. **Build**: closure ([build-order](wiki/decisions/build-order.md)).
-   3. **Review** (E2): drafts, open entry reports, the B1 coverage pass (band-1 content words by senses, skipping those read since 2026-10-24; 451 done, last `nurse-n` to `off-prep`; next: `offer-v`, `office-n`, `often-adv`, `oh-interj`, `oil-n`; phrasal verbs skipped; check new senses against subsenses). Then the backlog by band.
+   3. **Review** (E2): drafts, open entry reports, the B1 coverage pass (band-1 content words by senses, skipping those read since 2026-10-24; 456 done, last `offer-v` to `oil-n`; next: band-1 entries after `oil-n`; phrasal verbs skipped; check new senses against subsenses). Then the backlog by band.
    4. **Weekly digest** when `signals.digest_due`. Entry reports: pre-flight step 5.
 1. **build**: queue order (last built `down-adj` to `educated-adj`; `go-v` takes *go broke*, *go for broke* (then `broke-adj` points there); `path-n` takes *the path of least resistance*; `tube-n` needs the British train sense; `sign-n`: *a sign of the times*; `state-n`: *state of mind*; drop `clothing` domain on `sweatshirt-n`, `sunglasses-n`; `ray-n`: *a ray of sunshine*; `adviser-n`: university sense; `nerve-n` needs *nerves of steel*; `snap-adj` queued (*snap decision*); `change-n` needs *a change of scenery*; hand-claim `row-n-2` (British: argument; `argument-n` already points at it); `chain-n` takes *chain reaction*; `peace-n` takes *peace and quiet*; `proof-n` takes *the proof of the pudding is in the eating*;). Hand-claim `pile-n-2` (carpet) and `pitch-n-2` (tar; *pitch-black*); `finger-n` needs *have a finger in every pie*; `hand-n` *bite the hand that feeds you*; `go-v` *go far*; `head-n` *off the top of your head*. `word-n`: add *words fail me*; `dot-n`: *connect the dots*. Then `tap-n-2`, `wind-v-2`, `lead-n-2`, `launch-n-2`. `twin-adj` takes *twin bed*. `blue-adj` needs *a blue state*. Idioms: `balance-n` *tip the balance*, *strike a balance*; `scale-n` *tip the scales*; `blood-n` *sweat blood*; `stuff-n` *sweat the small stuff*; `fear-n` *strike fear into someone*; `time-n` *waste no time*; `disbelief-n` *suspend disbelief*; `chord-n` *strike a chord*; `claim-n` *lay claim to*; `waste-n` *lay waste to*; `keep-v` *keep someone posted*; `be-v` *too good to be true*, *to be sure*, *have been around*, *be in for something*, *be in on something*; `ring-v` *ring true*; `form-n` *true to form*; `power-n` *power of attorney*; `chain-n` *chain of command*; `play-v` *play dead*; `dime-n` *a dime a dozen*; `tune-n` *dance to someone's tune*; `apple-n` *upset the apple cart*; `rock-n` *rock bottom*; `pavement-n` *pound the pavement*; `trick-n` *the oldest trick in the book*; `exception-n` *the exception that proves the rule*; `deal-n` *no big deal*; `price-n` *pay the price*; `field-n` *out of left field*; `way-n` *pick your way*; `hole-n` *pick holes in*; `end-n` *tie up loose ends*; House rules 16 and 18; phrasal verbs get `separable` codes when next reviewed (B4 i).
 2. **originality**: ask reviewer-b once; search quoted wording.

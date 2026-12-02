@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-02] review | coverage pass on offer, office, often, oh, and oil
+
+Run 20261202T063639Z-iw0cec, cycle 2. B1 coverage pass (456 done). Added: `offer-v` religious sense (*offer a prayer*) and *offer no resistance*; `office-n` department sense (*the tax office*) and a subsense for the people (*the whole office*); `oh-interj` emphasis sense (*Oh, definitely*) and interest (*Oh? Where?*), plus a pointer to `zero-num` for *oh* in numbers. `often-adv`: two checkable-claim examples replaced, phrase definitions tightened, a duplicate pronunciation note and an invented learner error removed. `oil-n`: *strike oil* defined in one line. `snake-oil-n` queued. `give-v` now lists `offer-v` under compare, not synonyms. 51 issues (6 blocking); 47 decisions (38 applied, 9 rejected). Spend: US$0.43.
+
 ## [2026-12-02] build | twelve band-2 adjectives, down to educated
 
 Run 20261202T062133Z-iw0cec, cycle 1. Built and reviewed `down`, `downtown`, `dramatic`, `dreadful`, `dressed`, `dried`, `dusty`, `dying`, `earlier`, `east`, `eastern`, `educated` (all adjectives). Reviewers raised 73 issues, 11 blocking; 59 decisions logged (52 applied, 7 rejected). Coverage gains from review: `down-adj` gained *lower amount* (*sales are down*), *going down* (*the down escalator*), and *willing* (*I'm down*); `dying-adj` gained *fading* (*a dying fire*); `dusty-adj` gained *old-fashioned*. *The dying* treated as a noun use (house rule 23), moved to the usage note. `east-adj` defined by the sun's direction, not the noun. `downtown-adj` American IPA disputed (stress shift before a noun); flagged, curator line. Twelve NO-SENSE back-links placed by hand. Spend: US$0.72.
