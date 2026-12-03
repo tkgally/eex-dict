@@ -285,3 +285,7 @@ No switch-offs. `reviewer-a:claude-sonnet-5-5` rose from 0.86 (272/316) to 0.80 
 ## 2026-11-30: hundred-and-twenty-first pass, no new switch-offs
 
 `reviewer-a:claude-sonnet-5-5` 0.85 (8898/10483). `reviewer-b:gemini-4-argon` 0.84 (3915/4670); `spelling-or-format` 0.42 (169/398), live by the owner's ruling; `inflection` 0.39 (12/32), above the line. The pairs under the line (`reviewer-a` `inflection` 0.21, `reviewer-b` `phrase` 0.20 and `pronunciation` 0.28) are already off.
+
+## 2026-12-03: hundred-and-twenty-second pass, no new switch-offs
+
+`reviewer-a:claude-sonnet-5-5` 0.84 (9216/10918). `reviewer-b:gemini-4-argon` 0.84 (4066/4843); `spelling-or-format` 0.43 (176/407), live by the owner's ruling; `inflection` 0.34 (12/35), above the line but falling. The pairs under the line (`reviewer-a` `inflection` 0.21, `reviewer-b` `phrase` 0.20 and `pronunciation` 0.28) are already off. `reviewer-a` `grammar-code` is 0.58, held down by the settled `comparative with more` objection (rejected twenty times on 2026-12-03 alone).
