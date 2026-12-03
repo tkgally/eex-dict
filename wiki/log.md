@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-03] review | coverage pass on okay, once, online, opinion, and opportunity
+
+Run 20261203T063552Z-wcy0xp, cycle 2. B1 coverage pass (462 done; function words after `oil-n` skipped as before). Added `once-adv` sense 3 (*never once*, *not once*) and the *at the same time* meaning of *at once*; `okay-interj` sense 1 now covers understanding (*Okay, thanks*), sense 3 covers finishing. `opinion-n` sense 1 now countable; `attitude` and `mind` dropped as synonyms both ways; see-also to `matter-n` for *a matter of opinion*. `once or twice` defined as one or two times. Duplicate notes removed in `okay-interj`, `once-adv`, `online-adj`, `opinion-n`, `opportunity-n`; `opening-n` moved to the work sense. `okay-adv` and `well-adv` now `compare` both ways. 57 issues (2 blocking); 59 decisions (49 applied, 10 rejected). Spend: US$0.39.
+
 ## [2026-12-03] build | twelve band-2 adjectives, ethical to fantastic
 
 Run 20261203T062122Z-wcy0xp, cycle 1. Built and reviewed `ethical`, `even`, `evil`, `exhausted`, `expected`, `expecting`, `experienced`, `extensive`, `extraordinary`, `extreme`, `fake`, `fantastic`. 78 issues (19 blocking); 78 decisions (56 applied, 22 rejected, none escalated). `expecting-adj` now holds only the bare use (*she is expecting*); with an object it is the verb `expect`. `fake-adj` sense 2 now covers feelings and smiles, not only people; *attributive only* removed from `ethical` 1, `even` 4 and `fake` 3, added to `fantastic` 2. *In extreme cases* moved to `extreme-adj` sense 1. Two generic learner errors dropped. All 24 transcriptions verified. Fourteen NO-SENSE back-links placed by hand; `fake`/`artificial` now `compare` both ways. Spend: US$0.68.
