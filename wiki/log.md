@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-03] lint | hundred-and-twenty-second pass
+
+Run 20261203T065714Z-wcy0xp, cycle 4. Caps and links clean. `crossref.py --all --apply` wrote back-links into twelve entries (mostly mirrors of today's new adjectives, such as `pregnant-adj`, `bored-adj`, `solid-adj`). Ten NO-SENSE pairs placed by hand, seven of them into today's entries (`fond-adj` 1 from `attached-adj`, `firm-adj` 2 from `loose-adj` and `secure-adj`, `fashionable-adj` from `hot-adj` and `smart-adj`, `fluent-adj` from `broken-adj`, `exhausted-adj` from `exhausting-adj`) and three older ones (`determined`, `devoted`, `depressed`). Seven merged claim files pruned. Band vote on 76 unbanded rows (US$0.01); one wide split (`easterner-n`) settled at 4; all now pending. Reports: the same 7 promises, 318 circular definitions, 1,169 missing-sense pairs. Precision: no new switch-offs ([note](notes/reviewer-precision.md)). Index complete, no duplicate curator lines, no open questions, no log gaps.
+
 ## [2026-12-03] build | twelve band-2 adjectives, fashionable to fortunate
 
 Run 20261203T064359Z-wcy0xp, cycle 3. Built and reviewed `fashionable`, `fed up`, `finished`, `firm`, `fixed`, `fluent`, `focused`, `foggy`, `fond`, `forbidden`, `forced`, `fortunate`. 84 issues (21 blocking); 84 decisions (69 applied, 15 rejected). Review added senses: `finished` (ended: *the meeting is finished*), `fixed` (informal, dishonest: *a fixed game*), `foggy` (glasses and mirrors), `fortunate` (in life: *the less fortunate*). `forbidden` lost its passive-verb example and its thin second sense; its usage note now names *be forbidden to* as the verb. `fluent` definitions now cover *fluent English* and *a fluent writer*. *Not have the foggiest idea* belongs under `idea-n` (keyword rule); `foggy-adj` mentions it in its usage note until then. Six NO-SENSE back-links placed by hand. Spend: US$0.68.
