@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-03] build | twelve band-2 adjectives, fashionable to fortunate
+
+Run 20261203T064359Z-wcy0xp, cycle 3. Built and reviewed `fashionable`, `fed up`, `finished`, `firm`, `fixed`, `fluent`, `focused`, `foggy`, `fond`, `forbidden`, `forced`, `fortunate`. 84 issues (21 blocking); 84 decisions (69 applied, 15 rejected). Review added senses: `finished` (ended: *the meeting is finished*), `fixed` (informal, dishonest: *a fixed game*), `foggy` (glasses and mirrors), `fortunate` (in life: *the less fortunate*). `forbidden` lost its passive-verb example and its thin second sense; its usage note now names *be forbidden to* as the verb. `fluent` definitions now cover *fluent English* and *a fluent writer*. *Not have the foggiest idea* belongs under `idea-n` (keyword rule); `foggy-adj` mentions it in its usage note until then. Six NO-SENSE back-links placed by hand. Spend: US$0.68.
+
 ## [2026-12-03] review | coverage pass on okay, once, online, opinion, and opportunity
 
 Run 20261203T063552Z-wcy0xp, cycle 2. B1 coverage pass (462 done; function words after `oil-n` skipped as before). Added `once-adv` sense 3 (*never once*, *not once*) and the *at the same time* meaning of *at once*; `okay-interj` sense 1 now covers understanding (*Okay, thanks*), sense 3 covers finishing. `opinion-n` sense 1 now countable; `attitude` and `mind` dropped as synonyms both ways; see-also to `matter-n` for *a matter of opinion*. `once or twice` defined as one or two times. Duplicate notes removed in `okay-interj`, `once-adv`, `online-adj`, `opinion-n`, `opportunity-n`; `opening-n` moved to the work sense. `okay-adv` and `well-adv` now `compare` both ways. 57 issues (2 blocking); 59 decisions (49 applied, 10 rejected). Spend: US$0.39.
