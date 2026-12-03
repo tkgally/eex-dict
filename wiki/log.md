@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-03] build | twelve band-2 adjectives, ethical to fantastic
+
+Run 20261203T062122Z-wcy0xp, cycle 1. Built and reviewed `ethical`, `even`, `evil`, `exhausted`, `expected`, `expecting`, `experienced`, `extensive`, `extraordinary`, `extreme`, `fake`, `fantastic`. 78 issues (19 blocking); 78 decisions (56 applied, 22 rejected, none escalated). `expecting-adj` now holds only the bare use (*she is expecting*); with an object it is the verb `expect`. `fake-adj` sense 2 now covers feelings and smiles, not only people; *attributive only* removed from `ethical` 1, `even` 4 and `fake` 3, added to `fantastic` 2. *In extreme cases* moved to `extreme-adj` sense 1. Two generic learner errors dropped. All 24 transcriptions verified. Fourteen NO-SENSE back-links placed by hand; `fake`/`artificial` now `compare` both ways. Spend: US$0.68.
+
 ## [2026-12-02] closure | eight word-family adjectives, European to existing
 
 Run 20261202T065639Z-iw0cec, cycle 4. Closure from `family` rows: built and reviewed `European`, `everyday`, `evident`, `excessive`, `exclusive`, `executive`, `exhausting`, `existing` (eight, under the cap, to keep the run's last cycle within context). 28 issues (9 blocking); 27 decisions (20 applied, 7 rejected). Review added `european-adj` sense 3 (the European Union) and `exclusive-adj` sense 5 (*exclusive of tax*); *mutually exclusive* now shown as the normal form of sense 4; `evident-adj` lost *predicative only* (*with evident pleasure*). `executive-adj` British IPA changed to `ɪɡˈzek.jə.tɪv` (now verified). Five NO-SENSE back-links placed by hand. Spend: US$0.41.
