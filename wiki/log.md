@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-04] build | six band-2 adjectives, apparent to fried
+
+Run 20261204T065000Z-fkszoq, cycle 4 (six, under the cap, to keep the run's last cycle within context). Built and reviewed `apparent`, `banned`, `distracted`, `forward`, `freezing`, `fried`. 24 issues (4 blocking); 24 decisions (20 applied, 4 rejected). `freezing-adj`: *freezing cold* treated as an adverb-like use (example and collocation removed, usage note says so); sense 2 signpost *below zero* was wrong for Fahrenheit, now *for weather*, with an explanation for *freezing rain* and *freezing fog*. `distracted-adj` now covers outside causes (noise). `fried-adj` sense 3 also before a noun. `apparent-adj` has a semantic adaptation note on its two senses. All 12 transcriptions verified. Four NO-SENSE back-links placed by hand; `bold-adj` dropped from `forward-adj`; `frozen-adj` now a synonym of `freezing-adj` both ways. Spend: US$0.32.
+
 ## [2026-12-04] site | site rebuilt and checked, 79 checks pass
 
 Run 20261204T064508Z-fkszoq, cycle 3. `build_site.py`: 4,934 entries on 4,114 headword pages, no drafts withheld, no redirects. `site_check.py` at phone and desktop widths: 79 checks, 0 failed (search, phrase search, misspelling suggestions, previews, translator's view, dark mode, sense menu, grey cross-references, 404 search, no sideways scroll at 360 px on 4,120 pages). Spot-checked today's new phrases on their pages (*over and done with*, *pack it in*, *at owner's risk*). No fixes needed. `docs/` not committed. Spend: US$0.
