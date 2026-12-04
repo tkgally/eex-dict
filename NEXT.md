@@ -1,10 +1,10 @@
 # NEXT.md — baton (cap 60 lines and 1,000 words; rewrite, don't append; history lives in wiki/log.md)
 
-*Rewritten 2026-12-04 after run fkszoq, cycle 2 (build).*
+*Rewritten 2026-12-04 after run fkszoq, cycle 3 (site).*
 
 ## State
 
-- 4,934 entries, all `reviewed`. Site checked 2026-11-29. Milestone 1 done; closure open, bands 1 and 2 only (A3); `closure` source empty; `family` rows now, then `crossref`. Weekly digest written 2026-11-28; next due 2026-12-05.
+- 4,934 entries, all `reviewed`. Site checked 2026-12-04. Milestone 1 done; closure open, bands 1 and 2 only (A3); `closure` source empty; `family` rows now, then `crossref`. Weekly digest written 2026-11-28; next due 2026-12-05.
 - Spend 2026-12-04: US$1.06 of US$15 so far. Originality: last 2026-11-30 (`shirt-n` rewritten).
 - Reviewer A: Claude, $0; on failure `--roles reviewer-a`. Reviewer B: [model-refresh](wiki/decisions/model-refresh-2026-10-25.md).
 
