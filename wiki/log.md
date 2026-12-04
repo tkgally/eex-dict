@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-04] site | site rebuilt and checked, 79 checks pass
+
+Run 20261204T064508Z-fkszoq, cycle 3. `build_site.py`: 4,934 entries on 4,114 headword pages, no drafts withheld, no redirects. `site_check.py` at phone and desktop widths: 79 checks, 0 failed (search, phrase search, misspelling suggestions, previews, translator's view, dark mode, sense menu, grey cross-references, 404 search, no sideways scroll at 360 px on 4,120 pages). Spot-checked today's new phrases on their pages (*over and done with*, *pack it in*, *at owner's risk*). No fixes needed. `docs/` not committed. Spend: US$0.
+
 ## [2026-12-04] build | twelve band-1 and band-2 entries, done to fake
 
 Run 20261204T063010Z-fkszoq, cycle 2. Built and reviewed `done-adj`, `later-adj`, `accepted-adj`, `allowed-adj`, `dedicate-v`, `devote-v`, `engage-v` (six senses), `dedication-n`, `efficiency-n` (*efficiencies* in business), `element-n` (six senses, *in your element*), `engagement-n` (online subsense), `fake-n`. 63 issues (7 blocking); 63 decisions (51 applied, 12 rejected). `done-adj` senses 1 and 2 merged; *over and done with* added. `allowed-adj` lost *predicative only* (*the maximum weight allowed*); its *It is not allowed to* learner error kept, corrected to an activity subject. `element-n` water example (a science claim) replaced; *the elements of grammar* subsense added. `engage-v` sense 6 now intransitive too. *Rules of engagement* points to `rule-n` (keyword rule). Duplicate later/latter and get-engaged notes removed. All 24 transcriptions verified. Twelve NO-SENSE back-links placed by hand; `copy-n` dropped from `fake-n`. Spend: US$0.75.
