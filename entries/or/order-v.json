@@ -47,12 +47,12 @@
     "currency": [],
     "attitude": []
   },
-  "core_idea": "To order is to say what must be done or what you want, or to put things where they belong.",
+  "core_idea": "To order is to say what must be done or what you want, or to arrange things one after another.",
   "senses": [
     {
       "n": 1,
       "signpost": "command",
-      "definition": "tell someone to do something, using your authority",
+      "definition": "tell someone to do something, or say that something must happen, using your authority",
       "explanation": null,
       "grammar": {
         "countability": null,
@@ -61,6 +61,7 @@
         "patterns": [
           "verb + object + to-infinitive",
           "verb + object",
+          "verb + object + adverb",
           "verb + that-clause"
         ]
       },
@@ -84,6 +85,11 @@
           "pattern": "verb + object"
         },
         {
+          "text": "The teacher ordered him out of the room.",
+          "note": null,
+          "pattern": "verb + object + adverb"
+        },
+        {
           "text": "The captain ordered that the ship be turned around.",
           "note": null,
           "pattern": "verb + that-clause"
@@ -91,10 +97,19 @@
       ],
       "collocations": [
         {
+          "type": "verb + noun",
+          "items": [
+            "order an investigation",
+            "order a test",
+            "order the release of someone"
+          ]
+        },
+        {
           "type": "phrase",
           "items": [
             "order someone to do something",
-            "be ordered to leave"
+            "be ordered to leave",
+            "order someone out"
           ]
         }
       ],
@@ -170,13 +185,22 @@
           "items": [
             "order food",
             "order a meal",
-            "order a drink"
+            "order a drink",
+            "order takeout"
+          ]
+        },
+        {
+          "type": "verb + adverb",
+          "items": [
+            "order online",
+            "order in advance"
           ]
         },
         {
           "type": "phrase",
           "items": [
-            "order something online"
+            "order something from someone",
+            "order something for someone"
           ]
         }
       ],
@@ -224,6 +248,11 @@
         },
         {
           "text": "Order the words from shortest to longest.",
+          "note": null,
+          "pattern": "verb + object + preposition + object"
+        },
+        {
+          "text": "We ordered the photos by date.",
           "note": null,
           "pattern": "verb + object + preposition + object"
         }
@@ -286,12 +315,22 @@
       "incorrect": "She ordered to him to leave.",
       "correct": "She ordered him to leave.",
       "note": "Put the person directly after **order**, then **to** and a base form."
+    },
+    {
+      "incorrect": "We ordered for two coffees.",
+      "correct": "We ordered two coffees.",
+      "note": "The thing you ask for comes straight after **order**; **for** names the person it is for: *I ordered for both of us*."
     }
   ],
   "etymology": null,
-  "see_also": [],
+  "see_also": [
+    {
+      "slug": "order-around-phrv",
+      "note": null
+    }
+  ],
   "adaptation": {
-    "semantic": null,
+    "semantic": "**order** covers both commanding someone and asking for food or goods. Many languages use unrelated words for these, so check which sense is meant: *order a pizza* is not a command.",
     "grammar": null,
     "culture": null,
     "false_friends": null,
@@ -300,7 +339,7 @@
   "l1": {},
   "provenance": {
     "created": "2026-09-26T19:42:28Z",
-    "modified": "2026-10-25T01:16:00Z",
+    "modified": "2026-12-04T06:55:00Z",
     "drafted_by": "anthropic/claude-sonnet-5",
     "run_id": "20260926T194045Z-iujuq0",
     "reviews": [
@@ -342,6 +381,26 @@
         "file": "reviews/20260928T005620Z-jf8wvz/order-v.json",
         "ok": 42,
         "issues": 1,
+        "blocking": 0
+      },
+      {
+        "run_id": "20261204T062100Z-fkszoq",
+        "role": "reviewer-a",
+        "model": "claude-cli/claude-sonnet-5-5",
+        "date": "2026-12-04",
+        "file": "reviews/20261204T062100Z-fkszoq/order-v.json",
+        "ok": 40,
+        "issues": 5,
+        "blocking": 0
+      },
+      {
+        "run_id": "20261204T062100Z-fkszoq",
+        "role": "reviewer-b",
+        "model": "google/gemini-4-argon",
+        "date": "2026-12-04",
+        "file": "reviews/20261204T062100Z-fkszoq/order-v.json",
+        "ok": 43,
+        "issues": 2,
         "blocking": 0
       }
     ],

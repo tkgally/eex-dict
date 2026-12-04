@@ -1,629 +1,125 @@
 {
   "_doc": "OpenRouter spending ledger, see wiki/conventions.md section 5. Written only by tools/spend.py: 'check --cost' refuses an estimate that would exceed daily_cap_usd for the current UTC day, 'record --cost' appends the billed usage.cost of a call. At UTC midnight the day's total moves into history and spent_usd/calls reset. Amounts are US dollars rounded to 6 decimals.",
   "daily_cap_usd": 15.0,
-  "date": "2026-12-03",
-  "spent_usd": 1.766084,
+  "date": "2026-12-04",
+  "spent_usd": 0.314296,
   "calls": [
     {
-      "ts": "2026-12-03T06:24:13Z",
-      "run_id": "20261203T062122Z-wcy0xp",
+      "ts": "2026-12-04T06:23:13Z",
+      "run_id": "20261204T062100Z-fkszoq",
       "purpose": "pronounce_check:pronunciation-1",
       "model": "openai/gpt-6.1-sol",
-      "cost_usd": 0.009918,
-      "tokens_in": 314,
-      "tokens_out": 929
+      "cost_usd": 0.003178,
+      "tokens_in": 279,
+      "tokens_out": 262
     },
     {
-      "ts": "2026-12-03T06:24:17Z",
-      "run_id": "20261203T062122Z-wcy0xp",
+      "ts": "2026-12-04T06:23:16Z",
+      "run_id": "20261204T062100Z-fkszoq",
       "purpose": "pronounce_check:pronunciation-2",
       "model": "google/gemini-3.8-flash",
-      "cost_usd": 0.002614,
-      "tokens_in": 270,
-      "tokens_out": 643
+      "cost_usd": 0.001072,
+      "tokens_in": 239,
+      "tokens_out": 238
     },
     {
-      "ts": "2026-12-03T06:24:32Z",
-      "run_id": "20261203T062122Z-wcy0xp",
+      "ts": "2026-12-04T06:23:17Z",
+      "run_id": "20261204T062100Z-fkszoq",
       "purpose": "pronounce_check:pronunciation-3",
       "model": "deepseek/deepseek-v4-pro",
-      "cost_usd": 0.00103,
-      "tokens_in": 285,
-      "tokens_out": 515
+      "cost_usd": 0.000498,
+      "tokens_in": 250,
+      "tokens_out": 183
     },
     {
-      "ts": "2026-12-03T06:24:58Z",
-      "run_id": "20261203T062122Z-wcy0xp",
-      "purpose": "review:ethical-adj:reviewer-a",
+      "ts": "2026-12-04T06:23:45Z",
+      "run_id": "20261204T062100Z-fkszoq",
+      "purpose": "review:orange-adj:reviewer-b",
+      "model": "google/gemini-4-argon",
+      "cost_usd": 0.038824,
+      "tokens_in": 4381,
+      "tokens_out": 1065
+    },
+    {
+      "ts": "2026-12-04T06:23:47Z",
+      "run_id": "20261204T062100Z-fkszoq",
+      "purpose": "review:orange-adj:reviewer-a",
       "model": "claude-cli/claude-sonnet-5-5",
       "cost_usd": 0.0,
-      "tokens_in": 8800,
-      "tokens_out": 3472
+      "tokens_in": 8333,
+      "tokens_out": 3741
     },
     {
-      "ts": "2026-12-03T06:25:04Z",
-      "run_id": "20261203T062122Z-wcy0xp",
-      "purpose": "review:ethical-adj:reviewer-b",
+      "ts": "2026-12-04T06:24:12Z",
+      "run_id": "20261204T062100Z-fkszoq",
+      "purpose": "review:order-v:reviewer-b",
       "model": "google/gemini-4-argon",
-      "cost_usd": 0.059608,
-      "tokens_in": 4737,
-      "tokens_out": 2033
+      "cost_usd": 0.059356,
+      "tokens_in": 5664,
+      "tokens_out": 1835
     },
     {
-      "ts": "2026-12-03T06:25:50Z",
-      "run_id": "20261203T062122Z-wcy0xp",
-      "purpose": "review:even-adj:reviewer-a",
+      "ts": "2026-12-04T06:24:25Z",
+      "run_id": "20261204T062100Z-fkszoq",
+      "purpose": "review:order-v:reviewer-a",
       "model": "claude-cli/claude-sonnet-5-5",
       "cost_usd": 0.0,
-      "tokens_in": 10614,
-      "tokens_out": 7215
+      "tokens_in": 9904,
+      "tokens_out": 5837
     },
     {
-      "ts": "2026-12-03T06:25:53Z",
-      "run_id": "20261203T062122Z-wcy0xp",
-      "purpose": "review:even-adj:reviewer-b",
-      "model": "google/gemini-4-argon",
-      "cost_usd": 0.101068,
-      "tokens_in": 6247,
-      "tokens_out": 3804
-    },
-    {
-      "ts": "2026-12-03T06:26:15Z",
-      "run_id": "20261203T062122Z-wcy0xp",
-      "purpose": "review:evil-adj:reviewer-a",
+      "ts": "2026-12-04T06:24:59Z",
+      "run_id": "20261204T062100Z-fkszoq",
+      "purpose": "review:own-v:reviewer-a",
       "model": "claude-cli/claude-sonnet-5-5",
       "cost_usd": 0.0,
-      "tokens_in": 8849,
-      "tokens_out": 3451
+      "tokens_in": 10162,
+      "tokens_out": 5430
     },
     {
-      "ts": "2026-12-03T06:26:22Z",
-      "run_id": "20261203T062122Z-wcy0xp",
-      "purpose": "review:evil-adj:reviewer-b",
+      "ts": "2026-12-04T06:25:03Z",
+      "run_id": "20261204T062100Z-fkszoq",
+      "purpose": "review:own-v:reviewer-b",
       "model": "google/gemini-4-argon",
-      "cost_usd": 0.050812,
-      "tokens_in": 4788,
-      "tokens_out": 1583
+      "cost_usd": 0.082936,
+      "tokens_in": 5919,
+      "tokens_out": 2963
     },
     {
-      "ts": "2026-12-03T06:26:43Z",
-      "run_id": "20261203T062122Z-wcy0xp",
-      "purpose": "review:exhausted-adj:reviewer-b",
-      "model": "google/gemini-4-argon",
-      "cost_usd": 0.047448,
-      "tokens_in": 4712,
-      "tokens_out": 1430
-    },
-    {
-      "ts": "2026-12-03T06:26:48Z",
-      "run_id": "20261203T062122Z-wcy0xp",
-      "purpose": "review:exhausted-adj:reviewer-a",
+      "ts": "2026-12-04T06:25:21Z",
+      "run_id": "20261204T062100Z-fkszoq",
+      "purpose": "review:owner-n:reviewer-a",
       "model": "claude-cli/claude-sonnet-5-5",
       "cost_usd": 0.0,
-      "tokens_in": 8796,
-      "tokens_out": 3888
+      "tokens_in": 8668,
+      "tokens_out": 2839
     },
     {
-      "ts": "2026-12-03T06:27:07Z",
-      "run_id": "20261203T062122Z-wcy0xp",
-      "purpose": "review:expected-adj:reviewer-a",
+      "ts": "2026-12-04T06:25:31Z",
+      "run_id": "20261204T062100Z-fkszoq",
+      "purpose": "review:owner-n:reviewer-b",
+      "model": "google/gemini-4-argon",
+      "cost_usd": 0.056376,
+      "tokens_in": 4669,
+      "tokens_out": 1885
+    },
+    {
+      "ts": "2026-12-04T06:26:03Z",
+      "run_id": "20261204T062100Z-fkszoq",
+      "purpose": "review:pack-v:reviewer-b",
+      "model": "google/gemini-4-argon",
+      "cost_usd": 0.072056,
+      "tokens_in": 6414,
+      "tokens_out": 2320
+    },
+    {
+      "ts": "2026-12-04T06:26:14Z",
+      "run_id": "20261204T062100Z-fkszoq",
+      "purpose": "review:pack-v:reviewer-a",
       "model": "claude-cli/claude-sonnet-5-5",
       "cost_usd": 0.0,
-      "tokens_in": 8156,
-      "tokens_out": 2799
-    },
-    {
-      "ts": "2026-12-03T06:27:12Z",
-      "run_id": "20261203T062122Z-wcy0xp",
-      "purpose": "review:expected-adj:reviewer-b",
-      "model": "google/gemini-4-argon",
-      "cost_usd": 0.037324,
-      "tokens_in": 4246,
-      "tokens_out": 1017
-    },
-    {
-      "ts": "2026-12-03T06:27:35Z",
-      "run_id": "20261203T062122Z-wcy0xp",
-      "purpose": "review:expecting-adj:reviewer-b",
-      "model": "google/gemini-4-argon",
-      "cost_usd": 0.042324,
-      "tokens_in": 4131,
-      "tokens_out": 1290
-    },
-    {
-      "ts": "2026-12-03T06:27:40Z",
-      "run_id": "20261203T062122Z-wcy0xp",
-      "purpose": "review:expecting-adj:reviewer-a",
-      "model": "claude-cli/claude-sonnet-5-5",
-      "cost_usd": 0.0,
-      "tokens_in": 18744,
-      "tokens_out": 4545
-    },
-    {
-      "ts": "2026-12-03T06:27:56Z",
-      "run_id": "20261203T062122Z-wcy0xp",
-      "purpose": "review:experienced-adj:reviewer-a",
-      "model": "claude-cli/claude-sonnet-5-5",
-      "cost_usd": 0.0,
-      "tokens_in": 8329,
-      "tokens_out": 2546
-    },
-    {
-      "ts": "2026-12-03T06:27:59Z",
-      "run_id": "20261203T062122Z-wcy0xp",
-      "purpose": "review:experienced-adj:reviewer-b",
-      "model": "google/gemini-4-argon",
-      "cost_usd": 0.038272,
-      "tokens_in": 4378,
-      "tokens_out": 1038
-    },
-    {
-      "ts": "2026-12-03T06:28:21Z",
-      "run_id": "20261203T062122Z-wcy0xp",
-      "purpose": "review:extensive-adj:reviewer-b",
-      "model": "google/gemini-4-argon",
-      "cost_usd": 0.048272,
-      "tokens_in": 4758,
-      "tokens_out": 1462
-    },
-    {
-      "ts": "2026-12-03T06:28:22Z",
-      "run_id": "20261203T062122Z-wcy0xp",
-      "purpose": "review:extensive-adj:reviewer-a",
-      "model": "claude-cli/claude-sonnet-5-5",
-      "cost_usd": 0.0,
-      "tokens_in": 8797,
-      "tokens_out": 3572
-    },
-    {
-      "ts": "2026-12-03T06:28:41Z",
-      "run_id": "20261203T062122Z-wcy0xp",
-      "purpose": "review:extraordinary-adj:reviewer-b",
-      "model": "google/gemini-4-argon",
-      "cost_usd": 0.047684,
-      "tokens_in": 4786,
-      "tokens_out": 1427
-    },
-    {
-      "ts": "2026-12-03T06:28:49Z",
-      "run_id": "20261203T062122Z-wcy0xp",
-      "purpose": "review:extraordinary-adj:reviewer-a",
-      "model": "claude-cli/claude-sonnet-5-5",
-      "cost_usd": 0.0,
-      "tokens_in": 8895,
-      "tokens_out": 4360
-    },
-    {
-      "ts": "2026-12-03T06:29:19Z",
-      "run_id": "20261203T062122Z-wcy0xp",
-      "purpose": "review:extreme-adj:reviewer-b",
-      "model": "google/gemini-4-argon",
-      "cost_usd": 0.06926,
-      "tokens_in": 5670,
-      "tokens_out": 2329
-    },
-    {
-      "ts": "2026-12-03T06:29:22Z",
-      "run_id": "20261203T062122Z-wcy0xp",
-      "purpose": "review:extreme-adj:reviewer-a",
-      "model": "claude-cli/claude-sonnet-5-5",
-      "cost_usd": 0.0,
-      "tokens_in": 9987,
-      "tokens_out": 5533
-    },
-    {
-      "ts": "2026-12-03T06:29:55Z",
-      "run_id": "20261203T062122Z-wcy0xp",
-      "purpose": "review:fake-adj:reviewer-a",
-      "model": "claude-cli/claude-sonnet-5-5",
-      "cost_usd": 0.0,
-      "tokens_in": 9415,
-      "tokens_out": 5114
-    },
-    {
-      "ts": "2026-12-03T06:29:57Z",
-      "run_id": "20261203T062122Z-wcy0xp",
-      "purpose": "review:fake-adj:reviewer-b",
-      "model": "google/gemini-4-argon",
-      "cost_usd": 0.061708,
-      "tokens_in": 5262,
-      "tokens_out": 2033
-    },
-    {
-      "ts": "2026-12-03T06:30:26Z",
-      "run_id": "20261203T062122Z-wcy0xp",
-      "purpose": "review:fantastic-adj:reviewer-b",
-      "model": "google/gemini-4-argon",
-      "cost_usd": 0.058924,
-      "tokens_in": 5271,
-      "tokens_out": 1892
-    },
-    {
-      "ts": "2026-12-03T06:30:27Z",
-      "run_id": "20261203T062122Z-wcy0xp",
-      "purpose": "review:fantastic-adj:reviewer-a",
-      "model": "claude-cli/claude-sonnet-5-5",
-      "cost_usd": 0.0,
-      "tokens_in": 9496,
-      "tokens_out": 4705
-    },
-    {
-      "ts": "2026-12-03T06:36:58Z",
-      "run_id": "20261203T063552Z-wcy0xp",
-      "purpose": "review:okay-adv:reviewer-b",
-      "model": "google/gemini-4-argon",
-      "cost_usd": 0.0379,
-      "tokens_in": 4445,
-      "tokens_out": 1006
-    },
-    {
-      "ts": "2026-12-03T06:36:59Z",
-      "run_id": "20261203T063552Z-wcy0xp",
-      "purpose": "review:okay-adv:reviewer-a",
-      "model": "claude-cli/claude-sonnet-5-5",
-      "cost_usd": 0.0,
-      "tokens_in": 8410,
-      "tokens_out": 3389
-    },
-    {
-      "ts": "2026-12-03T06:37:26Z",
-      "run_id": "20261203T063552Z-wcy0xp",
-      "purpose": "review:okay-interj:reviewer-a",
-      "model": "claude-cli/claude-sonnet-5-5",
-      "cost_usd": 0.0,
-      "tokens_in": 9447,
-      "tokens_out": 4441
-    },
-    {
-      "ts": "2026-12-03T06:37:30Z",
-      "run_id": "20261203T063552Z-wcy0xp",
-      "purpose": "review:okay-interj:reviewer-b",
-      "model": "google/gemini-4-argon",
-      "cost_usd": 0.058716,
-      "tokens_in": 5269,
-      "tokens_out": 1882
-    },
-    {
-      "ts": "2026-12-03T06:38:16Z",
-      "run_id": "20261203T063552Z-wcy0xp",
-      "purpose": "review:once-adv:reviewer-b",
-      "model": "google/gemini-4-argon",
-      "cost_usd": 0.09236,
-      "tokens_in": 7340,
-      "tokens_out": 3150
-    },
-    {
-      "ts": "2026-12-03T06:38:25Z",
-      "run_id": "20261203T063552Z-wcy0xp",
-      "purpose": "review:once-adv:reviewer-a",
-      "model": "claude-cli/claude-sonnet-5-5",
-      "cost_usd": 0.0,
-      "tokens_in": 11906,
-      "tokens_out": 8877
-    },
-    {
-      "ts": "2026-12-03T06:38:47Z",
-      "run_id": "20261203T063552Z-wcy0xp",
-      "purpose": "review:online-adj:reviewer-b",
-      "model": "google/gemini-4-argon",
-      "cost_usd": 0.052976,
-      "tokens_in": 4849,
-      "tokens_out": 1679
-    },
-    {
-      "ts": "2026-12-03T06:38:54Z",
-      "run_id": "20261203T063552Z-wcy0xp",
-      "purpose": "review:online-adj:reviewer-a",
-      "model": "claude-cli/claude-sonnet-5-5",
-      "cost_usd": 0.0,
-      "tokens_in": 8876,
-      "tokens_out": 4327
-    },
-    {
-      "ts": "2026-12-03T06:39:26Z",
-      "run_id": "20261203T063552Z-wcy0xp",
-      "purpose": "review:opinion-n:reviewer-b",
-      "model": "google/gemini-4-argon",
-      "cost_usd": 0.070068,
-      "tokens_in": 6007,
-      "tokens_out": 2302
-    },
-    {
-      "ts": "2026-12-03T06:39:28Z",
-      "run_id": "20261203T063552Z-wcy0xp",
-      "purpose": "review:opinion-n:reviewer-a",
-      "model": "claude-cli/claude-sonnet-5-5",
-      "cost_usd": 0.0,
-      "tokens_in": 10335,
-      "tokens_out": 5622
-    },
-    {
-      "ts": "2026-12-03T06:39:50Z",
-      "run_id": "20261203T063552Z-wcy0xp",
-      "purpose": "review:opportunity-n:reviewer-a",
-      "model": "claude-cli/claude-sonnet-5-5",
-      "cost_usd": 0.0,
-      "tokens_in": 9679,
-      "tokens_out": 3766
-    },
-    {
-      "ts": "2026-12-03T06:40:08Z",
-      "run_id": "20261203T063552Z-wcy0xp",
-      "purpose": "review:opportunity-n:reviewer-b",
-      "model": "google/gemini-4-argon",
-      "cost_usd": 0.073104,
-      "tokens_in": 5421,
-      "tokens_out": 2571
-    },
-    {
-      "ts": "2026-12-03T06:45:57Z",
-      "run_id": "20261203T064359Z-wcy0xp",
-      "purpose": "pronounce_check:pronunciation-1",
-      "model": "openai/gpt-6.1-sol",
-      "cost_usd": 0.007294,
-      "tokens_in": 312,
-      "tokens_out": 667
-    },
-    {
-      "ts": "2026-12-03T06:46:01Z",
-      "run_id": "20261203T064359Z-wcy0xp",
-      "purpose": "pronounce_check:pronunciation-2",
-      "model": "google/gemini-3.8-flash",
-      "cost_usd": 0.002494,
-      "tokens_in": 270,
-      "tokens_out": 611
-    },
-    {
-      "ts": "2026-12-03T06:46:05Z",
-      "run_id": "20261203T064359Z-wcy0xp",
-      "purpose": "pronounce_check:pronunciation-3",
-      "model": "deepseek/deepseek-v4-pro",
-      "cost_usd": 0.001108,
-      "tokens_in": 288,
-      "tokens_out": 565
-    },
-    {
-      "ts": "2026-12-03T06:46:28Z",
-      "run_id": "20261203T064359Z-wcy0xp",
-      "purpose": "review:fashionable-adj:reviewer-a",
-      "model": "claude-cli/claude-sonnet-5-5",
-      "cost_usd": 0.0,
-      "tokens_in": 8767,
-      "tokens_out": 3070
-    },
-    {
-      "ts": "2026-12-03T06:46:43Z",
-      "run_id": "20261203T064359Z-wcy0xp",
-      "purpose": "review:fashionable-adj:reviewer-b",
-      "model": "google/gemini-4-argon",
-      "cost_usd": 0.058124,
-      "tokens_in": 4706,
-      "tokens_out": 1965
-    },
-    {
-      "ts": "2026-12-03T06:47:02Z",
-      "run_id": "20261203T064359Z-wcy0xp",
-      "purpose": "review:fed-up-adj:reviewer-a",
-      "model": "claude-cli/claude-sonnet-5-5",
-      "cost_usd": 0.0,
-      "tokens_in": 8260,
-      "tokens_out": 2738
-    },
-    {
-      "ts": "2026-12-03T06:47:02Z",
-      "run_id": "20261203T064359Z-wcy0xp",
-      "purpose": "review:fed-up-adj:reviewer-b",
-      "model": "google/gemini-4-argon",
-      "cost_usd": 0.040792,
-      "tokens_in": 4323,
-      "tokens_out": 1175
-    },
-    {
-      "ts": "2026-12-03T06:47:35Z",
-      "run_id": "20261203T064359Z-wcy0xp",
-      "purpose": "review:finished-adj:reviewer-b",
-      "model": "google/gemini-4-argon",
-      "cost_usd": 0.059816,
-      "tokens_in": 5174,
-      "tokens_out": 1956
-    },
-    {
-      "ts": "2026-12-03T06:47:35Z",
-      "run_id": "20261203T064359Z-wcy0xp",
-      "purpose": "review:finished-adj:reviewer-a",
-      "model": "claude-cli/claude-sonnet-5-5",
-      "cost_usd": 0.0,
-      "tokens_in": 9312,
-      "tokens_out": 5244
-    },
-    {
-      "ts": "2026-12-03T06:48:06Z",
-      "run_id": "20261203T064359Z-wcy0xp",
-      "purpose": "review:firm-adj:reviewer-a",
-      "model": "claude-cli/claude-sonnet-5-5",
-      "cost_usd": 0.0,
-      "tokens_in": 9991,
-      "tokens_out": 4895
-    },
-    {
-      "ts": "2026-12-03T06:48:20Z",
-      "run_id": "20261203T064359Z-wcy0xp",
-      "purpose": "review:firm-adj:reviewer-b",
-      "model": "google/gemini-4-argon",
-      "cost_usd": 0.083888,
-      "tokens_in": 5717,
-      "tokens_out": 3051
-    },
-    {
-      "ts": "2026-12-03T06:48:56Z",
-      "run_id": "20261203T064359Z-wcy0xp",
-      "purpose": "review:fixed-adj:reviewer-a",
-      "model": "claude-cli/claude-sonnet-5-5",
-      "cost_usd": 0.0,
-      "tokens_in": 9692,
-      "tokens_out": 5783
-    },
-    {
-      "ts": "2026-12-03T06:48:58Z",
-      "run_id": "20261203T064359Z-wcy0xp",
-      "purpose": "review:fixed-adj:reviewer-b",
-      "model": "google/gemini-4-argon",
-      "cost_usd": 0.0694,
-      "tokens_in": 5450,
-      "tokens_out": 2380
-    },
-    {
-      "ts": "2026-12-03T06:49:21Z",
-      "run_id": "20261203T064359Z-wcy0xp",
-      "purpose": "review:fluent-adj:reviewer-b",
-      "model": "google/gemini-4-argon",
-      "cost_usd": 0.05276,
-      "tokens_in": 4700,
-      "tokens_out": 1698
-    },
-    {
-      "ts": "2026-12-03T06:49:23Z",
-      "run_id": "20261203T064359Z-wcy0xp",
-      "purpose": "review:fluent-adj:reviewer-a",
-      "model": "claude-cli/claude-sonnet-5-5",
-      "cost_usd": 0.0,
-      "tokens_in": 20051,
-      "tokens_out": 4669
-    },
-    {
-      "ts": "2026-12-03T06:49:42Z",
-      "run_id": "20261203T064359Z-wcy0xp",
-      "purpose": "review:focused-adj:reviewer-b",
-      "model": "google/gemini-4-argon",
-      "cost_usd": 0.045772,
-      "tokens_in": 4718,
-      "tokens_out": 1345
-    },
-    {
-      "ts": "2026-12-03T06:49:48Z",
-      "run_id": "20261203T064359Z-wcy0xp",
-      "purpose": "review:focused-adj:reviewer-a",
-      "model": "claude-cli/claude-sonnet-5-5",
-      "cost_usd": 0.0,
-      "tokens_in": 8734,
-      "tokens_out": 3739
-    },
-    {
-      "ts": "2026-12-03T06:50:09Z",
-      "run_id": "20261203T064359Z-wcy0xp",
-      "purpose": "review:foggy-adj:reviewer-b",
-      "model": "google/gemini-4-argon",
-      "cost_usd": 0.049312,
-      "tokens_in": 4573,
-      "tokens_out": 1551
-    },
-    {
-      "ts": "2026-12-03T06:50:11Z",
-      "run_id": "20261203T064359Z-wcy0xp",
-      "purpose": "review:foggy-adj:reviewer-a",
-      "model": "claude-cli/claude-sonnet-5-5",
-      "cost_usd": 0.0,
-      "tokens_in": 8575,
-      "tokens_out": 3699
-    },
-    {
-      "ts": "2026-12-03T06:50:45Z",
-      "run_id": "20261203T064359Z-wcy0xp",
-      "purpose": "review:fond-adj:reviewer-a",
-      "model": "claude-cli/claude-sonnet-5-5",
-      "cost_usd": 0.0,
-      "tokens_in": 9768,
-      "tokens_out": 5538
-    },
-    {
-      "ts": "2026-12-03T06:50:53Z",
-      "run_id": "20261203T064359Z-wcy0xp",
-      "purpose": "review:fond-adj:reviewer-b",
-      "model": "google/gemini-4-argon",
-      "cost_usd": 0.083144,
-      "tokens_in": 5541,
-      "tokens_out": 3049
-    },
-    {
-      "ts": "2026-12-03T06:51:23Z",
-      "run_id": "20261203T064359Z-wcy0xp",
-      "purpose": "review:forbidden-adj:reviewer-b",
-      "model": "google/gemini-4-argon",
-      "cost_usd": 0.0545,
-      "tokens_in": 4665,
-      "tokens_out": 1792
-    },
-    {
-      "ts": "2026-12-03T06:51:24Z",
-      "run_id": "20261203T064359Z-wcy0xp",
-      "purpose": "review:forbidden-adj:reviewer-a",
-      "model": "claude-cli/claude-sonnet-5-5",
-      "cost_usd": 0.0,
-      "tokens_in": 8728,
-      "tokens_out": 4894
-    },
-    {
-      "ts": "2026-12-03T06:51:46Z",
-      "run_id": "20261203T064359Z-wcy0xp",
-      "purpose": "review:forced-adj:reviewer-a",
-      "model": "claude-cli/claude-sonnet-5-5",
-      "cost_usd": 0.0,
-      "tokens_in": 8660,
-      "tokens_out": 3487
-    },
-    {
-      "ts": "2026-12-03T06:51:51Z",
-      "run_id": "20261203T064359Z-wcy0xp",
-      "purpose": "review:forced-adj:reviewer-b",
-      "model": "google/gemini-4-argon",
-      "cost_usd": 0.045548,
-      "tokens_in": 4662,
-      "tokens_out": 1345
-    },
-    {
-      "ts": "2026-12-03T06:52:10Z",
-      "run_id": "20261203T064359Z-wcy0xp",
-      "purpose": "review:fortunate-adj:reviewer-b",
-      "model": "google/gemini-4-argon",
-      "cost_usd": 0.04054,
-      "tokens_in": 4315,
-      "tokens_out": 1164
-    },
-    {
-      "ts": "2026-12-03T06:52:13Z",
-      "run_id": "20261203T064359Z-wcy0xp",
-      "purpose": "review:fortunate-adj:reviewer-a",
-      "model": "claude-cli/claude-sonnet-5-5",
-      "cost_usd": 0.0,
-      "tokens_in": 8264,
-      "tokens_out": 3310
-    },
-    {
-      "ts": "2026-12-03T06:58:14Z",
-      "run_id": "20261203T065714Z-wcy0xp",
-      "purpose": "band-vote:chunk000",
-      "model": "openai/gpt-5.6-terra",
-      "cost_usd": 0.005836,
-      "tokens_in": 1022,
-      "tokens_out": 316
-    },
-    {
-      "ts": "2026-12-03T06:58:15Z",
-      "run_id": "20261203T065714Z-wcy0xp",
-      "purpose": "band-vote:chunk000",
-      "model": "google/gemini-3.8-flash",
-      "cost_usd": 0.002791,
-      "tokens_in": 1086,
-      "tokens_out": 527
-    },
-    {
-      "ts": "2026-12-03T06:58:16Z",
-      "run_id": "20261203T065714Z-wcy0xp",
-      "purpose": "band-vote:chunk000",
-      "model": "deepseek/deepseek-v4-pro",
-      "cost_usd": 0.001575,
-      "tokens_in": 990,
-      "tokens_out": 461
+      "tokens_in": 10826,
+      "tokens_out": 6908
     }
   ],
   "history": {
@@ -702,6 +198,7 @@
     "2026-11-29": 1.45036,
     "2026-11-30": 0.640424,
     "2026-12-01": 1.123634,
-    "2026-12-02": 2.147747
+    "2026-12-02": 2.147747,
+    "2026-12-03": 1.766084
   }
 }
