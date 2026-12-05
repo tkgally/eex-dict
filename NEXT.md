@@ -1,11 +1,11 @@
 # NEXT.md — baton (cap 60 lines and 1,000 words; rewrite, don't append; history lives in wiki/log.md)
 
-*Rewritten 2026-12-05 after run mx77zw, cycle 3 (closure).*
+*Rewritten 2026-12-05 after run mx77zw, cycle 4 (originality).*
 
 ## State
 
 - 4,964 entries, all `reviewed`. Site checked 2026-12-04. Milestone 1 done; closure open, bands 1 and 2 only (A3); `closure` source empty; `family` rows now, then `crossref`. Weekly digest written 2026-12-05; next due 2026-12-12.
-- Spend 2026-12-05: US$1.72 of US$15 so far. Originality: last 2026-11-30 (`shirt-n` rewritten).
+- Spend 2026-12-05: US$1.73 of US$15 so far. Originality: last 2026-12-05 (no rewrite).
 - Reviewer A: Claude, $0; on failure `--roles reviewer-a`. Reviewer B: [model-refresh](wiki/decisions/model-refresh-2026-10-25.md).
 
 ## Queue (top-down)
