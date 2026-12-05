@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-05] review | coverage pass on package, page, pain, paint, and pair
+
+Run 20261205T062105Z-mx77zw, cycle 1. B1 coverage pass (473 done). Added: `paint-n` sense 3 (American, informal, basketball: *in the paint*); `pair-n` sense 5 (cards: *a pair of kings*) and phrases *only have one pair of hands*, *a safe pair of hands* (British); `pain-n` phrases *be at pains to do something*, *growing pains*, collocation *labor pains*; `package-n` phrase *the whole package*, and sense 3 now covers plans and benefits agreed on together, not only things sold for one price. `pain-n` sense 2 now uncountable; `paint-v` and `paint-n` definitions no longer lean on *paint* or *with a brush*. Duplicate notes removed (`pain-n`, `pair-n` adaptation; `page-n` usage note). `page-n-2` (servant; *page boy*) noted for hand-claiming. Weekly digest written (`journal/digest-2026-12-05.md`). 29 issues (4 blocking); 36 decisions (28 applied, 8 rejected). Spend: US$0.51.
+
 ## [2026-12-04] build | six band-2 adjectives, apparent to fried
 
 Run 20261204T065000Z-fkszoq, cycle 4 (six, under the cap, to keep the run's last cycle within context). Built and reviewed `apparent`, `banned`, `distracted`, `forward`, `freezing`, `fried`. 24 issues (4 blocking); 24 decisions (20 applied, 4 rejected). `freezing-adj`: *freezing cold* treated as an adverb-like use (example and collocation removed, usage note says so); sense 2 signpost *below zero* was wrong for Fahrenheit, now *for weather*, with an explanation for *freezing rain* and *freezing fog*. `distracted-adj` now covers outside causes (noise). `fried-adj` sense 3 also before a noun. `apparent-adj` has a semantic adaptation note on its two senses. All 12 transcriptions verified. Four NO-SENSE back-links placed by hand; `bold-adj` dropped from `forward-adj`; `frozen-adj` now a synonym of `freezing-adj` both ways. Spend: US$0.32.
