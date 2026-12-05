@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-05] originality | ten sampled fields, no rewrite
+
+Run 20261205T065519Z-mx77zw, cycle 4 (forced: run 920). Ten fields sampled (`factory-n` usage note; definitions in `drill-v`, `edge-n` phrase, `hold-v`, `experience-n`, `promise-n`, `toward-prep`, `increase-v`, `language-n`, `listen-v`). Exact-phrase searches found no published match: 6 original, 4 generic-overlap (`hold-v` 9, `promise-n` 3, `toward-prep` 2, `increase-v` 1: plain wording close in idea to learner-dictionary senses, not the same words). Reviewer B answered *cannot tell* on 8, *original* on 2, named no source. Recorded in `reviews/originality/2026-12-05.md`. Spend: US$0.01.
+
 ## [2026-12-05] closure | twelve family adjectives, gone to identical
 
 Run 20261205T064407Z-mx77zw, cycle 3. `closure` source empty; `family` rows built: `gone`, `grown`, `handy`, `harmful`, `harmless`, `historical`, `homeless`, `homemade`, `hopeful`, `hopeless`, `ideal`, `identical`. 40 issues (1 blocking); 40 decisions (28 applied, 12 rejected). Blocking: a spider claim in `harmless-adj` replaced. `gone-adj` usage note dropped (its learner error holds *is gone* versus *has gone*); `hopeless-adj` sense 3 now covers poor quality; `harmful-adj` and `hopeless-adj` definitions no longer use *harm*, *hope*. `homemade-adj` American IPA disputed (panel 1/4, CMU two equal stresses): flagged, curator line, stress-shift note. `make-v` dropped from `homemade-adj` family. Six NO-SENSE back-links placed by hand (`dead` 1, `adult` 1, `grown-up` 1, `safe` 2, `terrible` 4, `similar` 1). Spend: US$0.60.
