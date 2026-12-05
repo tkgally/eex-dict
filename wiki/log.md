@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-05] closure | twelve family adjectives, gone to identical
+
+Run 20261205T064407Z-mx77zw, cycle 3. `closure` source empty; `family` rows built: `gone`, `grown`, `handy`, `harmful`, `harmless`, `historical`, `homeless`, `homemade`, `hopeful`, `hopeless`, `ideal`, `identical`. 40 issues (1 blocking); 40 decisions (28 applied, 12 rejected). Blocking: a spider claim in `harmless-adj` replaced. `gone-adj` usage note dropped (its learner error holds *is gone* versus *has gone*); `hopeless-adj` sense 3 now covers poor quality; `harmful-adj` and `hopeless-adj` definitions no longer use *harm*, *hope*. `homemade-adj` American IPA disputed (panel 1/4, CMU two equal stresses): flagged, curator line, stress-shift note. `make-v` dropped from `homemade-adj` family. Six NO-SENSE back-links placed by hand (`dead` 1, `adult` 1, `grown-up` 1, `safe` 2, `terrible` 4, `similar` 1). Spend: US$0.60.
+
 ## [2026-12-05] build | twelve band-2 adjectives, frightened to glad
 
 Run 20261205T063150Z-mx77zw, cycle 2. Built and reviewed `frightened`, `frightening`, `front`, `frustrated`, `fundamental`, `furious`, `gay`, `genetic`, `genuine`, `gifted`, `given`, `glad`. 63 issues (13 blocking); 67 decisions (54 applied, 13 rejected). `front-adj` no longer defines *front* with *front*. `gay-adj` old sense now *gayer*, *gayest*; the offensive *bad, stupid* sense keeps a usage-note warning, not an explanation. `fundamental-adj` two senses merged. `given-adj` sense 1 now covers *at any given time* (*particular*); see-also to queued `given-name-n`. `glad of` labeled British. Reviewer A's *comparative with more is not a code* rejected six times (house fence). Five NO-SENSE back-links placed by hand (`cheerful-adj` 1, `false-adj` 2, `honest-adj` 2, `bright-adj` 3, `particular-adj` 1). Spend: US$0.61.
