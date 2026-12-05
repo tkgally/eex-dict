@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-05] build | twelve band-2 adjectives, frightened to glad
+
+Run 20261205T063150Z-mx77zw, cycle 2. Built and reviewed `frightened`, `frightening`, `front`, `frustrated`, `fundamental`, `furious`, `gay`, `genetic`, `genuine`, `gifted`, `given`, `glad`. 63 issues (13 blocking); 67 decisions (54 applied, 13 rejected). `front-adj` no longer defines *front* with *front*. `gay-adj` old sense now *gayer*, *gayest*; the offensive *bad, stupid* sense keeps a usage-note warning, not an explanation. `fundamental-adj` two senses merged. `given-adj` sense 1 now covers *at any given time* (*particular*); see-also to queued `given-name-n`. `glad of` labeled British. Reviewer A's *comparative with more is not a code* rejected six times (house fence). Five NO-SENSE back-links placed by hand (`cheerful-adj` 1, `false-adj` 2, `honest-adj` 2, `bright-adj` 3, `particular-adj` 1). Spend: US$0.61.
+
 ## [2026-12-05] review | coverage pass on package, page, pain, paint, and pair
 
 Run 20261205T062105Z-mx77zw, cycle 1. B1 coverage pass (473 done). Added: `paint-n` sense 3 (American, informal, basketball: *in the paint*); `pair-n` sense 5 (cards: *a pair of kings*) and phrases *only have one pair of hands*, *a safe pair of hands* (British); `pain-n` phrases *be at pains to do something*, *growing pains*, collocation *labor pains*; `package-n` phrase *the whole package*, and sense 3 now covers plans and benefits agreed on together, not only things sold for one price. `pain-n` sense 2 now uncountable; `paint-v` and `paint-n` definitions no longer lean on *paint* or *with a brush*. Duplicate notes removed (`pain-n`, `pair-n` adaptation; `page-n` usage note). `page-n-2` (servant; *page boy*) noted for hand-claiming. Weekly digest written (`journal/digest-2026-12-05.md`). 29 issues (4 blocking); 36 decisions (28 applied, 8 rejected). Spend: US$0.51.
