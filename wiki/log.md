@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-06] review | coverage pass on pants, parent, park, and particular
+
+Run 20261206T063657Z-q2vcwz, cycle 2. B1 coverage pass (479 done). Added: `pants-n` sense 3 (British, very informal: *absolute pants*), phrase *keep your pants on* (American); `parent-n` sense 4 (computing: *parent folder*); `park-n` sense 5 (gear position: *in park*), phrase *knock something out of the park*; `park-v` subsenses 2a (*park a question* for later) and 2b (*park yourself*, sit down); `particular-adj` sense 4 (*particular to*, formal). Fixed: `particular-adj` *anything in particular* explanation (blocking), definitions of senses 1 and 3; `particularly-adv` sense 1 definition. Duplicate notes removed (`pants-n` usage note and grammar adaptation; `parent-n` false-friends note); `park-v` adaptation moved to false friends without an origin claim. 36 issues (4 blocking); 36 decisions (28 applied, 8 rejected). Spend: US$0.40.
+
 ## [2026-12-06] build | twelve adjectives, global to impressive
 
 Run 20261206T062102Z-q2vcwz, cycle 1. Built from the queue: `global`, `golden`, `good-looking`, `grand`, `gross`, `hardworking`, `harsh`, `head`, `historic`, `horizontal`, `immediate`, `impressive` (all band 2). 78 issues (6 blocking); 78 decisions (67 applied, 11 rejected, none escalated). Blocking: `gross-adj` core idea said *large* (contradicted its false-friends note) and sense 2 did not cover weight; `harsh-adj` chemical meaning split into its own sense 4 and the *harsh reality* sense lost *attributive only*. Added after review: `grand-adj` sense 4 (*too grand to*, disapproving). Rejected: *golden rule* (keyed under *rule*), *comparative with more* objections (fence). `good-looking` added to the inflection exceptions (*better-looking*). All transcriptions verified. Twelve NO-SENSE back-links placed by hand; `general-adj` dropped from `global-adj`. Spend: US$0.67.

@@ -10,7 +10,7 @@
     "american": {
       "ipa": "ˈpɛr.ənt",
       "source": "model:anthropic/claude-sonnet-5",
-      "checked_by": "agreement:3/4;cmudict:agree",
+      "checked_by": "agreement:4/4;cmudict:agree",
       "status": "verified"
     },
     "british": {
@@ -44,7 +44,7 @@
     "currency": [],
     "attitude": []
   },
-  "core_idea": "A **parent** is one that produces or controls another: a mother or father, an animal or plant with young, or a company that owns another.",
+  "core_idea": "A **parent** is a mother or father, and also an animal, plant, company, or folder that produces, owns, or holds another of its kind.",
   "senses": [
     {
       "n": 1,
@@ -220,7 +220,7 @@
           "pattern": null
         },
         {
-          "text": "The parent company decided to sell the shop.",
+          "text": "The parent company decided to sell the business.",
           "note": null,
           "pattern": null
         }
@@ -230,6 +230,64 @@
           "type": "noun + noun",
           "items": [
             "a parent company"
+          ]
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "compare": [],
+      "subsenses": [],
+      "adaptation": {
+        "semantic": null,
+        "grammar": null,
+        "culture": null,
+        "false_friends": null,
+        "pronunciation": null
+      },
+      "l1": {}
+    },
+    {
+      "n": 4,
+      "signpost": "folder or window",
+      "definition": "a folder that holds another folder, or a window that another window opens from",
+      "explanation": null,
+      "grammar": {
+        "countability": "countable",
+        "transitivity": null,
+        "codes": [
+          "often before another noun"
+        ],
+        "patterns": []
+      },
+      "labels": {
+        "register": [],
+        "region": [],
+        "domain": [
+          "computing"
+        ],
+        "currency": [],
+        "attitude": []
+      },
+      "pronunciation": null,
+      "examples": [
+        {
+          "text": "Move the file up to the parent folder.",
+          "note": null,
+          "pattern": null
+        },
+        {
+          "text": "A small window opened on top of its parent window.",
+          "note": null,
+          "pattern": null
+        }
+      ],
+      "collocations": [
+        {
+          "type": "noun + noun",
+          "items": [
+            "a parent folder",
+            "a parent directory",
+            "a parent window"
           ]
         }
       ],
@@ -271,11 +329,11 @@
     }
   ],
   "synonym_discrimination": null,
-  "usage_note": "In everyday speech, the plural **parents** is much more common than **parent**; the singular is used for one mother or father (*a single parent*) and in general statements (*every parent knows this*). **Parents** never means other relatives.",
+  "usage_note": "In everyday speech, the plural **parents** is much more common than **parent**; the singular is used for one mother or father (*a single parent*) and in general statements (*every parent knows this*).",
   "learner_errors": [
     {
-      "incorrect": "All my parents came to the wedding, even my cousins.",
-      "correct": "All my relatives came to the wedding, even my cousins.",
+      "incorrect": "My parents came to the wedding, even my cousins.",
+      "correct": "My relatives came to the wedding, even my cousins.",
       "note": "**Parents** means only your mother and father; other family members are **relatives**."
     }
   ],
@@ -302,13 +360,13 @@
     "semantic": null,
     "grammar": null,
     "culture": null,
-    "false_friends": "In some languages a word like **parent** means any relative. In English **parents** are only a mother and a father; aunts, uncles, and cousins are **relatives**.",
+    "false_friends": null,
     "pronunciation": null
   },
   "l1": {},
   "provenance": {
     "created": "2026-10-06T05:21:53Z",
-    "modified": "2026-10-17T12:46:57Z",
+    "modified": "2026-12-06T06:42:59Z",
     "drafted_by": "anthropic/claude-sonnet-5",
     "run_id": "20261006T051846Z-favc2y",
     "reviews": [
@@ -349,6 +407,26 @@
         "date": "2026-10-17",
         "file": "reviews/20261017T124414Z-1vmuqi/parent-n.json",
         "ok": 42,
+        "issues": 1,
+        "blocking": 0
+      },
+      {
+        "run_id": "20261206T063657Z-q2vcwz",
+        "role": "reviewer-a",
+        "model": "claude-cli/claude-sonnet-5-5",
+        "date": "2026-12-06",
+        "file": "reviews/20261206T063657Z-q2vcwz/parent-n.json",
+        "ok": 48,
+        "issues": 6,
+        "blocking": 0
+      },
+      {
+        "run_id": "20261206T063657Z-q2vcwz",
+        "role": "reviewer-b",
+        "model": "google/gemini-4-argon",
+        "date": "2026-12-06",
+        "file": "reviews/20261206T063657Z-q2vcwz/parent-n.json",
+        "ok": 53,
         "issues": 1,
         "blocking": 0
       }
