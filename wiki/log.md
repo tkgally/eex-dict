@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-06] build | twelve adjectives, global to impressive
+
+Run 20261206T062102Z-q2vcwz, cycle 1. Built from the queue: `global`, `golden`, `good-looking`, `grand`, `gross`, `hardworking`, `harsh`, `head`, `historic`, `horizontal`, `immediate`, `impressive` (all band 2). 78 issues (6 blocking); 78 decisions (67 applied, 11 rejected, none escalated). Blocking: `gross-adj` core idea said *large* (contradicted its false-friends note) and sense 2 did not cover weight; `harsh-adj` chemical meaning split into its own sense 4 and the *harsh reality* sense lost *attributive only*. Added after review: `grand-adj` sense 4 (*too grand to*, disapproving). Rejected: *golden rule* (keyed under *rule*), *comparative with more* objections (fence). `good-looking` added to the inflection exceptions (*better-looking*). All transcriptions verified. Twelve NO-SENSE back-links placed by hand; `general-adj` dropped from `global-adj`. Spend: US$0.67.
+
 ## [2026-12-05] originality | ten sampled fields, no rewrite
 
 Run 20261205T065519Z-mx77zw, cycle 4 (forced: run 920). Ten fields sampled (`factory-n` usage note; definitions in `drill-v`, `edge-n` phrase, `hold-v`, `experience-n`, `promise-n`, `toward-prep`, `increase-v`, `language-n`, `listen-v`). Exact-phrase searches found no published match: 6 original, 4 generic-overlap (`hold-v` 9, `promise-n` 3, `toward-prep` 2, `increase-v` 1: plain wording close in idea to learner-dictionary senses, not the same words). Reviewer B answered *cannot tell* on 8, *original* on 2, named no source. Recorded in `reviews/originality/2026-12-05.md`. Spend: US$0.01.
