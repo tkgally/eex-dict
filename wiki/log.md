@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-06] lint | hundred-and-twenty-third pass
+
+Run 20261206T064522Z-q2vcwz, cycle 3 (forced: ten runs since the last lint). Caps and links clean. `crossref.py --all --apply` wrote back-links into five entries (`genetic`, `genuine`, `harmful`, `historic`, `impressive`). Six NO-SENSE pairs placed by hand, mostly older entries pointing at today's `harsh-adj` (sense 1 from `hard-adj` and `sharp-adj`, sense 3 from `smooth-adj`, sense 4 from `kind-adj`), plus `genuine-adj` 2 from `artificial-adj` and `glad-adj` 1 from `delighted-adj`. Five merged claim files pruned. Band vote on 62 unbanded rows (US$0.0076); four wide splits settled (`globally-adv` and `order-around-phrv` at 3; `sexually-n` and `sincere-n` were wrong-part-of-speech closure guesses, marked duplicate, `sexually-adv` queued). Reports: the same 7 promises, 316 circular definitions, 1,190 missing-sense pairs. Precision: no new switch-offs ([note](notes/reviewer-precision.md)). Index complete, no duplicate curator lines, no open questions, no log gaps.
+
 ## [2026-12-06] review | coverage pass on pants, parent, park, and particular
 
 Run 20261206T063657Z-q2vcwz, cycle 2. B1 coverage pass (479 done). Added: `pants-n` sense 3 (British, very informal: *absolute pants*), phrase *keep your pants on* (American); `parent-n` sense 4 (computing: *parent folder*); `park-n` sense 5 (gear position: *in park*), phrase *knock something out of the park*; `park-v` subsenses 2a (*park a question* for later) and 2b (*park yourself*, sit down); `particular-adj` sense 4 (*particular to*, formal). Fixed: `particular-adj` *anything in particular* explanation (blocking), definitions of senses 1 and 3; `particularly-adv` sense 1 definition. Duplicate notes removed (`pants-n` usage note and grammar adaptation; `parent-n` false-friends note); `park-v` adaptation moved to false friends without an origin claim. 36 issues (4 blocking); 36 decisions (28 applied, 8 rejected). Spend: US$0.40.
