@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-06] build | five words, distract to fraud
+
+Run 20261206T064844Z-q2vcwz, cycle 4 (kept to five entries to leave room for the pipeline in the run's last cycle). Built from the queue: `distract-v`, `participate-v`, `component-n`, `distraction-n`, `fraud-n`. 17 issues (1 blocking); 17 decisions (16 applied, 1 rejected). Blocking: `distraction-n` sense 3 had a sense-1 example (*driver distraction*), also a claim about accident causes; sense 3 is now the literary worried state (*in her distraction*). `fraud-n` sense 2 no longer requires intent, so *feel like a fraud* fits; `component-n` sense 2 drops *qualities*. Rejected: reviewer B moving *without distraction* to sense 3. Three NO-SENSE back-links placed by hand (`disturb-v` 1 compare, `part-n` 1 and 2). All transcriptions verified. Spend: US$0.29.
+
 ## [2026-12-06] lint | hundred-and-twenty-third pass
 
 Run 20261206T064522Z-q2vcwz, cycle 3 (forced: ten runs since the last lint). Caps and links clean. `crossref.py --all --apply` wrote back-links into five entries (`genetic`, `genuine`, `harmful`, `historic`, `impressive`). Six NO-SENSE pairs placed by hand, mostly older entries pointing at today's `harsh-adj` (sense 1 from `hard-adj` and `sharp-adj`, sense 3 from `smooth-adj`, sense 4 from `kind-adj`), plus `genuine-adj` 2 from `artificial-adj` and `glad-adj` 1 from `delighted-adj`. Five merged claim files pruned. Band vote on 62 unbanded rows (US$0.0076); four wide splits settled (`globally-adv` and `order-around-phrv` at 3; `sexually-n` and `sincere-n` were wrong-part-of-speech closure guesses, marked duplicate, `sexually-adv` queued). Reports: the same 7 promises, 316 circular definitions, 1,190 missing-sense pairs. Precision: no new switch-offs ([note](notes/reviewer-precision.md)). Index complete, no duplicate curator lines, no open questions, no log gaps.
