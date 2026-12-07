@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-07] review | coverage pass on partner, party, passenger, past, and path
+
+Run 20261207T062105Z-i8uz3w, cycle 1. B1 coverage pass (485 done; `pass-v` and `passport-n` skipped, read since 2026-10-24). Added: `party-n` subsense 4a (formal: one person, as on the telephone), phrases *party pooper*, *be late to the party*, *bring something to the party*; `past-adj` phrase *past due* (American); `path-n` sense 4 (computing: *file path*), phrases *the path of least resistance*, *beat a path to someone's door*; `partner-n` sense 1 now covers partners who do not live together, sense 3 work partners (police). `past-n` sense 2 now covers places and organizations. Fixed: `past-n` sense 1 explanation removed (blocking: *a past* is possible), passed/past note dropped from the noun; `past-adj` senses 2 and 3 definitions; `path-n` core idea and senses 1 and 3. Cross-references removed with mirrors: `companion-n` and `partner-n`, `way-n` and `path-n`. 45 issues (1 blocking); 45 decisions (39 applied, 6 rejected). Spend: US$0.49.
+
 ## [2026-12-06] build | five words, distract to fraud
 
 Run 20261206T064844Z-q2vcwz, cycle 4 (kept to five entries to leave room for the pipeline in the run's last cycle). Built from the queue: `distract-v`, `participate-v`, `component-n`, `distraction-n`, `fraud-n`. 17 issues (1 blocking); 17 decisions (16 applied, 1 rejected). Blocking: `distraction-n` sense 3 had a sense-1 example (*driver distraction*), also a claim about accident causes; sense 3 is now the literary worried state (*in her distraction*). `fraud-n` sense 2 no longer requires intent, so *feel like a fraud* fits; `component-n` sense 2 drops *qualities*. Rejected: reviewer B moving *without distraction* to sense 3. Three NO-SENSE back-links placed by hand (`disturb-v` 1 compare, `part-n` 1 and 2). All transcriptions verified. Spend: US$0.29.
