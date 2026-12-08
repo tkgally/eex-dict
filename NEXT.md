@@ -24,7 +24,7 @@
 
 ## Fences (do not re-grind)
 
-- Charter decisions in `wiki/decisions/` are the owner's.
+- Charter decisions (`wiki/decisions/`) are the owner's.
 - The reviewers' settled questions are in `config/reviewer-house-rules.md`; reject an objection to any of them.
 - No script writes a model-owned field; the one exception is `tools/ipa_format.py` (periods beside stress marks only, ruling B4 iv).
 - IPA house form: no period beside a stress mark. Bands come only from the band vote; never set one by hand.
@@ -33,7 +33,7 @@
 - Idioms with no noun go under their first verb even when another word carries the meaning; the adjective points there.
 - Cross-references to a slug with no entry are allowed; the site shows them grey or hides them (C2). `no_link_words` changes only by an owner ruling (C4).
 - Rows and drafts keep hyphens and periods. Unrelated homographs are separate entries (`-n-2`).
-- Timestamps from `date -u`; `metrics.py` once per cycle.
+- Timestamps from `date -u`; one `metrics.py` per cycle.
 
 ## For the owner
 
