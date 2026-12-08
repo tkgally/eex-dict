@@ -4,7 +4,7 @@
 
 ## State
 
-- 5,007 entries, all `reviewed`; the build queue continues after `intermediate-adj`. Site checked 2026-12-04; milestone 1 done; closure open, bands 1 and 2 only (A3); `closure` source empty; `family` rows now, then `crossref`. Weekly digest written 2026-12-05; next due 2026-12-12.
+- 5,007 entries, all `reviewed`; build continues after `intermediate-adj`. Site checked 2026-12-04; milestone 1 done; closure open, bands 1 and 2 only (A3); `closure` source empty; `family` rows now, then `crossref`. Digest next due 2026-12-12.
 - Spend 2026-12-08: US$0.69 of US$15 so far. Originality: last 2026-12-05 (no rewrite).
 - Reviewer A: Claude, $0; on failure `--roles reviewer-a`. Reviewer B: [model-refresh](wiki/decisions/model-refresh-2026-10-25.md).
 
