@@ -61,7 +61,8 @@
         "patterns": [
           "verb + object",
           "verb + wh-clause",
-          "verb + adverb or preposition"
+          "verb + adverb or preposition",
+          "verb + preposition + object"
         ]
       },
       "labels": {
@@ -84,9 +85,9 @@
           "pattern": "verb + adverb or preposition"
         },
         {
-          "text": "Everything went as planned.",
+          "text": "They plan for the future by saving a little every month.",
           "note": null,
-          "pattern": null
+          "pattern": "verb + preposition + object"
         },
         {
           "text": "Have you planned what you're going to say?",
@@ -108,6 +109,13 @@
             "plan a trip",
             "plan a party",
             "plan a wedding"
+          ]
+        },
+        {
+          "type": "verb + preposition",
+          "items": [
+            "plan for the future",
+            "plan for something"
           ]
         }
       ],
@@ -280,7 +288,12 @@
     }
   ],
   "etymology": null,
-  "see_also": [],
+  "see_also": [
+    {
+      "slug": "plan-out-phrv",
+      "note": null
+    }
+  ],
   "adaptation": {
     "semantic": null,
     "grammar": null,
@@ -291,7 +304,7 @@
   "l1": {},
   "provenance": {
     "created": "2026-09-26T19:55:11Z",
-    "modified": "2026-11-01T06:58:59Z",
+    "modified": "2026-12-10T06:30:41Z",
     "drafted_by": "anthropic/claude-sonnet-5",
     "run_id": "20260926T195326Z-iujuq0",
     "reviews": [
@@ -332,6 +345,26 @@
         "date": "2026-09-28",
         "file": "reviews/20260928T010625Z-jf8wvz/plan-v.json",
         "ok": 42,
+        "issues": 1,
+        "blocking": 0
+      },
+      {
+        "run_id": "20261210T062112Z-zkfhqo",
+        "role": "reviewer-a",
+        "model": "claude-cli/claude-sonnet-5-5",
+        "date": "2026-12-10",
+        "file": "reviews/20261210T062112Z-zkfhqo/plan-v.json",
+        "ok": 44,
+        "issues": 1,
+        "blocking": 0
+      },
+      {
+        "run_id": "20261210T062112Z-zkfhqo",
+        "role": "reviewer-b",
+        "model": "google/gemini-4-argon",
+        "date": "2026-12-10",
+        "file": "reviews/20261210T062112Z-zkfhqo/plan-v.json",
+        "ok": 44,
         "issues": 1,
         "blocking": 0
       }
