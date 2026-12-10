@@ -1,11 +1,11 @@
 # NEXT.md — baton (cap 60 lines and 1,000 words; rewrite, don't append; history lives in wiki/log.md)
 
-*Rewritten 2026-12-10 after run zkfhqo, cycle 3 (build).*
+*Rewritten 2026-12-10 after run zkfhqo, cycle 4 (build).*
 
 ## State
 
-- 5,035 entries, all `reviewed`; build resumes after `latter-adj`. Site checked 2026-12-04; milestone 1 done; closure open, bands 1 and 2 only (A3); `closure` source empty; `family` rows now, then `crossref`. Digest due 2026-12-12.
-- Spend 2026-12-10: US$0.98. Originality: 2026-12-05 (no rewrite).
+- 5,041 entries, all `reviewed`; build resumes after `mild-adj`. Site checked 2026-12-04; milestone 1 done; closure open, bands 1 and 2 only (A3); `closure` source empty; `family` rows now, then `crossref`. Digest due 2026-12-12.
+- Spend 2026-12-10: US$1.38. Originality: 2026-12-05 (no rewrite).
 - Reviewer A: Claude, $0; on failure `--roles reviewer-a`. Reviewer B: [model-refresh](wiki/decisions/model-refresh-2026-10-25.md).
 
 ## Queue (top-down)
