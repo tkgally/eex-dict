@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-11] site | site rebuilt and checked, 79 of 79
+
+Run 20261211T064557Z-5qrgwp, cycle 3. `build_site.py` wrote 5,047 entries on 4,214 headword pages (no drafts withheld, no redirects); `site_check.py` passed 79 of 79 checks at phone and desktop widths (menus, search, phrase search, *did you mean*, the 404 search, sense menu, grey missing cross-references, dark mode, no sideways scroll on any of 4,220 pages). Spot-checked the pages changed today (`moral`, `mixed`, `present`, `post`). Nothing to fix; `docs/` not committed. Spend: US$0.
+
 ## [2026-12-11] build | six adjectives, minor to moral
 
 Run 20261211T063403Z-5qrgwp, cycle 2. Built six band-2 adjectives from the queue (six of twelve allowed): `minor`, `miserable`, `missing`, `mixed`, `mobile`, `moral`. Pronunciation all verified first time. 39 issues (15 blocking); 39 decisions (34 applied, 5 rejected). Blocking: `moral-adj` taught *a moral boost*, the very confusion with *morale* its learner error warns against (now *moral support* only); `mixed-adj` senses 1 and 2 were coded not gradable against *a very mixed population*; its race sense now *including more than one race or culture*; `minor-adj` music sense reworded. Also: `miserable-adj` *a miserable failure* moved to sense 2, sense 3 now *much too small*; `mobile-adj` device sense first; synonym `absent-adj` dropped from `missing-adj` with its mirror; `mixed-adj` now compares `pure-adj`. Rejected: *comparative with more* as a code (twice, plus one consistency), *a mixed bag* (keys under `bag-n`), a British label on `mixed-adj` sense 3. Three NO-SENSE back-links placed by hand (`sad-adj`, `happy-adj`, `good-adj` sense 4). Spend: US$0.37.
