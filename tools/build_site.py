@@ -60,7 +60,7 @@ import link_words  # noqa: E402
 
 SITE_NAME = "TKG English Learner's Dictionary"
 GITHUB_URL = "https://github.com/tkgally/eex-dict"
-SITE_URL = "https://tkgally.github.io/eex-dict/"
+SITE_URL = "https://www.gally.net/eex-dict/"
 DISCLOSURE = ("Every entry was written by language models and reviewed by other language models; "
               "no human has checked most entries.")
 BAND_TITLE = "Frequency bands are this dictionary's own editorial estimates, not counts from a corpus."
