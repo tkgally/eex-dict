@@ -1,4 +1,4 @@
-// Cloudflare Workers copy of the built site (alongside GitHub Pages).
+// The site, served by Cloudflare at https://www.gally.net/eex-dict/ (the gally.net Worker passes those requests here).
 // .github/workflows/pages.yml builds docs/ and, when the CLOUDFLARE_API_TOKEN secret is set,
 // uploads it with `wrangler deploy`; only new or changed files are uploaded.
 {
@@ -6,6 +6,7 @@
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./docs",
-    "html_handling": "auto-trailing-slash"
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
   }
 }

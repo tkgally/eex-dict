@@ -38,7 +38,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import eexlib  # noqa: E402
 
-SITE_URL = "https://tkgally.github.io/eex-dict/"
+SITE_URL = "https://www.gally.net/eex-dict/"
 DUE_AFTER_DAYS = 7
 MEANING_FAMILIES = frozenset("""definition-meaning explanation example-unnatural example-grammar grammar-code label
 usage-note learner-error collocation phrase sense-structure coverage""".split())

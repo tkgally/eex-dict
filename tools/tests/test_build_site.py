@@ -353,7 +353,7 @@ class BuildSiteTests(unittest.TestCase):
         page = self.site.read("w/bank.html")
         self.assertIn("Report a problem with this entry", page)
         self.assertIn("issues/new?title=Entry%20report%3A%20bank-n", page)
-        self.assertIn("tkgally.github.io/eex-dict/w/bank.html%23bank-n", page)
+        self.assertIn("www.gally.net/eex-dict/w/bank.html%23bank-n", page)
 
     def test_home_has_one_search_box_and_journal_is_in_the_footer(self):
         home = self.site.read("index.html")
