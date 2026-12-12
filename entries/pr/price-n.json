@@ -103,7 +103,8 @@
           "items": [
             "raise prices",
             "cut prices",
-            "pay a price"
+            "set a price",
+            "pay full price"
           ]
         },
         {
@@ -132,7 +133,7 @@
       "compare": [
         {
           "slug": "cost-n",
-          "note": "a price is what a seller asks; a cost is what you must spend"
+          "note": null
         },
         {
           "slug": "charge-n",
@@ -201,7 +202,6 @@
         {
           "type": "phrase",
           "items": [
-            "pay the price",
             "a small price to pay",
             "a high price to pay"
           ]
@@ -213,12 +213,7 @@
           ]
         }
       ],
-      "synonyms": [
-        {
-          "slug": "penalty-n",
-          "note": null
-        }
-      ],
+      "synonyms": [],
       "antonyms": [],
       "compare": [],
       "subsenses": [],
@@ -236,7 +231,7 @@
     {
       "sub_id": "at-any-price",
       "text": "at any price",
-      "definition": "whatever it costs or whatever must be done",
+      "definition": "no matter what it costs or what bad results follow",
       "explanation": null,
       "labels": {
         "register": [],
@@ -302,8 +297,8 @@
     {
       "sub_id": "put-a-price-on-something",
       "text": "put a price on something",
-      "definition": "say how much money something is worth",
-      "explanation": "Usually used in negative sentences, to say that something is too valuable to be measured in money: *You can't put a price on good health*.",
+      "definition": "say how much money something is worth, usually to say that it is too valuable to be measured in money",
+      "explanation": null,
       "labels": {
         "register": [],
         "region": [],
@@ -319,6 +314,72 @@
         },
         {
           "text": "It's hard to put a price on the time we spent together.",
+          "note": null,
+          "pattern": null
+        }
+      ],
+      "adaptation": {
+        "semantic": null,
+        "grammar": null,
+        "culture": null,
+        "false_friends": null,
+        "pronunciation": null
+      },
+      "l1": {}
+    },
+    {
+      "sub_id": "pay-the-price",
+      "text": "pay the price",
+      "definition": "suffer because of something you did or a choice you made",
+      "explanation": null,
+      "labels": {
+        "register": [],
+        "region": [],
+        "domain": [],
+        "currency": [],
+        "attitude": []
+      },
+      "examples": [
+        {
+          "text": "If you don't study now, you'll pay the price later.",
+          "note": null,
+          "pattern": null
+        },
+        {
+          "text": "He stayed out all night and paid the price the next day.",
+          "note": null,
+          "pattern": null
+        }
+      ],
+      "adaptation": {
+        "semantic": null,
+        "grammar": null,
+        "culture": null,
+        "false_friends": null,
+        "pronunciation": null
+      },
+      "l1": {}
+    },
+    {
+      "sub_id": "a-price-on-someones-head",
+      "text": "a price on someone's head",
+      "definition": "an amount of money offered to anyone who catches or kills someone",
+      "explanation": null,
+      "labels": {
+        "register": [],
+        "region": [],
+        "domain": [],
+        "currency": [],
+        "attitude": []
+      },
+      "examples": [
+        {
+          "text": "There was a price on his head, so he never stayed anywhere long.",
+          "note": null,
+          "pattern": null
+        },
+        {
+          "text": "The gang put a price on her head.",
           "note": null,
           "pattern": null
         }
@@ -364,7 +425,7 @@
     {
       "incorrect": "The price is very expensive.",
       "correct": "The price is very high.",
-      "note": "Prices are *high* or *low*; things are *expensive* or *cheap*."
+      "note": "Prices are **high** or **low**; things are **expensive** or **cheap**."
     },
     {
       "incorrect": "How much is the price?",
@@ -376,7 +437,7 @@
   "see_also": [],
   "adaptation": {
     "semantic": null,
-    "grammar": "A **price** is *high* or *low*, never *expensive* or *cheap*; those words describe the thing that is sold.",
+    "grammar": null,
     "culture": null,
     "false_friends": null,
     "pronunciation": null
@@ -384,7 +445,7 @@
   "l1": {},
   "provenance": {
     "created": "2026-10-06T20:49:40Z",
-    "modified": "2026-11-14T12:45:22Z",
+    "modified": "2026-12-12T14:41:43Z",
     "drafted_by": "anthropic/claude-sonnet-5",
     "run_id": "20261006T204405Z-drbl4m",
     "reviews": [
@@ -426,6 +487,26 @@
         "file": "reviews/20261019T004354Z-1qqjsj/price-n.json",
         "ok": 49,
         "issues": 0,
+        "blocking": 0
+      },
+      {
+        "run_id": "20261212T143419Z-8h1ygf",
+        "role": "reviewer-a",
+        "model": "claude-cli/claude-sonnet-5-5",
+        "date": "2026-12-12",
+        "file": "reviews/20261212T143419Z-8h1ygf/price-n.json",
+        "ok": 57,
+        "issues": 4,
+        "blocking": 0
+      },
+      {
+        "run_id": "20261212T143419Z-8h1ygf",
+        "role": "reviewer-b",
+        "model": "google/gemini-4-argon",
+        "date": "2026-12-12",
+        "file": "reviews/20261212T143419Z-8h1ygf/price-n.json",
+        "ok": 58,
+        "issues": 3,
         "blocking": 0
       }
     ],
