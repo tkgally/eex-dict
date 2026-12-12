@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-12] build | six adjectives, motivated to nasty
+
+Run 20261212T142400Z-8h1ygf, cycle 2. Built six band-2 adjectives from the queue (six of twelve allowed): `motivated`, `moving`, `multiple`, `mutual`, `mysterious`, `nasty`. Pronunciation all verified first time. 38 issues (1 blocking); 38 decisions (28 applied, 10 rejected). Blocking: a medical claim in a `multiple-adj` example, replaced. `multiple-adj` reworked: sense 1 now *more than one* (not *many*), singular fixed phrases (*a multiple birth*, *multiple-choice*) now sense 2, `many-det` moved from synonym to compare. `nasty-adj` senses 3 and 4 redefined to fit *a nasty cold* and *turn nasty*; `mysterious-adj` sense 2 covers *a mysterious smile*; `motivated-adj` sense 2 now *done because of a particular aim, belief, or interest*. Rejected: *comparative with more* as a code (fence, three times), the script-written inflections note (four), merging `nasty-adj` senses 3 and 4, *a nasty piece of work* (keys under `piece-n`, queued in `NEXT.md`). Eight NO-SENSE back-links placed by hand. Spend: US$0.32.
+
 ## [2026-12-12] originality | ten sampled fields, no rewrite
 
 Run 20261212T141908Z-8h1ygf, cycle 1 (forced: run 940). Ten fields sampled (usage notes on `stairs-n`, `bore-v`; definitions in `nice-adj`, `winner-n`, `joy-n`, `about-adv`, `building-n`, `acid-n`, `for-prep`, `fight-v`). Exact-phrase searches: 6 original, 4 generic-overlap (`joy-n` *a feeling of great happiness* shares four words with a learner's dictionary; `nice-adj` *kind and friendly*; `about-adv`; `building-n` close in idea, not in words). Reviewer B called `nice-adj` and `joy-n` copied (short plain wording), cannot tell on 3, original on 5. Recorded in `reviews/originality/2026-12-12.md`. Weekly digest written (`journal/digest-2026-12-12.md`). One orphan branch logged for pruning. Spend: US$0.01.
