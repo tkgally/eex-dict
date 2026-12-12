@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-12] originality | ten sampled fields, no rewrite
+
+Run 20261212T141908Z-8h1ygf, cycle 1 (forced: run 940). Ten fields sampled (usage notes on `stairs-n`, `bore-v`; definitions in `nice-adj`, `winner-n`, `joy-n`, `about-adv`, `building-n`, `acid-n`, `for-prep`, `fight-v`). Exact-phrase searches: 6 original, 4 generic-overlap (`joy-n` *a feeling of great happiness* shares four words with a learner's dictionary; `nice-adj` *kind and friendly*; `about-adv`; `building-n` close in idea, not in words). Reviewer B called `nice-adj` and `joy-n` copied (short plain wording), cannot tell on 3, original on 5. Recorded in `reviews/originality/2026-12-12.md`. Weekly digest written (`journal/digest-2026-12-12.md`). One orphan branch logged for pruning. Spend: US$0.01.
+
 ## [2026-12-11] site | site rebuilt and checked, 79 of 79
 
 Run 20261211T064557Z-5qrgwp, cycle 3. `build_site.py` wrote 5,047 entries on 4,214 headword pages (no drafts withheld, no redirects); `site_check.py` passed 79 of 79 checks at phone and desktop widths (menus, search, phrase search, *did you mean*, the 404 search, sense menu, grey missing cross-references, dark mode, no sideways scroll on any of 4,220 pages). Spot-checked the pages changed today (`moral`, `mixed`, `present`, `post`). Nothing to fix; `docs/` not committed. Spend: US$0.
