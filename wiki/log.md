@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-14] review | coverage pass on rain to recently
+
+Run 20261214T070439Z-3w5row, cycle 4, the run's last. B1 coverage pass, six entries (544 done): `rain-v`, `rate-n`, `rather-adv`, `realize-v`, `really-adv`, `recently-adv`. Added: `realize-v` sense 3 (formal, finance: *realize a profit*) and the British spelling *realise*; collocations for empty boxes on `rather-adv` and `really-adv`; *the going rate*. 67 issues (8 blocking), 68 decisions (57 applied, 11 rejected). Blocking applied: a `rain-v` example outside its sense, a false claim in `really-adv`'s adaptation note, an annoyance example (definition widened), `recently-adv` wrongly *not gradable* (now *comparative with more*). Blocking rejected: *would rather* asked for under `rather-adv` (it is at `would-modal`, first-verb keyword). Rejected: *Really?* as an interjection entry; a no-continuous code on `realize-v`. `sure-adv` mirror removed with the synonym; `make-v` back-link placed by hand. Spend US$0.39.
+
 ## [2026-12-14] build | eight adjectives, potential to racist
 
 Run 20261214T065212Z-3w5row, cycle 3. Built eight band-2 adjectives from the queue: `potential-adj`, `precise-adj` (exact, careful, *that precise moment*), `predictable-adj` (expected; boring, disapproving), `prepared-adj` (ready, willing, made earlier), `primary-adj` (main, first, British school sense), `puzzled-adj`, `qualified-adj` (trained, able, limited), `racist-adj` (disapproving; compare `racial-adj`). All 16 transcriptions verified first time. 31 issues (1 blocking: `prepared-adj` sense 1 wrongly *predicative only*), 31 decisions (25 applied, 6 rejected: closed-list codes, tool-written inflection notes, *Safety is primary*). Fixed: *likely* out of `potential-adj`, a mixed-variety example (*primary school in the fall*), formal labels dropped, `unqualified-adj` antonym added. `primary-adj` names `elementary-adj` under compare, matching it. Six back-links placed by hand. Spend US$0.43.
