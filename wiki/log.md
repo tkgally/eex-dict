@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-15] build | twelve adjectives, rainy to remarkable
+
+Run 20261215T062056Z-yk0th7, cycle 1. Built twelve band-2 adjectives from the queue: `rainy-adj`, `rapid-adj`, `realistic-adj` (person, plan, lifelike), `recorded-adj` (not live; written down), `regional-adj`, `registered-adj` (on an official list; mail), `relaxed-adj` (calm, informal, not strict), `relaxing-adj`, `reliable-adj` (people, machines and services, information), `relieved-adj`, `remaining-adj`, `remarkable-adj`. One British transcription (`realistic-adj`, *ree-* for *rɪə*) disputed, corrected to the house *rɪə*, verified. 53 issues (3 blocking), 53 decisions (36 applied, 17 rejected, mostly reviewer A on *comparative with more*). Blocking applied: a missing person sense on `realistic-adj`; `registered-adj` wrongly *attributive only*; `relaxed-adj` senses redrawn. Nine back-links placed by hand. Found: `rest-n` lacks *the rest* (remainder); `remaining-adj` points at `rest-n-2`, to be hand-claimed. Spend US$0.60.
+
 ## [2026-12-14] review | coverage pass on rain to recently
 
 Run 20261214T070439Z-3w5row, cycle 4, the run's last. B1 coverage pass, six entries (544 done): `rain-v`, `rate-n`, `rather-adv`, `realize-v`, `really-adv`, `recently-adv`. Added: `realize-v` sense 3 (formal, finance: *realize a profit*) and the British spelling *realise*; collocations for empty boxes on `rather-adv` and `really-adv`; *the going rate*. 67 issues (8 blocking), 68 decisions (57 applied, 11 rejected). Blocking applied: a `rain-v` example outside its sense, a false claim in `really-adv`'s adaptation note, an annoyance example (definition widened), `recently-adv` wrongly *not gradable* (now *comparative with more*). Blocking rejected: *would rather* asked for under `rather-adv` (it is at `would-modal`, first-verb keyword). Rejected: *Really?* as an interjection entry; a no-continuous code on `realize-v`. `sure-adv` mirror removed with the synonym; `make-v` back-link placed by hand. Spend US$0.39.
