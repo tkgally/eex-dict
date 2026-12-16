@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-16] build | six entries, high school to creepy
+
+Run 20261216T131116Z-5ygggu, cycle 2. Six of twelve allowed, kept full: `high-school-n` (the school; the years there), `acknowledge-v` (five senses), `minimize-v` (three), `minimum-n` (three phrases), `mix-up-n`, `creepy-adj`. Inflections and all twelve transcriptions verified. Panel: 38 issues, 2 blocking (one `acknowledge-v` example about recognition, not thanks, flagged twice), all 38 applied, none rejected; notable: zero-article *go to high school* moved to the uncountable sense, *creepy* sense 2 widened to behavior, the informal label dropped from *mix-up*. Eight NO-SENSE back-links placed by hand. Spend US$0.36. The queue row for *mix-up* still reads `mix up` (hyphen loss, known).
+
 ## [2026-12-16] lint | owner's rulings of 2026-12-16; hundred-and-twenty-sixth pass
 
 Run 20261216T130111Z-5ygggu, cycle 1. Inbox: the owner's rulings and spot check of 2026-12-16 ([page](decisions/owner-rulings-2026-12-16.md)). New `headwords/edits.tsv` holds every queued entry edit (138 open rows: NEXT.md items, 26 lost ones found by a sweep of every NEXT.md version since 2026-10-01, the 25 spot-check findings). Pronunciation: `insure-v` British switched to ɪnˈʃɔː; variants added to `soft-drink-n`, `military-adj`; 70 entries recorded verified by ruling and their flags cleared; `standing-n` flag cleared. `pronounce_check.py` reads a second primary mark in a phrase as secondary (C7, tested). Curator file: 50 lines resolved, 4 left open. Lint: caps and links clean; fourteen NO-SENSE back-links placed by hand in thirteen entries; band vote on 74 unbanded rows (US$0.0099), `outstandingly-adv` settled at 4; six claim files pruned; reports unchanged in kind (317 circular, 1,297 missing-sense pairs); precision: no new switch-offs. Next lint due ten cycles on.
