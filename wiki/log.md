@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-16] lint | owner's rulings of 2026-12-16; hundred-and-twenty-sixth pass
+
+Run 20261216T130111Z-5ygggu, cycle 1. Inbox: the owner's rulings and spot check of 2026-12-16 ([page](decisions/owner-rulings-2026-12-16.md)). New `headwords/edits.tsv` holds every queued entry edit (138 open rows: NEXT.md items, 26 lost ones found by a sweep of every NEXT.md version since 2026-10-01, the 25 spot-check findings). Pronunciation: `insure-v` British switched to ɪnˈʃɔː; variants added to `soft-drink-n`, `military-adj`; 70 entries recorded verified by ruling and their flags cleared; `standing-n` flag cleared. `pronounce_check.py` reads a second primary mark in a phrase as secondary (C7, tested). Curator file: 50 lines resolved, 4 left open. Lint: caps and links clean; fourteen NO-SENSE back-links placed by hand in thirteen entries; band vote on 74 unbanded rows (US$0.0099), `outstandingly-adv` settled at 4; six claim files pruned; reports unchanged in kind (317 circular, 1,297 missing-sense pairs); precision: no new switch-offs. Next lint due ten cycles on.
+
 ## [2026-12-15] review | coverage pass on recognize to religion
 
 Run 20261215T065755Z-yk0th7, cycle 4, the run's last. B1 coverage pass, six entries (550 done): `recognize-v`, `record-v`, `reduce-v`, `refuse-v`, `relax-v`, `religion-n`. Added: `reduce-v` sense 4 (*reduce something to its simplest form*); *recognize someone by something*; *refuse outright*, *refuse point-blank*; `acknowledge-v` synonym. 38 issues (0 blocking), 38 decisions (35 applied, 3 rejected). Applied: participle collocations as base forms (`record-v`); the verb/noun stress fact cut to one field; generic and duplicate adaptation notes removed (`record-v`, `relax-v`); `reduce-v` cooking sense covers the intransitive use; the figurative note on *find religion* removed. Rejected: merging `relax-v` senses 1 and 2; splitting `record-v` sense 3; a figurative label (none exists). Mirrors removed with the synonyms: `admit-v`, `take-v`. Spend US$0.38.

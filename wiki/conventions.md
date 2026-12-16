@@ -45,6 +45,8 @@ One JSON file per entry at `entries/<shard>/<slug>.json`, shaped by `schema/entr
 
 **Queue.** `headwords/queue.tsv`, tab-separated with a header: `headword	pos	band	source	status	added	note`. One row per headword and part of speech; `band` 1 to 5, or empty for an `unbanded` row a tool queued, which waits for the next band vote (`tools/band_vote.py`, [rebanding](decisions/rebanding.md)); `source` and `status` from the vocabularies; `added` an ISO date; `note` free text (the declined reason, the entry that used the word). Only `tools/queue.py` edits it. `queue.py next` works milestone 1 first (the grammar terms, then the other defining-vocabulary words with no entry; [build-order](decisions/build-order.md)), then the rest; each group by band, then by part of speech (determiners, pronouns, prepositions, conjunctions, modals, verbs, nouns, adjectives, adverbs, then the rest, affixes and abbreviations last), then alphabetically.
 
+**Entry edits.** `headwords/edits.tsv`, tab-separated with a header: `slug	change	source	added	status`. One row per pending edit to an existing entry or homograph to hand-claim; `status` `open` or `done` (a done row appends `; done <date> <run id>` to `change`). Edited by hand; a review of an entry takes all its open rows ([owner-rulings-2026-12-16](decisions/owner-rulings-2026-12-16.md)).
+
 **Redirects.** `headwords/redirects.json`: a flat object, old slug to new slug.
 
 ## 4. Reviews and adjudication
