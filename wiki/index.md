@@ -56,6 +56,7 @@
 - [process-overhead](decisions/process-overhead.md) — rulings E3 and E5: lint every ten runs, originality every twenty; `NEXT.md` capped at 1,000 words; one journal per run with a section per cycle; a weekly digest; nothing depends on the run schedule.
 - [owner-in-the-loop](decisions/owner-in-the-loop.md) — ruling E4: ten entries for the owner to sample in each digest, a "Report a problem" link on every entry handled as untrusted claims, and the list of meaning questions settled against both reviewers.
 - [owner-rulings-2026-11-05](decisions/owner-rulings-2026-11-05.md) — family names after a title (a closed list), `PROJECT.md` reviewer wording, pronunciation checked by the panel plus CMU only, continent names in definitions, *the former*/*the latter*/*the following* as nouns; pronunciation disputes and the digest sample left for a session with the owner.
+- [owner-rulings-2026-12-16](decisions/owner-rulings-2026-12-16.md) — queued entry edits move to `headwords/edits.tsv`; the curator file tidied; the *sure* family British ʃɔː; sixty-five disputed transcriptions verified by ruling; a second primary stress in a phrase read as secondary by `pronounce_check.py`; the owner's spot check handled as entry reports.
 
 ## Notes (observed problems, method records, experiment results)
 

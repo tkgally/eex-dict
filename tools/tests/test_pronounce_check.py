@@ -24,6 +24,13 @@ class NormalizeTests(unittest.TestCase):
         self.assertFalse(pc.agree("rɪˈkɔrd", "ˈrɛkɚd", "american"))    # noun / verb record differ
         self.assertTrue(pc.agree("ˈnjuː", "nju", "british"))
 
+    def test_second_primary_in_a_phrase_reads_as_secondary(self):
+        # owner's ruling C7 of 2026-12-16
+        self.assertTrue(pc.agree("ˈpʊt ˈʌp", "ˌpʊt ˈʌp", "american"))
+        self.assertTrue(pc.agree("pʊt ˈʌp", "ˈpʊt ˈʌp", "british"))
+        self.assertFalse(pc.agree("ˈpʊt ˈʌp", "ˈpʊt ˌʌp", "american"))
+        self.assertEqual(pc.normalize_n2("ˈfaɪ.ər", "american"), pc.normalize_n2("ˈfaɪ.ər", "american"))
+
     def test_arpabet(self):
         self.assertEqual(pc.arpabet_to_ipa("B AE1 NG K"), "bˈæŋk")
         self.assertEqual(pc.arpabet_to_ipa("R AH0 K AO1 R D"), "rəkˈɔrd")

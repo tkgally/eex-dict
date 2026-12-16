@@ -121,7 +121,11 @@ def normalize_n1(ipa: str) -> str:
 
 def normalize_n2(ipa: str, variety: str) -> str:
     """Phoneme-level normalization (design §4, amended §4a): N1 plus documented mergers."""
-    s = normalize_n1(ipa)
+    raw = (ipa or "").strip()
+    if " " in raw and raw.count("ˈ") > 1:              # owner's ruling C7 of 2026-12-16: in a multi-word
+        last = raw.rfind("ˈ")                          # headword, a second primary mark is read as secondary;
+        raw = raw[:last].replace("ˈ", "ˌ") + raw[last:]  # the last word keeps the main stress (ˈpʊt ˈʌp = ˌpʊt ˈʌp)
+    s = normalize_n1(raw)
     if "ˈ" not in s:                                   # a monosyllable written without a stress mark
         for i, ch in enumerate(s):
             if ch in VOWELS:
