@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-17] review | owner's spot check, catch to function
+
+Run 20261217T062043Z-diyh9b, cycle 1. Eleven of the 22 entries in the owner's spot check of 2026-12-16 (`headwords/edits.tsv`, 14 rows now `done`): `catch-v`, `crack-v`, `sugar-n`, `more-adv`, `hot-adj`, `tion-suffix`, `contract-v`, `reserve-n`, `america-n`, `exclusive-adj`, `function-n`. Added: `crack-v` senses 9 (open slightly, American), 10 (*crack a smile*), 11 (*crack the top ten*), subsense 2a (*crack open a bottle*); `more-adv` sense 5 (*more X than Y*; *more of a* left to `more-pron`), phrases *more or less*, *no more than*, *no more*, *the more the merrier*; `exclusive-adj` sense 6 (relationship), subsense 2a; `function-n` senses 4 (body) and 5 (programming); `catch-v` sense 13 (breath or voice); `hot-adj` phrase *not so hot*. Duplicated facts cut on six entries. 109 issues (15 blocking), 109 decisions (82 applied, 27 rejected). Blocking rejected: `america-n` inflection note (script-owned), an adaptation note naming English. New `edits.tsv` row: `catch-v` *catch the light*. Spend US$1.04.
+
 ## [2026-12-16] build | six entries, high school to creepy
 
 Run 20261216T131116Z-5ygggu, cycle 2. Six of twelve allowed, kept full: `high-school-n` (the school; the years there), `acknowledge-v` (five senses), `minimize-v` (three), `minimum-n` (three phrases), `mix-up-n`, `creepy-adj`. Inflections and all twelve transcriptions verified. Panel: 38 issues, 2 blocking (one `acknowledge-v` example about recognition, not thanks, flagged twice), all 38 applied, none rejected; notable: zero-article *go to high school* moved to the uncountable sense, *creepy* sense 2 widened to behavior, the informal label dropped from *mix-up*. Eight NO-SENSE back-links placed by hand. Spend US$0.36. The queue row for *mix-up* still reads `mix up` (hyphen loss, known).
