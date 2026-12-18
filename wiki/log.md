@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-18] review | owner's spot check, miserable to distinct
+
+Run 20261218T063305Z-uobcrh, cycle 3. Eight entries from the owner's spot check of 2026-12-16, their `headwords/edits.tsv` rows marked `done`: `miserable-adj` (new sense 4, unfriendly, British), `pride-n` (new sense 6, the Pride celebrations; lions sense reworded; *pride comes before a fall* no longer called British), `adjustment-n` (sense 1 no longer only small changes), `biscuit-n` (baked until dry, not hard), `golden-adj` (*the golden years* dropped; *very good* moved to sense 2), `crown-n` (*the Crown* written alike, with a note), `textbook-n` (*a textbook case* named), `distinct-adj` (discrimination with *distinctive*). 30 issues (1 blocking), 30 decisions (23 applied, 7 rejected). Blocking applied: `distinct-adj` sense 3 is gradable (*a very distinct possibility*). Rejected: the *take the cake* note, a region label on *golden anniversary*, the *Crown* capital note (the owner's point), `textbook-adj`. Left: `air-n`, `head-n`, `fit-v`. Spend US$0.54.
+
 ## [2026-12-18] build | six adjectives, sleepy to snowy
 
 Run 20261218T062415Z-uobcrh, cycle 2. Six band-2 adjectives in queue order: `sleepy-adj`, `slight-adj`, `smelly-adj`, `smiling-adj`, `smoked-adj`, `snowy-adj`. All twelve transcriptions verified; inflections from rules. 16 issues, none blocking; 16 decisions (11 applied, 5 rejected). Applied: a duplicated *sleepy*/*tired* contrast (both reviewers) cut to the synonym note, whose *tired of waiting* example was the wrong sense; *smoked windows* replaced by *smoked glass*; *fragrant* for *fresh* as the antonym of *smelly*; `snowy-adj` see-also to *rainy* dropped. Rejected: hand marks in the *not in the slightest* examples, the script-written inflection note on `smiling-adj`, and an objection to a subject restriction in an explanation (house rule 15). Back-links placed by hand on `awake-adj`, `quiet-adj`, `busy-adj`, `major-adj`, `serious-adj`, `thin-adj`. Spend US$0.34.
