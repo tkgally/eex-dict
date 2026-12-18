@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-18] build | six adjectives, sleepy to snowy
+
+Run 20261218T062415Z-uobcrh, cycle 2. Six band-2 adjectives in queue order: `sleepy-adj`, `slight-adj`, `smelly-adj`, `smiling-adj`, `smoked-adj`, `snowy-adj`. All twelve transcriptions verified; inflections from rules. 16 issues, none blocking; 16 decisions (11 applied, 5 rejected). Applied: a duplicated *sleepy*/*tired* contrast (both reviewers) cut to the synonym note, whose *tired of waiting* example was the wrong sense; *smoked windows* replaced by *smoked glass*; *fragrant* for *fresh* as the antonym of *smelly*; `snowy-adj` see-also to *rainy* dropped. Rejected: hand marks in the *not in the slightest* examples, the script-written inflection note on `smiling-adj`, and an objection to a subject restriction in an explanation (house rule 15). Back-links placed by hand on `awake-adj`, `quiet-adj`, `busy-adj`, `major-adj`, `serious-adj`, `thin-adj`. Spend US$0.34.
+
 ## [2026-12-18] originality | ten sampled fields, no rewrite
 
 Run 20261218T062037Z-uobcrh, cycle 1 (forced: run 960). Ten fields sampled: definitions in `spoil-v`, `pose-v`, `miss-n-2`, `judge-v`, `order-n`, `invisible-adj`, `copy-v`, and phrase definitions in `print-n`, `law-n`, `throat-n`. Exact-phrase searches found no published match: 8 original, 2 generic-overlap (`spoil-v` shares a sentence frame, not wording, with one sign-language dictionary's gloss; `invisible-adj` close in idea to common definitions of *unnoticed*). Reviewer B answered original on all ten; it was asked a second time for items 1 to 3 because the first reply's start was cut off in the session display, not by the model. Recorded in `reviews/originality/2026-12-18.md`. Three merged branches still await deletion. Spend: US$0.013.
