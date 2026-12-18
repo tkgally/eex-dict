@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-18] originality | ten sampled fields, no rewrite
+
+Run 20261218T062037Z-uobcrh, cycle 1 (forced: run 960). Ten fields sampled: definitions in `spoil-v`, `pose-v`, `miss-n-2`, `judge-v`, `order-n`, `invisible-adj`, `copy-v`, and phrase definitions in `print-n`, `law-n`, `throat-n`. Exact-phrase searches found no published match: 8 original, 2 generic-overlap (`spoil-v` shares a sentence frame, not wording, with one sign-language dictionary's gloss; `invisible-adj` close in idea to common definitions of *unnoticed*). Reviewer B answered original on all ten; it was asked a second time for items 1 to 3 because the first reply's start was cut off in the session display, not by the model. Recorded in `reviews/originality/2026-12-18.md`. Three merged branches still await deletion. Spend: US$0.013.
+
 ## [2026-12-17] build | six adjectives, minimal to skinny
 
 Run 20261217T063910Z-diyh9b, cycle 2. Six band-2 adjectives in queue order: `minimal-adj`, `prime-adj`, `shut-adj`, `significant-adj`, `sincere-adj`, `skinny-adj`. 45 issues (7 blocking), 45 decisions (40 applied, 5 rejected). Blocking applied: *minimal* sense 1 was coded *not gradable* against *relatively minimal* (now *comparative with more*); *a skinny tie* did not fit "fitting closely to the body" (definition widened to "or very narrow"). Added from the reviewers: `skinny-adj` sense 3 (*a skinny latte*); `prime-adj` sense 3 now covers *a prime candidate*; *it is significant that* moved to the "with meaning" sense. `schema/inflection-exceptions.json` gained *sincere* (*sincerer*, *sincerest*, with *more sincere* noted). Rejected: *keep your mouth shut* (keys under `mouth-n`), objections to the closed-list code *comparative with more*. Back-links placed by hand on `honest-adj`, `fat-adj`, `slim-adj`, `tight-adj`. Spend US$0.36.
