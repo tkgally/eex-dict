@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-18] build | five adjectives, soaked to spare
+
+Run 20261218T064258Z-uobcrh, cycle 4. Five band-2 adjectives in queue order: `soaked-adj`, `sore-adj`, `sound-adj` (five senses; `sound-adv` queued for *sound asleep*), `southern-adj`, `spare-adj`. Transcriptions all verified. 19 issues (2 blocking), 19 decisions (16 applied, 3 rejected). Blocking applied: *Is this seat spare?* is British (both reviewers); replaced. Added from the reviewers: `sore-adj` sense 3 (*a sore point*) and *a sore loser*; `spare-adj` phrase *to spare*; `southern-adj` sense 1 made gradable, *the Southern Hemisphere* capitalized. Rejected: *go spare* (keys under `go-v`), a predicative-only code on *sore* (angry) against *a sore loser*, the script-written inflection note. Back-links placed by hand on thirteen senses of eleven entries. Spend US$0.28.
+
 ## [2026-12-18] review | owner's spot check, miserable to distinct
 
 Run 20261218T063305Z-uobcrh, cycle 3. Eight entries from the owner's spot check of 2026-12-16, their `headwords/edits.tsv` rows marked `done`: `miserable-adj` (new sense 4, unfriendly, British), `pride-n` (new sense 6, the Pride celebrations; lions sense reworded; *pride comes before a fall* no longer called British), `adjustment-n` (sense 1 no longer only small changes), `biscuit-n` (baked until dry, not hard), `golden-adj` (*the golden years* dropped; *very good* moved to sense 2), `crown-n` (*the Crown* written alike, with a note), `textbook-n` (*a textbook case* named), `distinct-adj` (discrimination with *distinctive*). 30 issues (1 blocking), 30 decisions (23 applied, 7 rejected). Blocking applied: `distinct-adj` sense 3 is gradable (*a very distinct possibility*). Rejected: the *take the cake* note, a region label on *golden anniversary*, the *Crown* capital note (the owner's point), `textbook-adj`. Left: `air-n`, `head-n`, `fit-v`. Spend US$0.54.
