@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-19] closure | twelve family adjectives, strategic to terrifying
+
+Run 20261219T062034Z-sfe5pk, cycle 1. Weekly digest written (`journal/digest-2026-12-19.md`). Closure (`family` source; `closure` empty): `strategic-adj`, `stressed-adj` (with *stressed out*), `stressful-adj`, `stuffed-adj` (food; after eating, informal; toy, with 3a for dead animals; very full; blocked nose), `suited-adj`, `sunny-adj`, `surprising-adj`, `surrounding-adj`, `sympathetic-adj` (false-friend note), `technical-adj` (four senses), `teenage-adj` (variant *teenaged*), `terrifying-adj`. All 24 transcriptions verified first time. 42 issues (0 blocking), 42 decisions (29 applied, 13 rejected). Applied: wider definitions for `strategic-adj` senses 1 and 3, `stressful-adj`, `stuffed-adj` sense 1, `surprising-adj`; `stuffed-adj` senses 2 and 4 made gradable. Rejected: *comparative with more* called not a code (six times), *sunny side up* (keys under `side-n`; row added to `headwords/edits.tsv`). Back-links placed by hand in `full-adj`, `cheerful-adj`, `terrible-adj`. Spend US$0.62.
+
 ## [2026-12-18] build | five adjectives, soaked to spare
 
 Run 20261218T064258Z-uobcrh, cycle 4. Five band-2 adjectives in queue order: `soaked-adj`, `sore-adj`, `sound-adj` (five senses; `sound-adv` queued for *sound asleep*), `southern-adj`, `spare-adj`. Transcriptions all verified. 19 issues (2 blocking), 19 decisions (16 applied, 3 rejected). Blocking applied: *Is this seat spare?* is British (both reviewers); replaced. Added from the reviewers: `sore-adj` sense 3 (*a sore point*) and *a sore loser*; `spare-adj` phrase *to spare*; `southern-adj` sense 1 made gradable, *the Southern Hemisphere* capitalized. Rejected: *go spare* (keys under `go-v`), a predicative-only code on *sore* (angry) against *a sore loser*, the script-written inflection note. Back-links placed by hand on thirteen senses of eleven entries. Spend US$0.28.
