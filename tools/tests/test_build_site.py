@@ -431,6 +431,12 @@ class MarkdownTests(unittest.TestCase):
         self.assertIn("<blockquote><p>quoted</p></blockquote>", html)
         self.assertIn("<hr>", html)
 
+    def test_journal_link_to_a_former_site_address_is_relative(self):
+        rewrite = build_site.journal_link_rewriter
+        for base in build_site.FORMER_SITE_URLS:
+            self.assertEqual(rewrite(base), "../index.html")
+            self.assertEqual(rewrite(base + "w/run.html"), "../w/run.html")
+
     def test_journal_link_to_the_site_is_relative(self):
         rewrite = build_site.journal_link_rewriter
         self.assertEqual(rewrite(build_site.SITE_URL), "../index.html")

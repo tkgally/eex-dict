@@ -61,6 +61,8 @@ import link_words  # noqa: E402
 SITE_NAME = "TKG English Learner's Dictionary"
 GITHUB_URL = "https://github.com/tkgally/eex-dict"
 SITE_URL = "https://www.gally.net/eex-dict/"
+# Earlier public addresses of the same site; old journal reports link to them.
+FORMER_SITE_URLS = ("https://tkgally.github.io/eex-dict/",)
 DISCLOSURE = ("Every entry was written by language models and reviewed by other language models; "
               "no human has checked most entries.")
 BAND_TITLE = "Frequency bands are this dictionary's own editorial estimates, not counts from a corpus."
@@ -355,9 +357,11 @@ def repo_link_rewriter(from_dir):
 
 def journal_link_rewriter(url):
     """A journal report's link to another report opens the rendered page;
-    a link to the public site itself becomes relative (journal/ is one level down)."""
-    if url.startswith(SITE_URL):
-        return "../" + (url[len(SITE_URL):] or "index.html")
+    a link to the public site itself, at its present or a former address,
+    becomes relative (journal/ is one level down)."""
+    for base in (SITE_URL,) + FORMER_SITE_URLS:
+        if url.startswith(base):
+            return "../" + (url[len(base):] or "index.html")
     if re.match(r"^[a-zA-Z][a-zA-Z0-9+.-]*:", url) or url.startswith("#") or url.startswith("/"):
         return url
     if url.endswith(".md") and "/" not in url:
