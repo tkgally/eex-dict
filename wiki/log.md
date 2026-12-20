@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-20] site | first check at the new address
+
+Run 20261220T064553Z-ixd6sf, cycle 4, the run's last (the four-cycle cap). `build_site.py` rendered 5,180 entries on 4,326 headword pages. `site_check.py` failed one of 79 checks: old journal reports link to the site's former address, `https://tkgally.github.io/eex-dict/`, and since the move to `www.gally.net/eex-dict/` those links were no longer recognized as the site's own and rendered as absolute links. Fixed in `tools/build_site.py`: a new `FORMER_SITE_URLS` tuple, and the journal link rewriter turns a link to the present or a former address into a relative one. One unit test added. Rebuilt and rechecked: 79 of 79, including no sideways scroll at 360 px on all 4,332 pages. No entries changed. Spend US$0.
+
 ## [2026-12-20] review | coverage pass on remain to reply
 
 Run 20261220T063714Z-ixd6sf, cycle 3. B1 coverage pass, six entries (556 done; only entries last reviewed before the coverage check of 2026-10-24 taken): `remain-v`, `remember-v`, `remind-v`, `remove-v`, `repeat-v`, `reply-v`. Added before the panel: `remember-v` sense *remember someone in your will*; `remind-v` phrase *that reminds me*; `repeat-v` British sense (broadcast again); *reply to all*. From the panel: `remember-v` new sense *keep in mind* (*Remember that the stores close early*); `remain-v` subsense 3a (*remains to be done*); `remove-v` sense 1 covers people. 35 issues (3 blocking), 35 decisions (32 applied, 3 rejected). Blocking applied: *think* as a synonym of *remember* (mirror removed from `think-v`); `reply-v` transitivity with *that*-clauses. Duplicated notes cut on `remember-v`, `remind-v`, `reply-v`; an overstated learner error removed from `remain-v`. `delete-v`, `rid-v` moved to compare on `remove-v`. Rejected: a formal label on *remain*, the *remember me to* explanation. Spend US$0.40.
