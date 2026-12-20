@@ -1,11 +1,11 @@
 # NEXT.md — baton (cap 60 lines and 1,000 words; rewrite, don't append; history lives in wiki/log.md)
 
-*Rewritten 2026-12-20: run ixd6sf, cycle 1 (lint).*
+*Rewritten 2026-12-20: run ixd6sf, cycle 2 (build).*
 
 ## State
 
-- 5,174 entries, all `reviewed`; build resumes after `steady-adj`. Site checked 2026-12-11 (a site cycle is the first check at the new address); closure open, bands 1 and 2 only (A3); `closure` source empty; `family` rows now, then `crossref`. Digest written 2026-12-19; next due 2026-12-26. 48 unbanded rows banded 2026-12-20; none left.
-- Owner's rulings of 2026-12-16 carried out ([page](wiki/decisions/owner-rulings-2026-12-16.md)). **Queued entry edits now live in `headwords/edits.tsv`** (114 open rows): add rows there, never prose here; a review of an entry takes all its open rows and marks them `done`; a build that creates a slug in a row takes it.
+- 5,180 entries, all `reviewed`; build resumes after `classic-adj` (queue order now runs through the rows banded 2026-12-20). Site checked 2026-12-11 (a site cycle is the first check at the new address); closure open, bands 1 and 2 only (A3); `closure` source empty; `family` rows now, then `crossref`. Digest written 2026-12-19; next due 2026-12-26. 48 unbanded rows banded 2026-12-20; none left.
+- Owner's rulings of 2026-12-16 carried out ([page](wiki/decisions/owner-rulings-2026-12-16.md)). **Queued entry edits now live in `headwords/edits.tsv`** (116 open rows): add rows there, never prose here; a review of an entry takes all its open rows and marks them `done`; a build that creates a slug in a row takes it.
 - Originality checked 2026-12-18 (run 960): no rewrite; next at run 980. Reviewer A failed reply: re-run that role (`--roles`).
 
 ## Queue (top-down)
@@ -35,5 +35,5 @@
 
 ## For the owner
 
-- Latest: `journal/2026-12-20.md`; digest `journal/digest-2026-12-19.md` (ten entries to sample).
+- Latest: `journal/2026-12-20.md` (lint, build); digest `journal/digest-2026-12-19.md` (ten entries to sample).
 - Branches `claude/clever-lovelace-5qrgwp`, `-kzib30` and `-5ygggu` are fully merged and can be deleted.
