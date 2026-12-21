@@ -1,10 +1,10 @@
 # NEXT.md — baton (cap 60 lines and 1,000 words; rewrite, don't append; history lives in wiki/log.md)
 
-*Rewritten 2026-12-21: run tftjwy, cycle 2 (review).*
+*Rewritten 2026-12-21: run tftjwy, cycle 3 (build).*
 
 ## State
 
-- 5,192 entries, all `reviewed`; build resumes after `talented-adj` (twelve band-2 adjectives built 2026-12-21). Site checked 2026-12-20 at the new address (79 of 79; old journal links to the github.io address now made relative); closure open, bands 1 and 2 only (A3); `closure` source empty; `family` rows now, then `crossref`. Digest written 2026-12-19; next due 2026-12-26. 36 `unbanded` rows (crossref targets queued 2026-12-20 and 21) wait for the next lint's band vote.
+- 5,200 entries, all `reviewed`; build resumes after `tidy-adj` (twenty band-2 adjectives built 2026-12-21). Site checked 2026-12-20 at the new address (79 of 79; old journal links to the github.io address now made relative); closure open, bands 1 and 2 only (A3); `closure` source empty; `family` rows now, then `crossref`. Digest written 2026-12-19; next due 2026-12-26. 36 `unbanded` rows (crossref targets queued 2026-12-20 and 21) wait for the next lint's band vote.
 - Owner's rulings of 2026-12-16 carried out ([page](wiki/decisions/owner-rulings-2026-12-16.md)). **Queued entry edits now live in `headwords/edits.tsv`** (118 open rows): add rows there, never prose here; a review of an entry takes all its open rows and marks them `done`; a build that creates a slug in a row takes it.
 - Originality checked 2026-12-18 (run 960): no rewrite; next at run 980. Reviewer A failed reply: re-run that role (`--roles`).
 
