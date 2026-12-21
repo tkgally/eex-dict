@@ -1,10 +1,10 @@
 # NEXT.md — baton (cap 60 lines and 1,000 words; rewrite, don't append; history lives in wiki/log.md)
 
-*Rewritten 2026-12-20: run ixd6sf, cycle 4 (site).*
+*Rewritten 2026-12-21: run tftjwy, cycle 1 (build).*
 
 ## State
 
-- 5,180 entries, all `reviewed`; build resumes after `classic-adj` (queue order now runs through the rows banded 2026-12-20). Site checked 2026-12-20 at the new address (79 of 79; old journal links to the github.io address now made relative); closure open, bands 1 and 2 only (A3); `closure` source empty; `family` rows now, then `crossref`. Digest written 2026-12-19; next due 2026-12-26. 48 unbanded rows banded 2026-12-20; none left.
+- 5,192 entries, all `reviewed`; build resumes after `talented-adj` (twelve band-2 adjectives built 2026-12-21). Site checked 2026-12-20 at the new address (79 of 79; old journal links to the github.io address now made relative); closure open, bands 1 and 2 only (A3); `closure` source empty; `family` rows now, then `crossref`. Digest written 2026-12-19; next due 2026-12-26. 36 `unbanded` rows (crossref targets queued 2026-12-20 and 21) wait for the next lint's band vote.
 - Owner's rulings of 2026-12-16 carried out ([page](wiki/decisions/owner-rulings-2026-12-16.md)). **Queued entry edits now live in `headwords/edits.tsv`** (116 open rows): add rows there, never prose here; a review of an entry takes all its open rows and marks them `done`; a build that creates a slug in a row takes it.
 - Originality checked 2026-12-18 (run 960): no rewrite; next at run 980. Reviewer A failed reply: re-run that role (`--roles`).
 
@@ -35,5 +35,5 @@
 
 ## For the owner
 
-- Latest: `journal/2026-12-20.md` (lint, build, review, site); digest `journal/digest-2026-12-19.md` (ten entries to sample).
+- Latest: `journal/2026-12-21.md`; before it `journal/2026-12-20.md` (lint, build, review, site); digest `journal/digest-2026-12-19.md` (ten entries to sample).
 - Branches `claude/clever-lovelace-5qrgwp`, `-kzib30` and `-5ygggu` are fully merged and can be deleted.

@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-21] build | twelve adjectives, grumpy to talented
+
+Run 20261221T062039Z-tftjwy, cycle 1. Pre-flight: no open pull request, no inbox, no entry reports; the three merged branches have no residue and already have curator lines. Twelve band-2 adjectives in queue order: `grumpy-adj`, `spooky-adj` (with 1a *a spooky coincidence*), `still-adj` (not moving; calm; not fizzy; still pictures), `striped-adj`, `stunning-adj` (beautiful; very surprising; very good), `substantial-adj` (large or important; strongly built; meal), `successful-adj`, `super-adj`, `supportive-adj`, `suspicious-adj`, `taken-adj`, `talented-adj`. All 24 transcriptions verified first time. 38 issues (4 blocking), 38 decisions (22 applied, 16 rejected). Blocking applied: `supportive-adj` gained sense 2 (backing a plan) and sense 3 (shoes, mattresses). Rejected: *predicative only* on *still* sense 1 (*a still figure*), British label on *still water*, *comparative with more* objections (house rule). `super-adv` queued. Fifteen back-links placed by hand. Spend US$0.64.
+
 ## [2026-12-20] site | first check at the new address
 
 Run 20261220T064553Z-ixd6sf, cycle 4, the run's last (the four-cycle cap). `build_site.py` rendered 5,180 entries on 4,326 headword pages. `site_check.py` failed one of 79 checks: old journal reports link to the site's former address, `https://tkgally.github.io/eex-dict/`, and since the move to `www.gally.net/eex-dict/` those links were no longer recognized as the site's own and rendered as absolute links. Fixed in `tools/build_site.py`: a new `FORMER_SITE_URLS` tuple, and the journal link rewriter turns a link to the present or a former address into a relative one. One unit test added. Rebuilt and rechecked: 79 of 79, including no sideways scroll at 360 px on all 4,332 pages. No entries changed. Spend US$0.
