@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-22] review | coverage pass on restaurant to soldier
+
+Run 20261222T063354Z-lqz2r7, cycle 2. B1 coverage pass, ten entries (572 done): `restaurant-n`, `rice-n`, `sand-n`, `saturday-n`, `several-det`, `ship-n`, `since-prep`, `slowly-adv`, `smile-n`, `soldier-n`. New: `sand-n` 1a *sands* (plural recorded in the exceptions table); `ship-n` sense 2 (spacecraft); `slowly-adv` sense 2 (*little by little*). 67 decision lines (57 applied, 10 rejected); the blocking fixes: *sands* against *no plural*, and *abandon ship* now defined for both uses. Repeated facts cut from several notes. Two idioms removed from `sand-n` by the keyword rule (*bury your head in the sand* already at `head-n`; *draw a line in the sand* queued for `line-n` in `edits.tsv`). Spend US$0.68.
+
 ## [2026-12-22] build | twelve adjectives, tiny to uneven
 
 Run 20261222T062035Z-lqz2r7, cycle 1. Twelve band-2 adjectives in queue order: `tiny-adj`, `traditional-adj`, `tricky-adj`, `tropical-adj`, `twin-adj`, `unacceptable-adj`, `uncertain-adj`, `unclear-adj`, `uncomfortable-adj`, `uneasy-adj`, `unemployed-adj`, `uneven-adj`. 86 issues (11 blocking), 87 decision lines (72 applied, 15 rejected). Blocking applied: *attributive only* removed (`tropical-adj`, `uneasy-adj`); *twin room / twin bed* definition rewritten; *redundant* moved from synonym to compare on `unemployed-adj`; linking-verb collocations retyped as phrases; `uneasy` added to the inflection exceptions (**uneasier**). `uneven-adj` gained an irregular-rhythm sense (panel rerun on it). *In no uncertain terms* already sits under `term-n`. British `uncomfortable-adj` stays flagged `pronunciation-disputed` (votes split between runs). Back-links placed by hand in thirteen entries. `twin-adj` edits row done. Spend US$0.74.
