@@ -4035,3 +4035,7 @@ Run 20261222T094803Z-7hbkc7, cycle 2 (forced: run 980). Ten sampled definitions 
 ## [2026-12-22] build | twelve entries, brilliant to mainstream
 
 Run 20261222T095140Z-7hbkc7, cycle 3. `brilliant-adj`, `eliminate-v`, `classic-n`, `elementary-school-n`, `junior-high-n`, `uncertainty-n`, `classical-adj`, `consistent-adj`, `divided-adj`, `employed-adj`, `gorgeous-adj`, `mainstream-adj`. 86 decision lines (69 applied, 17 rejected) over three panel rounds, the later ones on reworked entries. Blocking fixed: a *rule out* sense on `eliminate-v`; *attributive only* off `classical-adj`; `classics` grammar; an invented learner error on `employed-adj`; a passive-verb example on `divided-adj`. Greece and Rome cannot appear in definitions (closed name list), so they sit in `explanation`; reviewers objected, rejected. Spend US$0.92.
+
+## [2026-12-22] build | twelve adjectives, sparkling to up to date
+
+Run 20261222T100545Z-7hbkc7, cycle 4, the run's last. `sparkling-adj`, `tremendous-adj`, `unlucky-adj`, `unnecessary-adj`, `unpleasant-adj`, `unpopular-adj`, `unsafe-adj`, `unstable-adj`, `unsuccessful-adj`, `unsure-adj`, `unusual-adj`, `up-to-date-adj`. 78 decision lines (57 applied, 21 rejected). Blocking fixed: a false separate sense on `unnecessary-adj`, *unluckier* added to the inflection exceptions, `unsuccessful-adj` gradable, invented learner errors removed. British `unsure-adj` flagged `pronunciation-disputed`. Spend US$0.78.
