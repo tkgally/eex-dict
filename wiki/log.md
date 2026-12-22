@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-22] build | twelve adjectives, unexpected to unknown
+
+Run 20261222T064234Z-lqz2r7, cycle 3. `unexpected-adj`, `unfamiliar-adj`, `unfinished-adj`, `unfortunate-adj`, `unhappy-adj`, `unhealthy-adj`, `unimportant-adj`, `uninterested-adj`, `unique-adj`, `united-adj`, `unkind-adj`, `unknown-adj`. 56 decision lines (37 applied, 19 rejected; 8 blocking issues). Blocking applied: `unfinished-adj` gains the unpainted-surface sense; `unfortunate-adj` sense 2 as an adjective phrase; *predicative only* removed from `unique-adj`; *unkinder* added to the inflection exceptions; linking-verb collocations retyped as phrases (the same fault as in cycle 1: draft them as `phrase`). *Present a united front* stays under `front-n`. All transcriptions verified (British `unfamiliar-adj` after aligning with `familiar-adj`). Spend US$0.64.
+
 ## [2026-12-22] review | coverage pass on restaurant to soldier
 
 Run 20261222T063354Z-lqz2r7, cycle 2. B1 coverage pass, ten entries (572 done): `restaurant-n`, `rice-n`, `sand-n`, `saturday-n`, `several-det`, `ship-n`, `since-prep`, `slowly-adv`, `smile-n`, `soldier-n`. New: `sand-n` 1a *sands* (plural recorded in the exceptions table); `ship-n` sense 2 (spacecraft); `slowly-adv` sense 2 (*little by little*). 67 decision lines (57 applied, 10 rejected); the blocking fixes: *sands* against *no plural*, and *abandon ship* now defined for both uses. Repeated facts cut from several notes. Two idioms removed from `sand-n` by the keyword rule (*bury your head in the sand* already at `head-n`; *draw a line in the sand* queued for `line-n` in `edits.tsv`). Spend US$0.68.
