@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-22] lint | hundred-and-twenty-eighth pass
+
+Run 20261222T065129Z-lqz2r7, cycle 4 (forced: ten runs since the last lint). Caps and links clean. `crossref.py --all --apply` wrote nine mirror back-links; eleven NO-SENSE pairs placed by hand (`successful-adj`, `suspicious-adj`, `classic-adj`, `unfortunate-adj`, `still-adj`, `thorough-adj`, `stunning-adj`, `tidy-adj`, `unfamiliar-adj`, `unfinished-adj`). `lint_vocab.py --all`: no violations. Six claim files pruned. Band vote on 75 unbanded rows (US$0.01); four wide splits settled (`spook-v` 3, `unclearly-adv` 4, `unease-n` 3, `uneasiness-n` 4). Reports: 321 circular definitions, 1,373 missing-sense pairs. Precision: no new switch-offs. No inbox, no open questions, no duplicate curator lines. Next lint due ten cycles on.
+
 ## [2026-12-22] build | twelve adjectives, unexpected to unknown
 
 Run 20261222T064234Z-lqz2r7, cycle 3. `unexpected-adj`, `unfamiliar-adj`, `unfinished-adj`, `unfortunate-adj`, `unhappy-adj`, `unhealthy-adj`, `unimportant-adj`, `uninterested-adj`, `unique-adj`, `united-adj`, `unkind-adj`, `unknown-adj`. 56 decision lines (37 applied, 19 rejected; 8 blocking issues). Blocking applied: `unfinished-adj` gains the unpainted-surface sense; `unfortunate-adj` sense 2 as an adjective phrase; *predicative only* removed from `unique-adj`; *unkinder* added to the inflection exceptions; linking-verb collocations retyped as phrases (the same fault as in cycle 1: draft them as `phrase`). *Present a united front* stays under `front-n`. All transcriptions verified (British `unfamiliar-adj` after aligning with `familiar-adj`). Spend US$0.64.
