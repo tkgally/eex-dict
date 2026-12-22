@@ -4,7 +4,7 @@
 
 ## Open
 
-*None.*
+- **Greece and Rome in definitions** (raised 2026-12-22). May both join `proper_names`? *Working assumption:* no; definitions say *the great ancient cultures of southern Europe* and the `explanation` names them (`classical-adj`, `classic-n`).
 
 ## Answered
 

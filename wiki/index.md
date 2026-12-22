@@ -6,7 +6,7 @@
 
 - [conventions](conventions.md) — the schema of this knowledge base and every file format the tools read or write: slugs, shards, run ids, claims, the queue, review files, the decision ledger, the budget ledger, metrics.
 - [style-guide](style-guide.md) — the house style every drafting session reads: definitions, senses, examples, the inline marks, grammar, labels, boxes, phrases, adaptation notes, originality; three model entries (section 17).
-- [open-questions](open-questions.md) — questions for the owner with the working assumption in force; none open (the first seven answered 2026-10-05, the milestone-1 order superseded 2026-10-24; continent names and *the former*/*the following* answered 2026-11-05).
+- [open-questions](open-questions.md) — questions for the owner with the working assumption in force; one open, on Greece and Rome in definitions (the first seven answered 2026-10-05, the milestone-1 order superseded 2026-10-24; continent names and *the former*/*the following* answered 2026-11-05).
 
 ## Decisions (one page each; binding)
 
