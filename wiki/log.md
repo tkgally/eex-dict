@@ -4027,3 +4027,7 @@ Created the repository skeleton from the founding prompt: `framework.md` copied 
 ## [2026-12-22] review | coverage pass on somebody to speed
 
 Run 20261222T092310Z-7hbkc7, cycle 1. B1 coverage pass, twenty entries (592 done), `somebody-pron` to `speed-n`; six more entries touched for mirrors. New: an *important person* sense on `someone-pron`, `somebody-pron`, `something-pron`; phrases *something like*, *something of a*, *or something*, *son of a bitch* (vulgar), *sooner rather than later*; an interrupting sense on `sorry-interj`; a resemblance subsense on `sound-v`. `soon-adv` two senses merged. 231 decision lines (183 applied, 48 rejected), two panel rounds (the second on seven entries with new material). Both reviewers called *be somebody* a noun use; rejected, since no article is used. Rows added to `edits.tsv` for `get-v`, `go-v`, `freedom-n`, `part-n`. Spend US$1.89.
+
+## [2026-12-22] originality | ten definitions, none rewritten
+
+Run 20261222T094803Z-7hbkc7, cycle 2 (forced: run 980). Ten sampled definitions searched as exact phrases; reviewer B asked once. No published match shown: six original, four generic overlap, no rewrite ([record](../reviews/originality/2026-12-22.md)). Spend US$0.01.
