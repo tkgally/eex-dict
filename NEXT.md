@@ -1,22 +1,22 @@
 # NEXT.md — baton (cap 60 lines and 1,000 words; rewrite, don't append; history lives in wiki/log.md)
 
-*Rewritten 2026-12-22: run lqz2r7, cycle 1 (build).*
+*Rewritten 2026-12-22: run lqz2r7, cycle 2 (review).*
 
 ## State
 
 - 5,218 entries, all `reviewed`; build resumes after `uneven-adj` (twelve band-2 adjectives built 2026-12-22). One new dispute: British `uncomfortable-adj`. Site checked 2026-12-20 at the new address (79 of 79; old journal links to the github.io address now made relative); closure open, bands 1 and 2 only (A3); `closure` source empty; `family` rows now, then `crossref`. Digest written 2026-12-19; next due 2026-12-26. 36 `unbanded` rows (crossref targets queued 2026-12-20 and 21) wait for the next lint's band vote.
-- Owner's rulings of 2026-12-16 carried out ([page](wiki/decisions/owner-rulings-2026-12-16.md)). **Queued entry edits now live in `headwords/edits.tsv`** (117 open rows): add rows there, never prose here; a review of an entry takes all its open rows and marks them `done`; a build that creates a slug in a row takes it.
+- Owner's rulings of 2026-12-16 carried out ([page](wiki/decisions/owner-rulings-2026-12-16.md)). **Queued entry edits now live in `headwords/edits.tsv`** (118 open rows): add rows there, never prose here; a review of an entry takes all its open rows and marks them `done`; a build that creates a slug in a row takes it.
 - Originality checked 2026-12-18 (run 960): no rewrite; next at run 980. Reviewer A failed reply: re-run that role (`--roles`).
 
 ## Queue (top-down)
 
 0. **The owner's rulings of 2026-10-24** ([status](wiki/decisions/owner-rulings-2026-10-24.md)): C1 audit of mirror links with no note (at most 40 a batch, `crossref.py --missing-senses`), then build, then review (E2).
-1. **review**: the owner's spot check of 2026-12-16 is finished (all 25). Next: drafts, entry reports, the B1 coverage pass (562 done; next `restaurant-n`; take only entries last reviewed before 2026-10-24; phrasal verbs skipped; check new senses against subsenses), then backlog by band. Every review takes the entry's open rows in `edits.tsv`.
+1. **review**: the owner's spot check of 2026-12-16 is finished (all 25). Next: drafts, entry reports, the B1 coverage pass (572 done; next `somebody-pron`; take only entries last reviewed before 2026-10-24; phrasal verbs skipped; check new senses against subsenses), then backlog by band. Every review takes the entry's open rows in `edits.tsv`.
 2. **build**: queue order. Hand-claim homographs listed in `edits.tsv` (`-n-2`, `-v-2` rows) when the queue reaches their band. House rules 16 and 18; phrasal verbs get `separable` codes when next reviewed (B4 i).
 3. **originality**: ask reviewer-b once; save its reply to `.tmp/` before reading it.
 4. **review rejects**: reject B on quotes in examples, phrasal verbs or compounds as senses, hand marks, idioms keyed elsewhere. `verb + adjective` is not a collocation type; *usually passive* is a pattern, not a code. Reviewer A calling `comparative with more` "not a grammar code" or noun modifiers (*peak season*) adjectives: reject.
 5. **closure**: paused above band 2 (A3). `family` rows built through `underwater-adj`.
-6. **lint**: every ten cycles; last 2026-12-20 (127th), next due when runs_since_lint reaches ten (eight after cycle 1 of 2026-12-22). Switched off: reviewer A `inflection`, reviewer B `phrase` and `pronunciation`.
+6. **lint**: every ten cycles; last 2026-12-20 (127th), next due when runs_since_lint reaches ten (nine after cycle 2 of 2026-12-22). Switched off: reviewer A `inflection`, reviewer B `phrase` and `pronunciation`.
 7. **Tooling**: `queue-hyphen-loss` by hand; queue row `mix up` n should read `mix-up`; superlative-only table rows ([note](wiki/notes/inflect-superlative-only.md)); `band_vote.py settle` and `apply` need `--votes votes-unbanded.tsv` after an `--unbanded` run.
 
 ## Fences (do not re-grind)
