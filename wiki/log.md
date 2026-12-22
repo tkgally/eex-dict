@@ -4031,3 +4031,7 @@ Run 20261222T092310Z-7hbkc7, cycle 1. B1 coverage pass, twenty entries (592 done
 ## [2026-12-22] originality | ten definitions, none rewritten
 
 Run 20261222T094803Z-7hbkc7, cycle 2 (forced: run 980). Ten sampled definitions searched as exact phrases; reviewer B asked once. No published match shown: six original, four generic overlap, no rewrite ([record](../reviews/originality/2026-12-22.md)). Spend US$0.01.
+
+## [2026-12-22] build | twelve entries, brilliant to mainstream
+
+Run 20261222T095140Z-7hbkc7, cycle 3. `brilliant-adj`, `eliminate-v`, `classic-n`, `elementary-school-n`, `junior-high-n`, `uncertainty-n`, `classical-adj`, `consistent-adj`, `divided-adj`, `employed-adj`, `gorgeous-adj`, `mainstream-adj`. 86 decision lines (69 applied, 17 rejected) over three panel rounds, the later ones on reworked entries. Blocking fixed: a *rule out* sense on `eliminate-v`; *attributive only* off `classical-adj`; `classics` grammar; an invented learner error on `employed-adj`; a passive-verb example on `divided-adj`. Greece and Rome cannot appear in definitions (closed name list), so they sit in `explanation`; reviewers objected, rejected. Spend US$0.92.
