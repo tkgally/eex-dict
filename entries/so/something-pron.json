@@ -46,7 +46,7 @@
   "senses": [
     {
       "n": 1,
-      "signpost": null,
+      "signpost": "a thing",
       "definition": "a thing that is not named or not known, or whose identity does not matter",
       "explanation": "**Something** is most common in positive statements: *something happened*. In questions and negatives, **anything** is usual when the answer could be nothing: *did anything happen?*, *I didn't hear anything*. **Something** stays natural in questions that expect the answer yes, and in offers and requests: *is something wrong?*, *would you like something to drink?*",
       "grammar": {
@@ -89,8 +89,7 @@
         {
           "type": "phrase",
           "items": [
-            "something else",
-            "or something"
+            "something else"
           ]
         }
       ],
@@ -104,13 +103,58 @@
       "compare": [
         {
           "slug": "anything-pron",
-          "note": "**anything** is usual in questions and negatives when the answer could be nothing; **something** is usual in positive statements and in questions that expect yes"
+          "note": null
         }
       ],
       "subsenses": [],
       "adaptation": {
         "semantic": null,
-        "grammar": "Many languages use one word for both, but English often switches: *something happened*, but *did anything happen?* when the speaker has no idea whether anything did. **Something** stays in questions that expect yes and in offers: *would you like something to eat?*",
+        "grammar": null,
+        "culture": null,
+        "false_friends": null,
+        "pronunciation": null
+      },
+      "l1": {}
+    },
+    {
+      "n": 2,
+      "signpost": "important",
+      "definition": "a thing that is important, good, or worth thinking about",
+      "explanation": null,
+      "grammar": {
+        "countability": null,
+        "transitivity": null,
+        "codes": [],
+        "patterns": []
+      },
+      "labels": {
+        "register": [],
+        "region": [],
+        "domain": [],
+        "currency": [],
+        "attitude": []
+      },
+      "pronunciation": null,
+      "examples": [
+        {
+          "text": "To win on your first try is really something!",
+          "pattern": null,
+          "note": null
+        },
+        {
+          "text": "There is something in what she says, so let's think about it.",
+          "pattern": null,
+          "note": null
+        }
+      ],
+      "collocations": [],
+      "synonyms": [],
+      "antonyms": [],
+      "compare": [],
+      "subsenses": [],
+      "adaptation": {
+        "semantic": null,
+        "grammar": null,
         "culture": null,
         "false_friends": null,
         "pronunciation": null
@@ -118,7 +162,109 @@
       "l1": {}
     }
   ],
-  "phrases": [],
+  "phrases": [
+    {
+      "sub_id": "something-like",
+      "text": "something like",
+      "definition": "close to, or similar to, but not exactly",
+      "explanation": null,
+      "labels": {
+        "register": [],
+        "region": [],
+        "domain": [],
+        "currency": [],
+        "attitude": []
+      },
+      "examples": [
+        {
+          "text": "The repairs will cost something like fifty dollars.",
+          "pattern": null,
+          "note": null
+        },
+        {
+          "text": "The bird made a noise something like a whistle.",
+          "pattern": null,
+          "note": null
+        }
+      ],
+      "adaptation": {
+        "semantic": null,
+        "grammar": null,
+        "culture": null,
+        "false_friends": null,
+        "pronunciation": null
+      },
+      "l1": {}
+    },
+    {
+      "sub_id": "something-of-a",
+      "text": "something of a",
+      "definition": "to some degree a particular kind of person or thing",
+      "explanation": null,
+      "labels": {
+        "register": [],
+        "region": [],
+        "domain": [],
+        "currency": [],
+        "attitude": []
+      },
+      "examples": [
+        {
+          "text": "The news came as something of a surprise.",
+          "pattern": null,
+          "note": null
+        },
+        {
+          "text": "She is something of an expert on old clocks.",
+          "pattern": null,
+          "note": null
+        }
+      ],
+      "adaptation": {
+        "semantic": null,
+        "grammar": null,
+        "culture": null,
+        "false_friends": null,
+        "pronunciation": null
+      },
+      "l1": {}
+    },
+    {
+      "sub_id": "or-something",
+      "text": "or something",
+      "definition": "used to show that you are not sure, or that what you said is only one possibility",
+      "explanation": null,
+      "labels": {
+        "register": [
+          "informal"
+        ],
+        "region": [],
+        "domain": [],
+        "currency": [],
+        "attitude": []
+      },
+      "examples": [
+        {
+          "text": "He's a nurse or something.",
+          "pattern": null,
+          "note": null
+        },
+        {
+          "text": "Do you want a coffee or something?",
+          "pattern": null,
+          "note": null
+        }
+      ],
+      "adaptation": {
+        "semantic": null,
+        "grammar": null,
+        "culture": null,
+        "false_friends": null,
+        "pronunciation": null
+      },
+      "l1": {}
+    }
+  ],
   "word_family": [
     {
       "slug": "some-det",
@@ -156,7 +302,7 @@
   "l1": {},
   "provenance": {
     "created": "2026-09-19T15:39:00Z",
-    "modified": "2026-09-26T15:50:24Z",
+    "modified": "2026-12-22T09:44:43Z",
     "drafted_by": "anthropic/claude-sonnet-5",
     "run_id": "20260919T153326Z-fzpnak",
     "reviews": [
@@ -198,6 +344,26 @@
         "file": "reviews/20260926T154300Z-ngyr08/something-pron.json",
         "ok": 23,
         "issues": 2,
+        "blocking": 0
+      },
+      {
+        "run_id": "20261222T092310Z-7hbkc7",
+        "role": "reviewer-a",
+        "model": "claude-cli/claude-sonnet-5-5",
+        "date": "2026-12-22",
+        "file": "reviews/20261222T092310Z-7hbkc7/something-pron.json",
+        "ok": 47,
+        "issues": 4,
+        "blocking": 0
+      },
+      {
+        "run_id": "20261222T092310Z-7hbkc7",
+        "role": "reviewer-b",
+        "model": "google/gemini-4-argon",
+        "date": "2026-12-22",
+        "file": "reviews/20261222T092310Z-7hbkc7/something-pron.json",
+        "ok": 51,
+        "issues": 0,
         "blocking": 0
       }
     ],
