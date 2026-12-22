@@ -309,3 +309,7 @@ No switch-offs. `reviewer-a:claude-sonnet-5-5` rose from 0.86 (272/316) to 0.80 
 ## 2026-12-20: hundred-and-twenty-seventh pass, no new switch-offs
 
 `reviewer-a:claude-sonnet-5-5` 0.84 (10482/12490); `grammar-code` 0.56 and `coverage` 0.64 hold above the line; `inflection` 0.21 stays off. `reviewer-b:gemini-4-argon` 0.84 (4652/5516); `spelling-or-format` 0.46 (213/463), live by the owner's ruling; `phrase` 0.20 and `pronunciation` 0.28 stay off; `inflection` 0.44 (25/57) above the line. No family newly under 30 percent over twenty decisions.
+
+## 2026-12-22: hundred-and-twenty-eighth pass, no new switch-offs
+
+The live pairs under 30 percent over twenty or more decisions are the ones already switched off (the Claude reviewer A `inflection`; Gemini reviewer B `phrase` and `pronunciation`). Older models' rows are history.
