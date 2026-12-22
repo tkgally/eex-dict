@@ -47,7 +47,7 @@
     "currency": [],
     "attitude": []
   },
-  "core_idea": "**Sound** is about noise: the noise something makes, the idea you get from what you hear or read, and the way a letter is said.",
+  "core_idea": "**Sound** is about noise: the idea you get from what you hear or read, the noise something makes, and the way a letter is said.",
   "senses": [
     {
       "n": 1,
@@ -138,8 +138,7 @@
         "transitivity": "linking",
         "codes": [],
         "patterns": [
-          "verb + adjective",
-          "verb + preposition + object"
+          "verb + adjective"
         ]
       },
       "labels": {
@@ -181,18 +180,53 @@
             "sound happy",
             "sound worried"
           ]
-        },
-        {
-          "type": "verb + preposition",
-          "items": [
-            "sound like someone"
-          ]
         }
       ],
       "synonyms": [],
       "antonyms": [],
       "compare": [],
-      "subsenses": [],
+      "subsenses": [
+        {
+          "letter": "a",
+          "definition": "be like someone or something else to the ear",
+          "explanation": null,
+          "grammar": {
+            "countability": null,
+            "transitivity": "linking",
+            "codes": [],
+            "patterns": [
+              "verb + preposition + object"
+            ]
+          },
+          "labels": {
+            "register": [],
+            "region": [],
+            "domain": [],
+            "currency": [],
+            "attitude": []
+          },
+          "examples": [
+            {
+              "text": "On the phone, you sound exactly like your sister.",
+              "note": null,
+              "pattern": "verb + preposition + object"
+            },
+            {
+              "text": "That noise sounds like a car.",
+              "note": null,
+              "pattern": "verb + preposition + object"
+            }
+          ],
+          "collocations": [
+            {
+              "type": "verb + preposition",
+              "items": [
+                "sound like someone"
+              ]
+            }
+          ]
+        }
+      ],
       "adaptation": {
         "semantic": null,
         "grammar": null,
@@ -205,7 +239,7 @@
     {
       "n": 3,
       "signpost": "make a noise",
-      "definition": "make a noise, or make something such as a bell or a horn make a noise",
+      "definition": "make a loud noise, or cause a bell, horn, or alarm to do this",
       "explanation": null,
       "grammar": {
         "countability": null,
@@ -310,14 +344,13 @@
       "n": 4,
       "signpost": "pronounce",
       "definition": "pronounce a letter or a part of a word",
-      "explanation": "Often used in the passive when saying whether a letter is heard: *the letter is not sounded*.",
+      "explanation": null,
       "grammar": {
         "countability": null,
         "transitivity": "transitive",
         "codes": [],
         "patterns": [
-          "verb + object",
-          "usually passive"
+          "verb + object"
         ]
       },
       "labels": {
@@ -342,7 +375,7 @@
         {
           "text": "The letter b at the end of that word is not sounded.",
           "note": null,
-          "pattern": "usually passive"
+          "pattern": null
         }
       ],
       "collocations": [
@@ -378,7 +411,7 @@
     }
   ],
   "synonym_discrimination": null,
-  "usage_note": "In the first two senses **sound** is a linking verb. It is followed by an adjective (*sounds good*), by **like** and a noun (*sounds like a good idea*), or by **as if** or **as though** and a clause. In informal American speech, **sounds like** is also used before a clause (*Sounds like you had fun*).",
+  "usage_note": "In informal speech, **sounds like** is also used before a clause (*Sounds like you had fun*).",
   "learner_errors": [
     {
       "incorrect": "Your plan sounds well.",
@@ -388,7 +421,7 @@
     {
       "incorrect": "It sounds that he is busy.",
       "correct": "It sounds as if he is busy.",
-      "note": "Use **as if**, **as though**, or **like**, not **that**, after **it sounds**."
+      "note": "Use **as if** or **as though**, not **that**, after **it sounds**; in informal speech **like** is also used."
     },
     {
       "incorrect": "It sounds like interesting.",
@@ -413,7 +446,7 @@
   "l1": {},
   "provenance": {
     "created": "2026-09-29T07:01:27Z",
-    "modified": "2026-10-03T16:53:25Z",
+    "modified": "2026-12-22T09:44:43Z",
     "drafted_by": "anthropic/claude-sonnet-5",
     "run_id": "20260929T065741Z-tgblpw",
     "reviews": [
@@ -456,6 +489,26 @@
         "ok": 53,
         "issues": 1,
         "blocking": 0
+      },
+      {
+        "run_id": "20261222T092310Z-7hbkc7",
+        "role": "reviewer-a",
+        "model": "claude-cli/claude-sonnet-5-5",
+        "date": "2026-12-22",
+        "file": "reviews/20261222T092310Z-7hbkc7/sound-v.json",
+        "ok": 51,
+        "issues": 7,
+        "blocking": 0
+      },
+      {
+        "run_id": "20261222T092310Z-7hbkc7",
+        "role": "reviewer-b",
+        "model": "google/gemini-4-argon",
+        "date": "2026-12-22",
+        "file": "reviews/20261222T092310Z-7hbkc7/sound-v.json",
+        "ok": 54,
+        "issues": 4,
+        "blocking": 1
       }
     ],
     "status": "reviewed",
