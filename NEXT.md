@@ -1,12 +1,12 @@
 # NEXT.md — baton (cap 60 lines and 1,000 words; rewrite, don't append; history lives in wiki/log.md)
 
-*Rewritten 2026-12-22: run 7hbkc7, cycle 1 (review).*
+*Rewritten 2026-12-22: run 7hbkc7, cycle 2 (originality).*
 
 ## State
 
 - 5,230 entries, all `reviewed`; build resumes after `unknown-adj` (twenty-four band-2 adjectives built 2026-12-22). One new dispute: British `uncomfortable-adj`. Site checked 2026-12-20 at the new address (79 of 79; old journal links to the github.io address now made relative); closure open, bands 1 and 2 only (A3); `closure` source empty; `family` rows now, then `crossref`. Digest written 2026-12-19; next due 2026-12-26.
 - Owner's rulings of 2026-12-16 carried out ([page](wiki/decisions/owner-rulings-2026-12-16.md)). **Queued entry edits now live in `headwords/edits.tsv`** (122 open rows): add rows there, never prose here; a review of an entry takes all its open rows and marks them `done`; a build that creates a slug in a row takes it.
-- Originality checked 2026-12-18 (run 960): no rewrite; next at run 980. Reviewer A failed reply: re-run that role (`--roles`).
+- Originality checked 2026-12-22 (run 980): no rewrite; next at run 1000. Reviewer A failed reply: re-run that role (`--roles`).
 
 ## Queue (top-down)
 
