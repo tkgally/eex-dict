@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-23] lint | hundred-and-twenty-ninth pass
+
+Run 20261223T064551Z-xh7ck5, cycle 3 (forced: ten runs since the last lint). Caps and links clean. `crossref.py --all --apply` wrote mirror links into seven entries; its TYPE-MISMATCH and NO-SENSE lines stay for reviews. Five claim files pruned. Band vote on 54 unbanded rows (US$0.01); six wide splits settled (`anytime-interj` 3, `small-adv` 2, `unpleasantness-n`, `unpopularity-n`, `vagueness-n`, `vastness-n` 4). `greece` and `rome` rows deferred (proper names); `Invaluable` row lowercased (again the capital-letter fault of `crossref-queue-capitalized-headword`). Reports: 315 circular definitions, 1,445 missing-sense pairs. Precision: no new switch-offs. No inbox, no duplicate curator lines. Next lint due ten cycles on.
+
 ## [2026-12-23] build | twelve adverbs, automatically to dangerously
 
 Run 20261223T063314Z-xh7ck5, cycle 2. `automatically-adv`, `awfully-adv`, `beautifully-adv`, `below-adv`, `besides-adv`, `big-adv`, `bloody-adv`, `close-adv`, `comfortably-adv`, `constantly-adv`, `currently-adv`, `dangerously-adv`. 80 decision lines (67 applied, 13 rejected; 10 blocking). Blocking fixed: *big* wrongly not gradable (**bigger**, added to the exceptions table) and an invented *bigly* error; a missing *bloody well* sense; adjective uses of *close to* removed from the adverb. *Talk big* and *live dangerously* queued in `edits.tsv`. Full syllables written for `awfully` and `beautifully` after a disputed first check. Spend US$0.67.
