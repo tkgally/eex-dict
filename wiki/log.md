@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-23] review | coverage pass on trouble to used to
+
+Run 20261223T100424Z-wzbj9t, cycle 2. Twenty band-1 entries from `trouble-n` to `used-to-modal` (phrasal verbs skipped). 160 decision lines (148 applied, 12 rejected, none escalated; 11 blocking). Mostly duplicated notes removed, definitions widened (`truck-n`, `up-prep`, `under-prep`, `us-pron`), weak cross-references removed with their mirrors, and missing uses added (**say uncle**, a position of trust, **trust in**, **try for**). Coverage pass: 692 done; next after `used-to-modal`. Spend US$1.19.
+
 ## [2026-12-23] build | twelve adverbs, firmly to heavily
 
 Run 20261223T095408Z-wzbj9t, cycle 1. `firmly-adv`, `free-adv`, `frequently-adv`, `full-time-adv`, `further-adv`, `gently-adv`, `genuinely-adv`, `gradually-adv`, `half-adv`, `halfway-adv`, `happily-adv`, `heavily-adv`. 77 decision lines (69 applied, 8 rejected, none escalated). Blocking fixed: `not gradable` wrong on *firmly*, *gradually* and *happily*; invented forms **furtherer**; a garbled *for free* explanation; *heavily* breathing defined as slow. All transcriptions verified. Spend US$0.62.
