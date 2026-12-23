@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-23] build | twelve entries, lower to direct
+
+Run 20261223T083718Z-p3e425, cycle 1. `lower-adj`, `above-adv`, `primary-school-n`, `charming-adj`, `faint-adj`, `losing-adj`, `out-of-date-adj`, `precious-adj`, `self-employed-adj`, `dead-adv`, `deep-adv`, `direct-adv`. 90 decision lines (69 applied, 21 rejected). Blocking fixed: *deep* wrongly coded `comparative with more` (**deeper**) and a muddled feeling sense; an origin claim in a `dead-adv` usage note; a missing *bound to fail* sense on `losing-adj`; a missing *sweet* sense on `precious-adj`. Mirrors placed by hand. Branch `xh7ck5` listed for pruning. Spend US$0.88.
+
 ## [2026-12-23] review | coverage pass on than to those
 
 Run 20261223T064950Z-xh7ck5, cycle 4, the run's last. B1 coverage pass, twenty function words (652 done), `than-conj` to `those-pron`. New senses: `they-pron` (*they say*), `this-det` (*this morning*; story use), `their-det` (singular), `thanks-interj` (ironic), `those-pron` (*those who*); phrases *among themselves*, *in themselves*, *this and that*. `thank-v` second sense recast as two phrases; loose *acknowledge* synonym and its mirror cut. 202 decision lines (180 applied, 22 rejected; 20 blocking). Mostly repeated notes removed. Determiner and pronoun plurals (*these*, *those*) rejected as inflections: separate entries. Spend US$1.07.
