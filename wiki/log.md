@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-23] build | twelve entries, weird to aside
+
+Run 20261223T062043Z-xh7ck5, cycle 1. `weird-adj`, `well-done-adj`, `well-known-adj`, `west-adj`, `wicked-adj`, `widespread-adj`, `willing-adj`, `worn-out-adj`, `aloud-adv`, `anymore-adv`, `approximately-adv`, `aside-adv`. 107 decision lines (94 applied, 13 rejected). Blocking fixed: an `anymore` definition that read backwards; *well done* wrongly not gradable; *well-known* comparative (**better-known**, added to the exceptions table); a split sense on `willing-adj`. The `alright` adverb and interjection rows marked duplicate (variant of the *all right* entries). Back-links placed by hand. Branch `dp1y2z` listed for pruning. Spend US$0.59.
+
 ## [2026-12-23] review | coverage pass on suddenly to text
 
 Run 20261223T032335Z-dp1y2z, cycle 4. B1 coverage pass, twenty entries (632 done), `suddenly-adv` to `text-n`; `tea-n` and `table-n` read twice. New: `tea-n` evening meal as its own sense, *spill the tea*; `table-n` *wait tables*, *table of contents*, *league table*. 190 decision lines (166 applied, 24 rejected; 11 blocking). Rejected: hand marks on forms the site marks (*taught*, *put ... to the test*). Mostly repeated notes removed; loose synonyms cut with mirrors (*evil*/*terrible*, *chart*/*table*, *club*/*team*, *educate*/*teach*, *wording*/*text*); `telephone-n` puts the device sense first. Idioms queued in `edits.tsv` (`order-n`, `tale-n`, `water-n`). Spend US$1.49.
