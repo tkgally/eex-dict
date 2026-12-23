@@ -1,0 +1,3 @@
+# Invented adverb forms from `inflect.py`
+
+Observed 2026-12-23 (runs 20261223T095408Z-wzbj9t and 20261223T103354Z-wzbj9t). For an adverb whose senses carry neither `not gradable` nor `comparative with more`, `tools/inflect.py` can generate regular forms and mark them `verified`: **furtherer** (`further-adv`, senses with no code) and **meanwhiler** (`meanwhile-adv`, `sentence adverb` only). The reviewers caught both; adding `not gradable` removed the forms. A scan of adverb comparatives the same day found no other invented form. Possible later fix: treat `sentence adverb` as not gradable, or mark a generated adverb form `unverified`. Until then, give every adverb sense a gradability code.
