@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-23] build | twelve adjectives, upper to wanted
+
+Run 20261223T030049Z-dp1y2z, cycle 2. `upper-adj`, `upstairs-adj`, `urban-adj`, `vague-adj`, `valid-adj`, `valuable-adj`, `various-adj`, `vast-adj`, `virtual-adj`, `visual-adj`, `vital-adj`, `wanted-adj`. 58 decision lines (42 applied, 16 rejected; 9 blocking). Blocking applied: `wanted-adj` is gradable (*most wanted*), not *not gradable*; *vital signs* did not fit its definition (widened). `vital-adj` gained *full of energy*. `vague` added to the inflection exceptions (**vaguer**). British `valuable-adj` flagged `pronunciation-unverified` (the three panel members split on the syllables). Nine back-links placed by hand. Spend US$0.63.
+
 ## [2026-12-23] review | coverage pass on solution to such
 
 Run 20261223T024043Z-dp1y2z, cycle 1. B1 coverage pass, twenty entries (612 done): `solution-n`, `solve-v`, `some-det`, `some-pron`, then `spend-v` to `such-det` in order. New: `such-det` split into *so great* and *this kind*, phrase *as such*; phrases *and then some* (`some-pron`), *end of story* (`story-n`). 227 decision lines (194 applied, 33 rejected; 22 blocking). Mostly repeated notes removed, and loose synonym pairs cut with their mirrors (*crazy*/*strange*, *market*/*store*, *cure*/*solve*, *dull*/*stupid*). Spend US$1.36. A background panel call of twenty entries hits the ten-minute limit after fifteen: run batches of at most twelve.
