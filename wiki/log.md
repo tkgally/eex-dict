@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-23] build | twelve adverbs, automatically to dangerously
+
+Run 20261223T063314Z-xh7ck5, cycle 2. `automatically-adv`, `awfully-adv`, `beautifully-adv`, `below-adv`, `besides-adv`, `big-adv`, `bloody-adv`, `close-adv`, `comfortably-adv`, `constantly-adv`, `currently-adv`, `dangerously-adv`. 80 decision lines (67 applied, 13 rejected; 10 blocking). Blocking fixed: *big* wrongly not gradable (**bigger**, added to the exceptions table) and an invented *bigly* error; a missing *bloody well* sense; adjective uses of *close to* removed from the adverb. *Talk big* and *live dangerously* queued in `edits.tsv`. Full syllables written for `awfully` and `beautifully` after a disputed first check. Spend US$0.67.
+
 ## [2026-12-23] build | twelve entries, weird to aside
 
 Run 20261223T062043Z-xh7ck5, cycle 1. `weird-adj`, `well-done-adj`, `well-known-adj`, `west-adj`, `wicked-adj`, `widespread-adj`, `willing-adj`, `worn-out-adj`, `aloud-adv`, `anymore-adv`, `approximately-adv`, `aside-adv`. 107 decision lines (94 applied, 13 rejected). Blocking fixed: an `anymore` definition that read backwards; *well done* wrongly not gradable; *well-known* comparative (**better-known**, added to the exceptions table); a split sense on `willing-adj`. The `alright` adverb and interjection rows marked duplicate (variant of the *all right* entries). Back-links placed by hand. Branch `dp1y2z` listed for pruning. Spend US$0.59.
