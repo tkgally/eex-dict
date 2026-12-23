@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-23] build | twelve adverbs, double to fine
+
+Run 20261223T091950Z-p3e425, cycle 3. `double-adv`, `downtown-adv`, `dramatically-adv`, `earlier-adv`, `east-adv`, `easy-adv`, `elsewhere-adv`, `entirely-adv`, `equally-adv`, `essentially-adv`, `extra-adv`, `fine-adv`. 60 decision lines (50 applied, 10 rejected). Blocking fixed: `comparative with more` wrong on *earlier*, *equally* and *fine* (**finer**); a circular `east-adv` definition; a price in an example; an `extra` sense that did not mention money. British `elsewhere-adv` pronunciation disputed, flagged. Spend US$0.56.
+
 ## [2026-12-23] review | coverage pass on thousand to trip
 
 Run 20261223T085137Z-p3e425, cycle 2. B1 coverage pass, twenty entries (672 done), `thousand-num` to `trip-n`. New: causal *through*; `to-inf` as subject or complement; `to-prep` senses for *affecting*, *joined*, *for each*; a *progress* sense on `toward-prep`; `tooth-n` phrases *armed to the teeth*, *sink your teeth into*, *cut your teeth on*. 272 decision lines (221 applied, 51 rejected), three panel rounds on the entries with new material. Mostly one fact repeated across notes. Spend US$2.19.
