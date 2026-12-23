@@ -170,7 +170,7 @@
           "pattern": null
         },
         {
-          "text": "The chief of staff spoke to reporters.",
+          "text": "The general's staff worked all night on the plan.",
           "note": null,
           "pattern": null
         }
@@ -214,7 +214,9 @@
         "patterns": []
       },
       "labels": {
-        "register": [],
+        "register": [
+          "literary"
+        ],
         "region": [],
         "domain": [],
         "currency": [],
@@ -237,8 +239,13 @@
         {
           "type": "adjective + noun",
           "items": [
-            "a wooden staff",
-            "a long staff"
+            "a wooden staff"
+          ]
+        },
+        {
+          "type": "verb + preposition",
+          "items": [
+            "lean on a staff"
           ]
         }
       ],
@@ -328,12 +335,12 @@
     }
   ],
   "synonym_discrimination": null,
-  "usage_note": "In the sense of workers, **staff** is a group noun. British English often uses a plural verb (*the staff are friendly*); American English more often uses a singular verb (*the staff is friendly*). For one person, say **a member of staff** (mainly British) or **a staff member**, not **a staff**. British English also uses **stave** for the music sense.",
+  "usage_note": "In the sense of workers, **staff** is a group noun. British English often uses a plural verb (*the staff are friendly*); American English more often uses a singular verb (*the staff is friendly*). British English also uses **stave** for the music sense.",
   "learner_errors": [
     {
       "incorrect": "She is a staff at the hotel.",
-      "correct": "She is a member of staff at the hotel.",
-      "note": "One person is **a member of staff** or **a staff member**; **staff** means the whole group."
+      "correct": "She is a staff member at the hotel.",
+      "note": "One person is **a staff member** or, especially in British English, **a member of staff**; **staff** means the whole group."
     },
     {
       "incorrect": "The staffs were very friendly.",
@@ -345,7 +352,7 @@
   "see_also": [],
   "adaptation": {
     "semantic": null,
-    "grammar": "**staff** means the whole group of workers. In many languages the matching word can also be used for one person; in English it cannot (*a member of staff*, not *a staff*).",
+    "grammar": null,
     "culture": null,
     "false_friends": null,
     "pronunciation": null
@@ -353,7 +360,7 @@
   "l1": {},
   "provenance": {
     "created": "2026-10-08T09:17:32Z",
-    "modified": "2026-11-14T01:17:34Z",
+    "modified": "2026-12-23T02:57:03Z",
     "drafted_by": "anthropic/claude-sonnet-5",
     "run_id": "20261008T091348Z-sdawid",
     "reviews": [
@@ -395,6 +402,26 @@
         "file": "reviews/20261023T005916Z-rm5wd1/staff-n.json",
         "ok": 52,
         "issues": 0,
+        "blocking": 0
+      },
+      {
+        "run_id": "20261223T024043Z-dp1y2z",
+        "role": "reviewer-a",
+        "model": "claude-cli/claude-sonnet-5-5",
+        "date": "2026-12-23",
+        "file": "reviews/20261223T024043Z-dp1y2z/staff-n.json",
+        "ok": 48,
+        "issues": 6,
+        "blocking": 0
+      },
+      {
+        "run_id": "20261223T024043Z-dp1y2z",
+        "role": "reviewer-b",
+        "model": "google/gemini-4-argon",
+        "date": "2026-12-23",
+        "file": "reviews/20261223T024043Z-dp1y2z/staff-n.json",
+        "ok": 50,
+        "issues": 4,
         "blocking": 0
       }
     ],

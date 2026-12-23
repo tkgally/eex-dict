@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-23] review | coverage pass on solution to such
+
+Run 20261223T024043Z-dp1y2z, cycle 1. B1 coverage pass, twenty entries (612 done): `solution-n`, `solve-v`, `some-det`, `some-pron`, then `spend-v` to `such-det` in order. New: `such-det` split into *so great* and *this kind*, phrase *as such*; phrases *and then some* (`some-pron`), *end of story* (`story-n`). 227 decision lines (194 applied, 33 rejected; 22 blocking). Mostly repeated notes removed, and loose synonym pairs cut with their mirrors (*crazy*/*strange*, *market*/*store*, *cure*/*solve*, *dull*/*stupid*). Spend US$1.36. A background panel call of twenty entries hits the ten-minute limit after fifteen: run batches of at most twelve.
+
 ## [2026-12-22] lint | hundred-and-twenty-eighth pass
 
 Run 20261222T065129Z-lqz2r7, cycle 4 (forced: ten runs since the last lint). Caps and links clean. `crossref.py --all --apply` wrote nine mirror back-links; eleven NO-SENSE pairs placed by hand (`successful-adj`, `suspicious-adj`, `classic-adj`, `unfortunate-adj`, `still-adj`, `thorough-adj`, `stunning-adj`, `tidy-adj`, `unfamiliar-adj`, `unfinished-adj`). `lint_vocab.py --all`: no violations. Six claim files pruned. Band vote on 75 unbanded rows (US$0.01); four wide splits settled (`spook-v` 3, `unclearly-adv` 4, `unease-n` 3, `uneasiness-n` 4). Reports: 321 circular definitions, 1,373 missing-sense pairs. Precision: no new switch-offs. No inbox, no open questions, no duplicate curator lines. Next lint due ten cycles on.
