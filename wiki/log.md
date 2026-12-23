@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-23] closure | twelve adverbs, high to low
+
+Run 20261223T102350Z-wzbj9t, cycle 3 (`family` rows; `closure` source empty). `high-adv`, `hopefully-adv`, `incredibly-adv`, `independently-adv`, `individually-adv`, `instantly-adv`, `lately-adv`, `likely-adv`, `live-adv`, `locally-adv`, `loudly-adv`, `low-adv`. 50 decision lines (42 applied, 8 rejected). Blocking fixed: an adjective *low* used as an adverb example; *incredibly* noted as taking `more`; an awkward *high* example. Added **high and low** and a computing sense of *locally*. All transcriptions verified. Spend US$0.59.
+
 ## [2026-12-23] review | coverage pass on trouble to used to
 
 Run 20261223T100424Z-wzbj9t, cycle 2. Twenty band-1 entries from `trouble-n` to `used-to-modal` (phrasal verbs skipped). 160 decision lines (148 applied, 12 rejected, none escalated; 11 blocking). Mostly duplicated notes removed, definitions widened (`truck-n`, `up-prep`, `under-prep`, `us-pron`), weak cross-references removed with their mirrors, and missing uses added (**say uncle**, a position of trust, **trust in**, **try for**). Coverage pass: 692 done; next after `used-to-modal`. Spend US$1.19.
