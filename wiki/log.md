@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-23] review | coverage pass on useful to weather
+
+Run 20261223T150539Z-dvrab0, cycle 1. B1 coverage pass, twenty entries (712 done), `useful-adj` to `weather-n`; mirrors fixed in nine more. New senses on `user-n`, `view-n`, `visit-n`, `visit-v`, `we-pron`, `weather-n`; new phrases including *come in useful*, *very well*, *take a dim view of something*, *wait a minute*, *it takes a village*, *weather permitting*. Commonest fault: one fact in several fields. False claims removed (*near to* as an error; an article needed after **of**). 247 decision lines (222 applied, 25 rejected), two panel rounds (the second on eight entries). Spend US$1.91; day's budget used up, run ends after this cycle.
+
 ## [2026-12-23] build | twelve adverbs, increasingly to occasionally
 
 Run 20261223T103354Z-wzbj9t, cycle 4, the run's last. `increasingly-adv`, `indoors-adv`, `inevitably-adv`, `initially-adv`, `luckily-adv`, `meanwhile-adv`, `moreover-adv`, `nearby-adv`, `neither-adv`, `nicely-adv`, `nowadays-adv`, `occasionally-adv`. 36 decision lines (29 applied, 7 rejected). Blocking fixed: a self-contradicting usage note; invented forms **meanwhiler** ([note](notes/inflect-adverb-default.md)); an internal tool message in an inflection note. All transcriptions verified. Spend US$0.53.
