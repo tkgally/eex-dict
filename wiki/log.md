@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-23] closure | twelve family words, western to apparently
+
+Run 20261223T031332Z-dp1y2z, cycle 3. `closure` source empty, so twelve `family` rows: `western-adj`, `winning-adj`, `wooden-adj`, `working-adj`, `worldwide-adj`, `worrying-adj`, `accidentally-adv`, `actively-adv`, `afterward-adv`, `altogether-adv`, `anytime-adv`, `apparently-adv`. 64 decision lines (58 applied, 6 rejected; 7 blocking). Blocking applied: the reply *Anytime* moved out of the adverb (`anytime-interj` queued, unbanded); a demographic claim in `western-adj` and *works long working hours* in `working-adj` replaced. Two back-links placed by hand. All 24 transcriptions verified. Spend US$0.63.
+
 ## [2026-12-23] build | twelve adjectives, upper to wanted
 
 Run 20261223T030049Z-dp1y2z, cycle 2. `upper-adj`, `upstairs-adj`, `urban-adj`, `vague-adj`, `valid-adj`, `valuable-adj`, `various-adj`, `vast-adj`, `virtual-adj`, `visual-adj`, `vital-adj`, `wanted-adj`. 58 decision lines (42 applied, 16 rejected; 9 blocking). Blocking applied: `wanted-adj` is gradable (*most wanted*), not *not gradable*; *vital signs* did not fit its definition (widened). `vital-adj` gained *full of energy*. `vague` added to the inflection exceptions (**vaguer**). British `valuable-adj` flagged `pronunciation-unverified` (the three panel members split on the syllables). Nine back-links placed by hand. Spend US$0.63.
