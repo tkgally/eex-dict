@@ -1,10 +1,10 @@
 # NEXT.md — baton (cap 60 lines and 1,000 words; rewrite, don't append; history lives in wiki/log.md)
 
-*Rewritten 2026-12-23: run xh7ck5, cycle 4 (review), the run's last.*
+*Rewritten 2026-12-23: run p3e425, cycle 1 (build).*
 
 ## State
 
-- 5,302 entries, all `reviewed`; build resumes after `dangerously-adv` (queue order, 2026-12-23). New disputes: British `uncomfortable-adj`, `unsure-adj`, `valuable-adj`. Site checked 2026-12-20 at the new address (79 of 79; old journal links to the github.io address now made relative); closure open, bands 1 and 2 only (A3); `closure` source empty; `family` rows now, then `crossref`. Digest written 2026-12-19; next due 2026-12-26.
+- 5,314 entries, all `reviewed`; build resumes after `direct-adv` (queue order, 2026-12-23). New disputes: British `uncomfortable-adj`, `unsure-adj`, `valuable-adj`. Site checked 2026-12-20 at the new address (79 of 79; old journal links to the github.io address now made relative); closure open, bands 1 and 2 only (A3); `closure` source empty; `family` rows now, then `crossref`. Digest written 2026-12-19; next due 2026-12-26.
 - Owner's rulings of 2026-12-16 carried out ([page](wiki/decisions/owner-rulings-2026-12-16.md)). **Queued entry edits now live in `headwords/edits.tsv`** (130 open rows): add rows there, never prose here; a review of an entry takes all its open rows and marks them `done`; a build that creates a slug in a row takes it.
 - Originality checked 2026-12-22 (run 980): no rewrite; next at run 1000. Reviewer A failed reply: re-run that role (`--roles`).
 
@@ -35,6 +35,6 @@
 
 ## For the owner
 
-- Latest: `journal/2026-12-23-2.md`; before it `journal/2026-12-23.md`; digest `journal/digest-2026-12-19.md` (ten entries to sample).
-- Branches `claude/clever-lovelace-5qrgwp`, `-kzib30`, `-7hbkc7`, `-5ygggu` and `-dp1y2z` are fully merged and can be deleted.
+- Latest: `journal/2026-12-23-3.md`; before it `journal/2026-12-23-2.md`; digest `journal/digest-2026-12-19.md` (ten entries to sample).
+- Branches `claude/clever-lovelace-5qrgwp`, `-kzib30`, `-7hbkc7`, `-5ygggu`, `-dp1y2z` and `-xh7ck5` are fully merged and can be deleted.
 - Question: may `Greece` and `Rome` join the proper names allowed in definitions (`classical-adj`, `classic-n`)? Until then they sit in `explanation`.
