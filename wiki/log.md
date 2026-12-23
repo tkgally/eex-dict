@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-23] review | coverage pass on suddenly to text
+
+Run 20261223T032335Z-dp1y2z, cycle 4. B1 coverage pass, twenty entries (632 done), `suddenly-adv` to `text-n`; `tea-n` and `table-n` read twice. New: `tea-n` evening meal as its own sense, *spill the tea*; `table-n` *wait tables*, *table of contents*, *league table*. 190 decision lines (166 applied, 24 rejected; 11 blocking). Rejected: hand marks on forms the site marks (*taught*, *put ... to the test*). Mostly repeated notes removed; loose synonyms cut with mirrors (*evil*/*terrible*, *chart*/*table*, *club*/*team*, *educate*/*teach*, *wording*/*text*); `telephone-n` puts the device sense first. Idioms queued in `edits.tsv` (`order-n`, `tale-n`, `water-n`). Spend US$1.49.
+
 ## [2026-12-23] closure | twelve family words, western to apparently
 
 Run 20261223T031332Z-dp1y2z, cycle 3. `closure` source empty, so twelve `family` rows: `western-adj`, `winning-adj`, `wooden-adj`, `working-adj`, `worldwide-adj`, `worrying-adj`, `accidentally-adv`, `actively-adv`, `afterward-adv`, `altogether-adv`, `anytime-adv`, `apparently-adv`. 64 decision lines (58 applied, 6 rejected; 7 blocking). Blocking applied: the reply *Anytime* moved out of the adverb (`anytime-interj` queued, unbanded); a demographic claim in `western-adj` and *works long working hours* in `working-adj` replaced. Two back-links placed by hand. All 24 transcriptions verified. Spend US$0.63.
