@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-23] site | build and browser check
+
+Run 20261223T093133Z-p3e425, cycle 4, the run's last. Site built (5,326 entries, 4,446 headword pages) and checked at desktop and phone widths: 79 of 79 pass. Spend US$0.
+
 ## [2026-12-23] build | twelve adverbs, double to fine
 
 Run 20261223T091950Z-p3e425, cycle 3. `double-adv`, `downtown-adv`, `dramatically-adv`, `earlier-adv`, `east-adv`, `easy-adv`, `elsewhere-adv`, `entirely-adv`, `equally-adv`, `essentially-adv`, `extra-adv`, `fine-adv`. 60 decision lines (50 applied, 10 rejected). Blocking fixed: `comparative with more` wrong on *earlier*, *equally* and *fine* (**finer**); a circular `east-adv` definition; a price in an example; an `extra` sense that did not mention money. British `elsewhere-adv` pronunciation disputed, flagged. Spend US$0.56.
