@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-23] build | twelve adverbs, increasingly to occasionally
+
+Run 20261223T103354Z-wzbj9t, cycle 4, the run's last. `increasingly-adv`, `indoors-adv`, `inevitably-adv`, `initially-adv`, `luckily-adv`, `meanwhile-adv`, `moreover-adv`, `nearby-adv`, `neither-adv`, `nicely-adv`, `nowadays-adv`, `occasionally-adv`. 36 decision lines (29 applied, 7 rejected). Blocking fixed: a self-contradicting usage note; invented forms **meanwhiler** ([note](notes/inflect-adverb-default.md)); an internal tool message in an inflection note. All transcriptions verified. Spend US$0.53.
+
 ## [2026-12-23] closure | twelve adverbs, high to low
 
 Run 20261223T102350Z-wzbj9t, cycle 3 (`family` rows; `closure` source empty). `high-adv`, `hopefully-adv`, `incredibly-adv`, `independently-adv`, `individually-adv`, `instantly-adv`, `lately-adv`, `likely-adv`, `live-adv`, `locally-adv`, `loudly-adv`, `low-adv`. 50 decision lines (42 applied, 8 rejected). Blocking fixed: an adjective *low* used as an adverb example; *incredibly* noted as taking `more`; an awkward *high* example. Added **high and low** and a computing sense of *locally*. All transcriptions verified. Spend US$0.59.
