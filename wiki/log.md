@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-23] build | twelve adverbs, firmly to heavily
+
+Run 20261223T095408Z-wzbj9t, cycle 1. `firmly-adv`, `free-adv`, `frequently-adv`, `full-time-adv`, `further-adv`, `gently-adv`, `genuinely-adv`, `gradually-adv`, `half-adv`, `halfway-adv`, `happily-adv`, `heavily-adv`. 77 decision lines (69 applied, 8 rejected, none escalated). Blocking fixed: `not gradable` wrong on *firmly*, *gradually* and *happily*; invented forms **furtherer**; a garbled *for free* explanation; *heavily* breathing defined as slow. All transcriptions verified. Spend US$0.62.
+
 ## [2026-12-23] site | build and browser check
 
 Run 20261223T093133Z-p3e425, cycle 4, the run's last. Site built (5,326 entries, 4,446 headword pages) and checked at desktop and phone widths: 79 of 79 pass. Spend US$0.
