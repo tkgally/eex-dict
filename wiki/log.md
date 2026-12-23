@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-23] review | coverage pass on thousand to trip
+
+Run 20261223T085137Z-p3e425, cycle 2. B1 coverage pass, twenty entries (672 done), `thousand-num` to `trip-n`. New: causal *through*; `to-inf` as subject or complement; `to-prep` senses for *affecting*, *joined*, *for each*; a *progress* sense on `toward-prep`; `tooth-n` phrases *armed to the teeth*, *sink your teeth into*, *cut your teeth on*. 272 decision lines (221 applied, 51 rejected), three panel rounds on the entries with new material. Mostly one fact repeated across notes. Spend US$2.19.
+
 ## [2026-12-23] build | twelve entries, lower to direct
 
 Run 20261223T083718Z-p3e425, cycle 1. `lower-adj`, `above-adv`, `primary-school-n`, `charming-adj`, `faint-adj`, `losing-adj`, `out-of-date-adj`, `precious-adj`, `self-employed-adj`, `dead-adv`, `deep-adv`, `direct-adv`. 90 decision lines (69 applied, 21 rejected). Blocking fixed: *deep* wrongly coded `comparative with more` (**deeper**) and a muddled feeling sense; an origin claim in a `dead-adv` usage note; a missing *bound to fail* sense on `losing-adj`; a missing *sweet* sense on `precious-adj`. Mirrors placed by hand. Branch `xh7ck5` listed for pruning. Spend US$0.88.
