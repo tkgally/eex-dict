@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-23] lint | hundred-and-thirtieth pass
+
+Run 20261223T153836Z-dvrab0, cycle 2 (forced: ten runs since the last). Caps and links clean. `crossref.py --all --apply` wrote back-links in seventeen entries; twelve `NO-SENSE` pairs placed by hand. Type mismatches left as they are. `lint_vocab --all` 0 violations; five stale claim files pruned. Band vote on 11 unbanded rows (US$0.003); `Loud` lowercased and a `satisfactory` noun row marked duplicate (both by hand). Precision: no new switch-offs. 315 definitions use their own headword and 1,461 missing-sense pairs remain for the review and C1 audit. Next lint in ten runs.
+
 ## [2026-12-23] review | coverage pass on useful to weather
 
 Run 20261223T150539Z-dvrab0, cycle 1. B1 coverage pass, twenty entries (712 done), `useful-adj` to `weather-n`; mirrors fixed in nine more. New senses on `user-n`, `view-n`, `visit-n`, `visit-v`, `we-pron`, `weather-n`; new phrases including *come in useful*, *very well*, *take a dim view of something*, *wait a minute*, *it takes a village*, *weather permitting*. Commonest fault: one fact in several fields. False claims removed (*near to* as an error; an article needed after **of**). 247 decision lines (222 applied, 25 rejected), two panel rounds (the second on eight entries). Spend US$1.91; day's budget used up, run ends after this cycle.
