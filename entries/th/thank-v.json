@@ -51,7 +51,7 @@
   "senses": [
     {
       "n": 1,
-      "signpost": "say thank you",
+      "signpost": null,
       "definition": "tell someone that you are grateful for something they have given you or done for you",
       "explanation": null,
       "grammar": {
@@ -114,14 +114,15 @@
             "I would like to thank",
             "want to thank"
           ]
-        }
-      ],
-      "synonyms": [
+        },
         {
-          "slug": "acknowledge-v",
-          "note": null
+          "type": "phrase",
+          "items": [
+            "can't thank someone enough"
+          ]
         }
       ],
+      "synonyms": [],
       "antonyms": [],
       "compare": [
         {
@@ -138,20 +139,14 @@
         "pronunciation": null
       },
       "l1": {}
-    },
+    }
+  ],
+  "phrases": [
     {
-      "n": 2,
-      "signpost": "give credit or blame",
-      "definition": "see someone as the reason for something that has happened, good or bad",
-      "explanation": "Used mainly in *have someone to thank for something*. With *only yourself*, it means that what happened is your own fault.",
-      "grammar": {
-        "countability": null,
-        "transitivity": "transitive",
-        "codes": [],
-        "patterns": [
-          "verb + object"
-        ]
-      },
+      "sub_id": "have-someone-to-thank-for-something",
+      "text": "have someone to thank for something",
+      "definition": "owe what has happened, good or bad, to a particular person or thing",
+      "explanation": null,
       "labels": {
         "register": [],
         "region": [],
@@ -159,15 +154,9 @@
         "currency": [],
         "attitude": []
       },
-      "pronunciation": null,
       "examples": [
         {
           "text": "She has her mother to thank for her love of music.",
-          "note": null,
-          "pattern": null
-        },
-        {
-          "text": "You have only yourself to thank for this mess.",
           "note": null,
           "pattern": null
         },
@@ -177,19 +166,34 @@
           "pattern": null
         }
       ],
-      "collocations": [
+      "adaptation": {
+        "semantic": null,
+        "grammar": null,
+        "culture": null,
+        "false_friends": null,
+        "pronunciation": null
+      },
+      "l1": {}
+    },
+    {
+      "sub_id": "have-only-yourself-to-thank",
+      "text": "have only yourself to thank",
+      "definition": "be the only person who is responsible for something bad that has happened to you",
+      "explanation": null,
+      "labels": {
+        "register": [],
+        "region": [],
+        "domain": [],
+        "currency": [],
+        "attitude": []
+      },
+      "examples": [
         {
-          "type": "phrase",
-          "items": [
-            "have someone to thank for something",
-            "have only yourself to thank"
-          ]
+          "text": "You have only yourself to thank for this mess.",
+          "note": null,
+          "pattern": null
         }
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "compare": [],
-      "subsenses": [],
       "adaptation": {
         "semantic": null,
         "grammar": null,
@@ -200,7 +204,6 @@
       "l1": {}
     }
   ],
-  "phrases": [],
   "word_family": [
     {
       "slug": "thank-you-interj",
@@ -234,7 +237,7 @@
     }
   ],
   "synonym_discrimination": null,
-  "usage_note": "When you speak to the person directly, say *thank you* or *thanks*; the verb **thank** on its own needs an object (*I thanked him*, *We must thank them*).",
+  "usage_note": null,
   "learner_errors": [
     {
       "incorrect": "I want to thank to you for your help.",
@@ -256,7 +259,7 @@
   ],
   "adaptation": {
     "semantic": null,
-    "grammar": "**Thank** takes the person as its direct object and the reason after **for**: *thank someone for something*. In many languages the person is marked differently, which often leads to errors such as adding **to** before the person.",
+    "grammar": null,
     "culture": null,
     "false_friends": null,
     "pronunciation": null
@@ -264,7 +267,7 @@
   "l1": {},
   "provenance": {
     "created": "2026-10-22T12:50:50Z",
-    "modified": "2026-12-16T13:17:42Z",
+    "modified": "2026-12-23T07:02:18Z",
     "drafted_by": "anthropic/claude-sonnet-5",
     "run_id": "20261022T124509Z-fgynwy",
     "reviews": [
@@ -286,6 +289,26 @@
         "file": "reviews/20261022T124509Z-fgynwy/thank-v.json",
         "ok": 34,
         "issues": 0,
+        "blocking": 0
+      },
+      {
+        "run_id": "20261223T064950Z-xh7ck5",
+        "role": "reviewer-a",
+        "model": "claude-cli/claude-sonnet-5-5",
+        "date": "2026-12-23",
+        "file": "reviews/20261223T064950Z-xh7ck5/thank-v.json",
+        "ok": 27,
+        "issues": 9,
+        "blocking": 2
+      },
+      {
+        "run_id": "20261223T064950Z-xh7ck5",
+        "role": "reviewer-b",
+        "model": "google/gemini-4-argon",
+        "date": "2026-12-23",
+        "file": "reviews/20261223T064950Z-xh7ck5/thank-v.json",
+        "ok": 33,
+        "issues": 3,
         "blocking": 0
       }
     ],
