@@ -4123,3 +4123,7 @@ Run vvqbmd cycle 2. **past** to **rapidly**. `physically-adv` sense 2 rewritten 
 ## [2026-12-24] review | coverage pass, website to who
 
 Run vvqbmd cycle 3. 20 entries, two rounds (7 re-read). New sense on `what-det`; idioms added to `well-adv`, `what-pron`, `wheel-n`, `which-pron`, `who-pron`; relative-clause material moved from `where-conj` to `where-adv`; duplicate phrases dropped from `when-conj`. Spend US$1.80.
+
+## [2026-12-24] build | twelve adverbs, real to short
+
+Run vvqbmd cycle 4. **real** to **short**. `round-adv` gained a sense and lost an earth-science example; `sharp-adv` adjective example replaced; `sadly-adv` reordered. `real-adv` American flagged disputed (same as `real-adj`, owner-ruled). Mirrors placed by hand.
