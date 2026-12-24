@@ -4119,3 +4119,7 @@ Run vvqbmd cycle 1. Built **inevitable** (adj) and eleven adverbs, **furthermore
 ## [2026-12-24] build | twelve adverbs, past to rapidly
 
 Run vvqbmd cycle 2. **past** to **rapidly**. `physically-adv` sense 2 rewritten (real presence); `permanently-adv` gained an informal sense. Rejected reviewer A on `plenty more` (house entry `plenty-pron` calls it the adverb). Six back-links placed by hand; `very-adv` synonym dropped from `plenty-adv`.
+
+## [2026-12-24] review | coverage pass, website to who
+
+Run vvqbmd cycle 3. 20 entries, two rounds (7 re-read). New sense on `what-det`; idioms added to `well-adv`, `what-pron`, `wheel-n`, `which-pron`, `who-pron`; relative-clause material moved from `where-conj` to `where-adv`; duplicate phrases dropped from `when-conj`. Spend US$1.80.

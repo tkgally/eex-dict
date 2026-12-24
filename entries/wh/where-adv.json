@@ -50,7 +50,7 @@
     {
       "n": 1,
       "signpost": "asking",
-      "definition": "in, at, or to what place",
+      "definition": "in, at, or to what place, or at what point in something",
       "explanation": null,
       "grammar": {
         "countability": null,
@@ -86,7 +86,7 @@
         },
         {
           "text": "Where did we go wrong?",
-          "note": "about a situation, not a place",
+          "note": null,
           "pattern": null
         }
       ],
@@ -184,8 +184,8 @@
     },
     {
       "n": 3,
-      "signpost": "after a place word",
-      "definition": "used after a word for a place, to begin a clause that describes that place",
+      "signpost": "after place words",
+      "definition": "used after a word for a place, situation, or case, to begin a clause that describes it",
       "explanation": null,
       "grammar": {
         "countability": null,
@@ -216,6 +216,11 @@
         },
         {
           "text": "Is there a store near here where I can buy stamps?",
+          "note": null,
+          "pattern": null
+        },
+        {
+          "text": "We've reached a stage where we need help.",
           "note": null,
           "pattern": null
         }
@@ -264,6 +269,11 @@
       "incorrect": "Can you tell me where is the bank?",
       "correct": "Can you tell me where the bank is?",
       "note": "After **tell me**, **know**, and **ask**, the clause after **where** keeps statement order."
+    },
+    {
+      "incorrect": "The city where I was born there is very old.",
+      "correct": "The city where I was born is very old.",
+      "note": "**Where** already carries the meaning of **there**; do not repeat it."
     }
   ],
   "etymology": null,
@@ -291,7 +301,7 @@
   "l1": {},
   "provenance": {
     "created": "2026-10-18T01:14:04Z",
-    "modified": "2026-10-18T01:25:27Z",
+    "modified": "2026-12-24T03:44:21Z",
     "drafted_by": "anthropic/claude-sonnet-5",
     "run_id": "20261018T010914Z-64dh0o",
     "reviews": [
@@ -313,6 +323,26 @@
         "file": "reviews/20261018T010914Z-64dh0o/where-adv.json",
         "ok": 43,
         "issues": 0,
+        "blocking": 0
+      },
+      {
+        "run_id": "20261224T032510Z-vvqbmd",
+        "role": "reviewer-a",
+        "model": "claude-cli/claude-sonnet-5-5",
+        "date": "2026-12-24",
+        "file": "reviews/20261224T032510Z-vvqbmd/where-adv.json",
+        "ok": 41,
+        "issues": 5,
+        "blocking": 1
+      },
+      {
+        "run_id": "20261224T032510Z-vvqbmd",
+        "role": "reviewer-b",
+        "model": "google/gemini-4-argon",
+        "date": "2026-12-24",
+        "file": "reviews/20261224T032510Z-vvqbmd/where-adv.json",
+        "ok": 42,
+        "issues": 3,
         "blocking": 0
       }
     ],
