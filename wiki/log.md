@@ -4111,3 +4111,7 @@ Run 20261222T095140Z-7hbkc7, cycle 3. `brilliant-adj`, `eliminate-v`, `classic-n
 ## [2026-12-22] build | twelve adjectives, sparkling to up to date
 
 Run 20261222T100545Z-7hbkc7, cycle 4, the run's last. `sparkling-adj`, `tremendous-adj`, `unlucky-adj`, `unnecessary-adj`, `unpleasant-adj`, `unpopular-adj`, `unsafe-adj`, `unstable-adj`, `unsuccessful-adj`, `unsure-adj`, `unusual-adj`, `up-to-date-adj`. 78 decision lines (57 applied, 21 rejected). Blocking fixed: a false separate sense on `unnecessary-adj`, *unluckier* added to the inflection exceptions, `unsuccessful-adj` gradable, invented learner errors removed. British `unsure-adj` flagged `pronunciation-disputed`. Spend US$0.78.
+
+## [2026-12-24] build | twelve entries, inevitable to partially
+
+Run vvqbmd cycle 1. Built **inevitable** (adj) and eleven adverbs, **furthermore** to **partially**. 43 findings: 37 applied, 6 rejected. `online-adv` sense 2 rewritten (stative example belonged to `online-adj`). Three NO-SENSE back-links placed by hand (`certain-adj`, `besides-adv`, `fully-adv`). Spend US$0.56.
