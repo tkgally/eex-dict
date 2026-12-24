@@ -4115,3 +4115,7 @@ Run 20261222T100545Z-7hbkc7, cycle 4, the run's last. `sparkling-adj`, `tremendo
 ## [2026-12-24] build | twelve entries, inevitable to partially
 
 Run vvqbmd cycle 1. Built **inevitable** (adj) and eleven adverbs, **furthermore** to **partially**. 43 findings: 37 applied, 6 rejected. `online-adv` sense 2 rewritten (stative example belonged to `online-adj`). Three NO-SENSE back-links placed by hand (`certain-adj`, `besides-adv`, `fully-adv`). Spend US$0.56.
+
+## [2026-12-24] build | twelve adverbs, past to rapidly
+
+Run vvqbmd cycle 2. **past** to **rapidly**. `physically-adv` sense 2 rewritten (real presence); `permanently-adv` gained an informal sense. Rejected reviewer A on `plenty more` (house entry `plenty-pron` calls it the adverb). Six back-links placed by hand; `very-adv` synonym dropped from `plenty-adv`.
