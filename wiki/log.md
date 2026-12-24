@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-24] review | coverage pass, whole to worker
+
+Run 45ucjt cycle 2. Twenty entries (**whole** to **worker**); six re-read after additions. 212 points applied, 39 rejected. Mostly one fact repeated across note fields, and science claims in examples. New senses on **with** (filling and giving; in someone's care) and **worker** (insect); a sense under **window** (counter); phrases on **win**, **wind**, **work**. Mirrors of dropped synonyms removed. `wine-n` edit row done. Spend US$1.96.
+
 ## [2026-12-24] closure | twelve adverbs, silently to successfully
 
 Run 45ucjt cycle 1. **silently**, **slow**, **smoothly**, **socially**, **softly**, **some**, **somehow**, **sometime**, **south**, **specifically**, **strictly**, **successfully**. 34 issues applied, 13 rejected (mostly reviewer A on the `comparative with more` code). `socially-adv` gained a with-people sense; science examples removed from `strictly-adv`; the `slow` adverb inflection note reworded; `go south` queued for `go-v` in `edits.tsv`. All transcriptions verified. Spend US$0.66.
