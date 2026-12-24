@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-24] closure | twelve adverbs, silently to successfully
+
+Run 45ucjt cycle 1. **silently**, **slow**, **smoothly**, **socially**, **softly**, **some**, **somehow**, **sometime**, **south**, **specifically**, **strictly**, **successfully**. 34 issues applied, 13 rejected (mostly reviewer A on the `comparative with more` code). `socially-adv` gained a with-people sense; science examples removed from `strictly-adv`; the `slow` adverb inflection note reworded; `go south` queued for `go-v` in `edits.tsv`. All transcriptions verified. Spend US$0.66.
+
 ## [2026-12-23] lint | hundred-and-thirtieth pass
 
 Run 20261223T153836Z-dvrab0, cycle 2 (forced: ten runs since the last). Caps and links clean. `crossref.py --all --apply` wrote back-links in seventeen entries; twelve `NO-SENSE` pairs placed by hand. Type mismatches left as they are. `lint_vocab --all` 0 violations; five stale claim files pruned. Band vote on 11 unbanded rows (US$0.003); `Loud` lowercased and a `satisfactory` noun row marked duplicate (both by hand). Precision: no new switch-offs. 315 definitions use their own headword and 1,461 missing-sense pairs remain for the review and C1 audit. Next lint in ten runs.
