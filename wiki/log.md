@@ -4163,3 +4163,7 @@ Built round-prep, by-adv, ultimate-adj, second-adv, someday-adv, eleventh-num, t
 ## [2026-12-25] review | coverage pass, accident to admire
 
 Run 20261225T152027Z-2lk79o. Coverage pass, twenty entries (`accident-n` to `admire-v`), six of them re-read after gaining senses. New senses on `action-n` (exciting events, war, court), `add-v` (make greater), `addition-n` (the act of adding), `admire-v` (look at), `actual-adj` (stress), `active-adj` (having an effect); phrases for *in action*, *out of action*, *put into action*, *an accident waiting to happen*, *add insult to injury* (now on `insult-n`). Many notes repeating one fact removed; mirrors of dropped cross-references removed. 202 decisions: 189 applied, 13 rejected, none escalated. Spend about US$1.52.
+
+## [2026-12-25] build | twelve entries, gosh to beat up
+
+Run 20261225T153834Z-2lk79o. Built the exclamations gosh, hell, my, ow, shit, well done, whatever and the phrasal verbs account for, add up, ask out, back up, beat up. A `beat up` line added to `schema/inflection-exceptions.json` (the generated note copied from *beat* was wrong for the phrasal verb). 99 decisions: 93 applied, 6 rejected. New senses after the panel on `account-for-phrv`, `back-up-phrv`, `hell-interj`. Spend about US$0.78.
