@@ -1,6 +1,6 @@
 # NEXT.md — baton (cap 60 lines and 1,000 words; rewrite, don't append; history lives in wiki/log.md)
 
-*Rewritten 2026-12-25: run 6x4z0k, cycle 3 (site).*
+*Rewritten 2026-12-25: run 6x4z0k, cycle 4 (lint), the run's last.*
 
 ## State
 
@@ -16,7 +16,7 @@
 3. **originality**: ask reviewer-b once; save its reply to `.tmp/` before reading it.
 4. **review rejects**: reject B on quotes in examples, phrasal verbs or compounds as senses, hand marks, idioms keyed elsewhere. `verb + adjective` is not a collocation type; *usually passive* is a pattern, not a code. Reviewer A calling `comparative with more` "not a grammar code" or noun modifiers (*peak season*) adjectives: reject.
 5. **closure**: paused above band 2 (A3). `family` rows built through `successfully-adv`; queue order through `wrong-adv`.
-6. **lint**: every ten cycles; last 2026-12-23 (130th), next due when runs_since_lint reaches ten. Switched off: reviewer A `inflection`, reviewer B `phrase` and `pronunciation`.
+6. **lint**: every ten cycles; last 2026-12-25 (131st), next due when runs_since_lint reaches ten. Switched off: reviewer A `inflection`, reviewer B `phrase` and `pronunciation`.
 7. **Tooling**: `queue-hyphen-loss` by hand; queue row `mix up` n should read `mix-up`; superlative-only table rows ([note](wiki/notes/inflect-superlative-only.md)); `band_vote.py settle` and `apply` need `--votes votes-unbanded.tsv` after an `--unbanded` run.
 
 ## Fences (do not re-grind)
@@ -35,6 +35,6 @@
 
 ## For the owner
 
-- Latest: `journal/2026-12-25.md`; then `journal/2026-12-24-2.md` (three cycles), `journal/2026-12-24.md` (four cycles); before it `journal/2026-12-23-5.md`; digest `journal/digest-2026-12-19.md` (ten entries to sample).
+- Latest: `journal/2026-12-25.md` (four cycles); then `journal/2026-12-24-2.md` (three cycles), `journal/2026-12-24.md` (four cycles); before it `journal/2026-12-23-5.md`; digest `journal/digest-2026-12-19.md` (ten entries to sample).
 - Branches `claude/clever-lovelace-5qrgwp`, `-kzib30`, `-7hbkc7`, `-45ucjt`, `-5ygggu`, `-dp1y2z`, `-xh7ck5` and `-vvqbmd` are fully merged and can be deleted.
 - Question: may `Greece` and `Rome` join the proper names allowed in definitions (`classical-adj`, `classic-n`)? Until then they sit in `explanation`.
