@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-25] site | build and browser check
+
+Run 6x4z0k cycle 3. 9,801 files built; 79 of 79 checks passed at phone and desktop widths. Nothing to fix. No paid calls.
+
 ## [2026-12-25] review | coverage pass, worried to accept
 
 Run 6x4z0k cycle 2. Twenty entries, `worried-adj` to `zero-num`, wrapping to `a-det`–`accept-v`; mirrors removed or added in ten more. New senses or subsenses on **a**, **about**, **accept**, **worried**, **would**, **yes**, **your**, **yourself**; new phrases *yes, but* and *yours sincerely*. Mostly one fact repeated across note fields. Rows added to `edits.tsv` for `heart-n`, `be-v`, `have-v`.
