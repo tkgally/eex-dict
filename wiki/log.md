@@ -4155,3 +4155,7 @@ Run vvqbmd cycle 3. 20 entries, two rounds (7 re-read). New sense on `what-det`;
 ## [2026-12-24] build | twelve adverbs, real to short
 
 Run vvqbmd cycle 4. **real** to **short**. `round-adv` gained a sense and lost an earth-science example; `sharp-adv` adjective example replaced; `sadly-adv` reordered. `real-adv` American flagged disputed (same as `real-adj`, owner-ruled). Mirrors placed by hand.
+
+## [2026-12-25] build | twelve entries, round (preposition) to dear (interjection)
+
+Built round-prep, by-adv, ultimate-adj, second-adv, someday-adv, eleventh-num, trillion-num and the interjections aha, boy, cheers, damn, dear. Reviewed by both reviewers; four heavily changed entries reviewed a second time. 139 decisions: 123 applied, 16 rejected, none escalated. Real faults caught: comparative forms generated for *by* (adverb senses need the code `not gradable`), a preposition example inside the adverb entry, missing senses in *round* and *ultimate*. Spend about US$1.01.

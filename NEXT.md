@@ -1,10 +1,10 @@
 # NEXT.md — baton (cap 60 lines and 1,000 words; rewrite, don't append; history lives in wiki/log.md)
 
-*Rewritten 2026-12-25: run 6x4z0k, cycle 4 (lint), the run's last.*
+*Rewritten 2026-12-25: run 2lk79o, cycle 1 (build).*
 
 ## State
 
-- 5,434 entries, all `reviewed`; build resumes after `wrong-adv` (queue order, 2026-12-25). New disputes: British `uncomfortable-adj`, `unsure-adj`, `valuable-adj`, `elsewhere-adv`, `primarily-adv`; American `real-adv`. Site checked 2026-12-25 (79 of 79; old journal links to the github.io address now made relative); closure open, bands 1 and 2 only (A3); `closure` source empty; `family` rows now, then `crossref`. Digest written 2026-12-19; next due 2026-12-26.
+- 5,446 entries, all `reviewed`; build resumes after `dear-interj` (queue order, 2026-12-25). New disputes: British `uncomfortable-adj`, `unsure-adj`, `valuable-adj`, `elsewhere-adv`, `primarily-adv`; American `real-adv`. Site checked 2026-12-25 (79 of 79; old journal links to the github.io address now made relative); closure open, bands 1 and 2 only (A3); `closure` source empty; `family` rows now, then `crossref`. Digest written 2026-12-19; next due 2026-12-26.
 - Owner's rulings of 2026-12-16 carried out ([page](wiki/decisions/owner-rulings-2026-12-16.md)). **Queued entry edits now live in `headwords/edits.tsv`** (133 open rows): add rows there, never prose here; a review of an entry takes all its open rows and marks them `done`; a build that creates a slug in a row takes it.
 - Originality checked 2026-12-22 (run 980): no rewrite; next at run 1000. Reviewer A failed reply: re-run that role (`--roles`).
 
@@ -15,7 +15,7 @@
 2. **build**: queue order. Hand-claim homographs listed in `edits.tsv` (`-n-2`, `-v-2` rows) when the queue reaches their band. House rules 16 and 18; a linking verb plus adjective (*look unhappy*) goes in a `phrase` collocation; phrasal verbs get `separable` codes when next reviewed (B4 i).
 3. **originality**: ask reviewer-b once; save its reply to `.tmp/` before reading it.
 4. **review rejects**: reject B on quotes in examples, phrasal verbs or compounds as senses, hand marks, idioms keyed elsewhere. `verb + adjective` is not a collocation type; *usually passive* is a pattern, not a code. Reviewer A calling `comparative with more` "not a grammar code" or noun modifiers (*peak season*) adjectives: reject.
-5. **closure**: paused above band 2 (A3). `family` rows built through `successfully-adv`; queue order through `wrong-adv`.
+5. **closure**: paused above band 2 (A3). `family` rows built through `successfully-adv`; queue order through `dear-interj`.
 6. **lint**: every ten cycles; last 2026-12-25 (131st), next due when runs_since_lint reaches ten. Switched off: reviewer A `inflection`, reviewer B `phrase` and `pronunciation`.
 7. **Tooling**: `queue-hyphen-loss` by hand; queue row `mix up` n should read `mix-up`; superlative-only table rows ([note](wiki/notes/inflect-superlative-only.md)); `band_vote.py settle` and `apply` need `--votes votes-unbanded.tsv` after an `--unbanded` run.
 
@@ -35,6 +35,6 @@
 
 ## For the owner
 
-- Latest: `journal/2026-12-25.md` (four cycles); then `journal/2026-12-24-2.md` (three cycles), `journal/2026-12-24.md` (four cycles); before it `journal/2026-12-23-5.md`; digest `journal/digest-2026-12-19.md` (ten entries to sample).
+- Latest: `journal/2026-12-25-2.md`, `journal/2026-12-25.md` (four cycles); then `journal/2026-12-24-2.md` (three cycles), `journal/2026-12-24.md` (four cycles); before it `journal/2026-12-23-5.md`; digest `journal/digest-2026-12-19.md` (ten entries to sample).
 - Branches `claude/clever-lovelace-5qrgwp`, `-kzib30`, `-7hbkc7`, `-45ucjt`, `-5ygggu`, `-dp1y2z`, `-xh7ck5` and `-vvqbmd` are fully merged and can be deleted.
 - Question: may `Greece` and `Rome` join the proper names allowed in definitions (`classical-adj`, `classic-n`)? Until then they sit in `explanation`.
