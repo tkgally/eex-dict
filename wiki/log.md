@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-25] build | twelve adverbs, ultimately to wrong
+
+Run 6x4z0k cycle 1. **ultimately**, **unbelievably**, **underground**, **undoubtedly**, **unexpectedly**, **virtually**, **way**, **whenever**, **wherever**, **wide**, **wonderfully**, **wrong** (adverbs). 42 issues applied, 7 rejected (chiefly **go wrong** and **get something wrong**, which sit under their verbs). Explanations removed from plain content adverbs; `way-adv` gained the casual **way cool** use. All transcriptions verified. Eleven cross-reference mirrors placed by hand. US$0.63. Pruning note added for branch `-45ucjt`.
+
 ## [2026-12-24] build | twelve adverbs, shortly to typically
 
 Run 45ucjt cycle 3. **shortly** to **typically**. 45 points applied, 9 rejected. `significantly-adv` gained a sentence-adverb sense; surnames without titles removed from `sincerely-adv` sign-offs; a tomato science example replaced. `somewhere-else-adv` transcriptions verified on the third panel run. Spend US$0.70. Run ended after three cycles (context length).
