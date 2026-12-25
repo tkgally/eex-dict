@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-25] lint | hundred-and-thirty-first pass
+
+Run 6x4z0k cycle 4, the run's last. Caps and links clean. Back-links written in three entries; three `NO-SENSE` pairs placed by hand. Claim files pruned. Eleven unbanded rows banded by the panel (US$0.003) and set pending. Seven promised entries still have no queue row (mostly homographs already in `edits.tsv`). 318 definitions use their own headword, left to reviews. Reviewer precision unchanged; no switch-offs.
+
 ## [2026-12-25] site | build and browser check
 
 Run 6x4z0k cycle 3. 9,801 files built; 79 of 79 checks passed at phone and desktop widths. Nothing to fix. No paid calls.
