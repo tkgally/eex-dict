@@ -4159,3 +4159,7 @@ Run vvqbmd cycle 4. **real** to **short**. `round-adv` gained a sense and lost a
 ## [2026-12-25] build | twelve entries, round (preposition) to dear (interjection)
 
 Built round-prep, by-adv, ultimate-adj, second-adv, someday-adv, eleventh-num, trillion-num and the interjections aha, boy, cheers, damn, dear. Reviewed by both reviewers; four heavily changed entries reviewed a second time. 139 decisions: 123 applied, 16 rejected, none escalated. Real faults caught: comparative forms generated for *by* (adverb senses need the code `not gradable`), a preposition example inside the adverb entry, missing senses in *round* and *ultimate*. Spend about US$1.01.
+
+## [2026-12-25] review | coverage pass, accident to admire
+
+Run 20261225T152027Z-2lk79o. Coverage pass, twenty entries (`accident-n` to `admire-v`), six of them re-read after gaining senses. New senses on `action-n` (exciting events, war, court), `add-v` (make greater), `addition-n` (the act of adding), `admire-v` (look at), `actual-adj` (stress), `active-adj` (having an effect); phrases for *in action*, *out of action*, *put into action*, *an accident waiting to happen*, *add insult to injury* (now on `insult-n`). Many notes repeating one fact removed; mirrors of dropped cross-references removed. 202 decisions: 189 applied, 13 rejected, none escalated. Spend about US$1.52.
