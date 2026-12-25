@@ -47,7 +47,7 @@
     "currency": [],
     "attitude": []
   },
-  "core_idea": "To **add** is to put something together with something else, to say something more, or to put numbers together to find a total.",
+  "core_idea": "To **add** is to put something together with something else, to make something greater, to say something more, or to put numbers together.",
   "senses": [
     {
       "n": 1,
@@ -101,20 +101,9 @@
             "add water",
             "add an ingredient"
           ]
-        },
-        {
-          "type": "verb + preposition",
-          "items": [
-            "add to"
-          ]
         }
       ],
-      "synonyms": [
-        {
-          "slug": "insert-v",
-          "note": null
-        }
-      ],
+      "synonyms": [],
       "antonyms": [
         {
           "slug": "remove-v",
@@ -130,7 +119,7 @@
       "subsenses": [],
       "adaptation": {
         "semantic": null,
-        "grammar": "The thing that receives the addition is introduced by **to**: *add milk to the batter*, not *add milk in the batter*.",
+        "grammar": null,
         "culture": null,
         "false_friends": null,
         "pronunciation": null
@@ -139,6 +128,67 @@
     },
     {
       "n": 2,
+      "signpost": "increase",
+      "definition": "make a feeling, problem, or amount greater",
+      "explanation": "Used with **to** before the thing that becomes greater.",
+      "grammar": {
+        "countability": null,
+        "transitivity": "intransitive",
+        "codes": [],
+        "patterns": [
+          "verb + preposition + object"
+        ]
+      },
+      "labels": {
+        "register": [],
+        "region": [],
+        "domain": [],
+        "currency": [],
+        "attitude": []
+      },
+      "pronunciation": null,
+      "examples": [
+        {
+          "text": "The bad weather added to our problems.",
+          "note": null,
+          "pattern": null
+        },
+        {
+          "text": "The music added to the excitement of the evening.",
+          "note": null,
+          "pattern": null
+        },
+        {
+          "text": "This news only adds to her worries.",
+          "note": null,
+          "pattern": null
+        }
+      ],
+      "collocations": [
+        {
+          "type": "verb + preposition",
+          "items": [
+            "add to the problem",
+            "add to the cost",
+            "add to the excitement"
+          ]
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "compare": [],
+      "subsenses": [],
+      "adaptation": {
+        "semantic": null,
+        "grammar": null,
+        "culture": null,
+        "false_friends": null,
+        "pronunciation": null
+      },
+      "l1": {}
+    },
+    {
+      "n": 3,
       "signpost": "say something more",
       "definition": "say something more after what has already been said",
       "explanation": null,
@@ -148,7 +198,8 @@
         "codes": [],
         "patterns": [
           "verb + that-clause",
-          "verb + direct speech"
+          "verb + direct speech",
+          "verb + object"
         ]
       },
       "labels": {
@@ -205,7 +256,7 @@
       "l1": {}
     },
     {
-      "n": 3,
+      "n": 4,
       "signpost": "in math",
       "definition": "put two or more numbers together to find their total",
       "explanation": null,
@@ -221,8 +272,7 @@
         "register": [],
         "region": [],
         "domain": [
-          "mathematics",
-          "education"
+          "mathematics"
         ],
         "currency": [],
         "attitude": []
@@ -242,19 +292,20 @@
       ],
       "collocations": [
         {
+          "type": "verb + noun",
+          "items": [
+            "add two numbers",
+            "add the figures"
+          ]
+        },
+        {
           "type": "phrase",
           "items": [
-            "add and subtract",
-            "add two numbers"
+            "add and subtract"
           ]
         }
       ],
-      "synonyms": [
-        {
-          "slug": "calculate-v",
-          "note": null
-        }
-      ],
+      "synonyms": [],
       "antonyms": [
         {
           "slug": "subtract-v",
@@ -312,7 +363,7 @@
   "l1": {},
   "provenance": {
     "created": "2026-09-20T21:35:16Z",
-    "modified": "2026-10-30T19:25:39Z",
+    "modified": "2026-12-25T15:36:29Z",
     "drafted_by": "anthropic/claude-sonnet-5",
     "run_id": "20260920T213316Z-u156ny",
     "reviews": [
@@ -355,6 +406,26 @@
         "ok": 42,
         "issues": 2,
         "blocking": 2
+      },
+      {
+        "run_id": "20261225T152027Z-2lk79o",
+        "role": "reviewer-a",
+        "model": "claude-cli/claude-sonnet-5-5",
+        "date": "2026-12-25",
+        "file": "reviews/20261225T152027Z-2lk79o/add-v.json",
+        "ok": 56,
+        "issues": 3,
+        "blocking": 0
+      },
+      {
+        "run_id": "20261225T152027Z-2lk79o",
+        "role": "reviewer-b",
+        "model": "google/gemini-4-argon",
+        "date": "2026-12-25",
+        "file": "reviews/20261225T152027Z-2lk79o/add-v.json",
+        "ok": 59,
+        "issues": 0,
+        "blocking": 0
       }
     ],
     "status": "reviewed",
