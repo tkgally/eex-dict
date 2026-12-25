@@ -4167,3 +4167,7 @@ Run 20261225T152027Z-2lk79o. Coverage pass, twenty entries (`accident-n` to `adm
 ## [2026-12-25] build | twelve entries, gosh to beat up
 
 Run 20261225T153834Z-2lk79o. Built the exclamations gosh, hell, my, ow, shit, well done, whatever and the phrasal verbs account for, add up, ask out, back up, beat up. A `beat up` line added to `schema/inflection-exceptions.json` (the generated note copied from *beat* was wrong for the phrasal verb). 99 decisions: 93 applied, 6 rejected. New senses after the panel on `account-for-phrv`, `back-up-phrv`, `hell-interj`. Spend about US$0.78.
+
+## [2026-12-25] build | twelve phrasal verbs, blow out to call up
+
+Run 20261225T155012Z-2lk79o. Built blow out, blow up, break in, break out, breathe in, breathe out, bring in, build up, bump into, call for, call on, call up. The panel found many missing senses, added by hand; seven entries read twice. 129 decisions: 82 applied, 47 rejected, mostly requests to mark stored irregular forms (the site marks them) or to use a verb pattern the closed list lacks. Pronunciation: `call-on-phrv` disputed and American `call-for-phrv` unverified, flagged, in the curator file. Prepositional verbs take stress on the verb, as `deal-with-phrv`. Spend about US$1.26.
