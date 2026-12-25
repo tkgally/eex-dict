@@ -2,6 +2,10 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
+## [2026-12-25] review | coverage pass, worried to accept
+
+Run 6x4z0k cycle 2. Twenty entries, `worried-adj` to `zero-num`, wrapping to `a-det`–`accept-v`; mirrors removed or added in ten more. New senses or subsenses on **a**, **about**, **accept**, **worried**, **would**, **yes**, **your**, **yourself**; new phrases *yes, but* and *yours sincerely*. Mostly one fact repeated across note fields. Rows added to `edits.tsv` for `heart-n`, `be-v`, `have-v`.
+
 ## [2026-12-25] build | twelve adverbs, ultimately to wrong
 
 Run 6x4z0k cycle 1. **ultimately**, **unbelievably**, **underground**, **undoubtedly**, **unexpectedly**, **virtually**, **way**, **whenever**, **wherever**, **wide**, **wonderfully**, **wrong** (adverbs). 42 issues applied, 7 rejected (chiefly **go wrong** and **get something wrong**, which sit under their verbs). Explanations removed from plain content adverbs; `way-adv` gained the casual **way cool** use. All transcriptions verified. Eleven cross-reference mirrors placed by hand. US$0.63. Pruning note added for branch `-45ucjt`.
