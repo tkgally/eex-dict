@@ -4199,3 +4199,7 @@ Run 20261226T150906Z-0vk61x: dry up, eat out, eat up, face up to, fight back, fi
 ## [2026-12-26] lint | hundred-and-thirty-second pass
 
 Run 20261226T152334Z-0vk61x. Caps and links clean. Back-links written by the tool in seven entries; six `NO-SENSE` pairs placed by hand. Claim files pruned. Twenty-eight unbanded rows banded by the panel (US$0.005; two wide splits settled at the lower median) and set pending. Seven promised entries still have no queue row (mostly homographs). 319 definitions use their own headword, left to reviews. Reviewer precision unchanged; no switch-offs.
+
+## [2026-12-26] build | twelve entries, confront to go in
+
+Run 20261226T152730Z-0vk61x: confront, encounter, log (verbs), balloon, check-in (nouns), damn (adjective), break into, call out, get through, give away, give in, go in. All transcriptions verified. The panel found missing senses (*call out sick*, *give someone away*, *break into a conversation*, *get through a crowd*). Eleven back-links placed by hand. 109 decisions (82 applied, 27 rejected), two rounds. Spend about US$1.07.
