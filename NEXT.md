@@ -1,10 +1,10 @@
 # NEXT.md — baton (cap 60 lines and 1,000 words; rewrite, don't append; history lives in wiki/log.md)
 
-*Rewritten 2026-12-26: run eut1i6, cycle 1 (review).*
+*Rewritten 2026-12-26: run eut1i6, cycle 2 (closure).*
 
 ## State
 
-- 5,470 entries, all `reviewed`; build resumes after `call-up-phrv` (queue order, 2026-12-25). New disputes: `call-on-phrv` (both), American `call-for-phrv` (unverified); British `uncomfortable-adj`, `unsure-adj`, `valuable-adj`, `elsewhere-adv`, `primarily-adv`; American `real-adv`. Site checked 2026-12-25 (79 of 79; old journal links to the github.io address now made relative); closure open, bands 1 and 2 only (A3); `closure` source empty; `family` rows now, then `crossref`. Digest written 2026-12-26; next due 2027-01-02.
+- 5,482 entries, all `reviewed`; build resumes after `call-up-phrv` (queue order, 2026-12-25). New disputes: `call-on-phrv` (both), American `call-for-phrv` (unverified); British `uncomfortable-adj`, `unsure-adj`, `valuable-adj`, `elsewhere-adv`, `primarily-adv`; American `real-adv`. Site checked 2026-12-25 (79 of 79; old journal links to the github.io address now made relative); closure open, bands 1 and 2 only (A3); `closure` source empty; `family` rows now, then `crossref`. Digest written 2026-12-26; next due 2027-01-02.
 - Owner's rulings of 2026-12-16 carried out ([page](wiki/decisions/owner-rulings-2026-12-16.md)). **Queued entry edits now live in `headwords/edits.tsv`** (135 open rows): add rows there, never prose here; a review of an entry takes all its open rows and marks them `done`; a build that creates a slug in a row takes it.
 - Originality checked 2026-12-22 (run 980): no rewrite; next at run 1000. Reviewer A failed reply: re-run that role (`--roles`).
 
