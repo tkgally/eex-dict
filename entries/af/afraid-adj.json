@@ -121,11 +121,11 @@
       "synonyms": [
         {
           "slug": "scared-adj",
-          "note": "**scared** is the everyday word in speech"
+          "note": null
         },
         {
           "slug": "frightened-adj",
-          "note": "**frightened** can also come before a noun: *a frightened child*"
+          "note": null
         }
       ],
       "antonyms": [],
@@ -152,7 +152,7 @@
     {
       "n": 2,
       "signpost": "worried",
-      "definition": "worried that something bad will happen, or that you will upset someone, so that you do not want to do something",
+      "definition": "worried about what may happen, so that you may not want to do something",
       "explanation": null,
       "grammar": {
         "countability": null,
@@ -186,11 +186,6 @@
           "text": "She was afraid that the news would upset her mother.",
           "note": "afraid that",
           "pattern": null
-        },
-        {
-          "text": "We were afraid for the children's safety.",
-          "note": "afraid for someone: worried about their safety",
-          "pattern": null
         }
       ],
       "collocations": [
@@ -202,12 +197,6 @@
             "afraid that",
             "afraid of losing something"
           ]
-        },
-        {
-          "type": "adjective + preposition",
-          "items": [
-            "afraid for someone"
-          ]
         }
       ],
       "synonyms": [],
@@ -215,10 +204,38 @@
       "compare": [
         {
           "slug": "anxious-adj",
-          "note": "**anxious** is a lasting, general worry"
+          "note": null
         }
       ],
-      "subsenses": [],
+      "subsenses": [
+        {
+          "letter": "a",
+          "definition": "worried that someone may be hurt or may be in danger",
+          "explanation": "Used with **for** and the person who may be in danger.",
+          "grammar": null,
+          "labels": null,
+          "examples": [
+            {
+              "text": "We were afraid for the children's safety.",
+              "note": null,
+              "pattern": null
+            },
+            {
+              "text": "She was afraid for her brother when he did not come home.",
+              "note": null,
+              "pattern": null
+            }
+          ],
+          "collocations": [
+            {
+              "type": "adjective + preposition",
+              "items": [
+                "afraid for someone"
+              ]
+            }
+          ]
+        }
+      ],
       "adaptation": {
         "semantic": null,
         "grammar": null,
@@ -262,7 +279,7 @@
         }
       ],
       "adaptation": {
-        "semantic": "A formula of regret, not of fear: translate it with the polite phrase for giving unwelcome news in the target language.",
+        "semantic": "A formula of regret, not of fear: translate it with a polite phrase used for giving unwelcome news.",
         "grammar": null,
         "culture": null,
         "false_friends": null,
@@ -278,8 +295,15 @@
       "note": null
     }
   ],
-  "synonym_discrimination": null,
-  "usage_note": "**Afraid**, **scared**, and **frightened** are close in meaning. **Scared** is the most common in speech; **frightened** and **scared** can both come before a noun (*a frightened child*, *a scared child*), but **afraid** cannot. Only **afraid** is used in the polite phrase *I'm afraid*.",
+  "synonym_discrimination": {
+    "words": [
+      "afraid-adj",
+      "scared-adj",
+      "frightened-adj"
+    ],
+    "note": "**Scared** is the most common of the three in speech. **Frightened** and **scared** can both come before a noun (*a frightened child*), but **afraid** cannot. Only **afraid** is used in the polite phrase *I'm afraid*."
+  },
+  "usage_note": null,
   "learner_errors": [
     {
       "incorrect": "I'm afraid from spiders.",
@@ -305,8 +329,8 @@
     }
   ],
   "adaptation": {
-    "semantic": "English has the verb **fear**, but everyday speech mostly prefers **be afraid**; many languages use only a verb here, so look for the natural verb form when one exists. The polite phrase *I'm afraid* carries no fear at all and needs a formula for regret.",
-    "grammar": "**Afraid** is followed by **of** plus a noun or an *-ing* form, by **to** plus a verb, or by a *that*-clause: *afraid of dogs*, *afraid of falling*, *afraid to ask*, *afraid that it will rain*. It needs **be**, and never comes before a noun.",
+    "semantic": "English has the verb **fear**, but everyday speech mostly prefers **be afraid**; many languages use only a verb here, so look for the natural verb form when one exists.",
+    "grammar": "**Afraid** is followed by **of** plus a noun or an *-ing* form, by **to** plus a verb, or by a *that*-clause: *afraid of dogs*, *afraid of falling*, *afraid to ask*, *afraid that it will rain*.",
     "culture": null,
     "false_friends": null,
     "pronunciation": "The stress is on the second syllable; the first vowel is weak, like the **a** of **about**."
@@ -314,7 +338,7 @@
   "l1": {},
   "provenance": {
     "created": "2026-09-16T14:18:22Z",
-    "modified": "2026-12-25T03:30:05Z",
+    "modified": "2026-12-26T03:21:20Z",
     "drafted_by": "claude-fable-5-1",
     "run_id": "20260916T134425Z-1yir52",
     "reviews": [
@@ -367,6 +391,26 @@
         "ok": 34,
         "issues": 5,
         "blocking": 1
+      },
+      {
+        "run_id": "20261226T030547Z-eut1i6",
+        "role": "reviewer-a",
+        "model": "claude-cli/claude-sonnet-5-5",
+        "date": "2026-12-26",
+        "file": "reviews/20261226T030547Z-eut1i6/afraid-adj.json",
+        "ok": 30,
+        "issues": 12,
+        "blocking": 3
+      },
+      {
+        "run_id": "20261226T030547Z-eut1i6",
+        "role": "reviewer-b",
+        "model": "google/gemini-4-argon",
+        "date": "2026-12-26",
+        "file": "reviews/20261226T030547Z-eut1i6/afraid-adj.json",
+        "ok": 36,
+        "issues": 5,
+        "blocking": 0
       }
     ],
     "status": "reviewed",

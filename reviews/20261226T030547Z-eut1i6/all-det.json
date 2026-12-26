@@ -1,0 +1,615 @@
+{
+  "run_id": "20261226T030547Z-eut1i6",
+  "slug": "all-det",
+  "entry_modified": "2026-10-14T01:37:36Z",
+  "reviewers": [
+    {
+      "role": "reviewer-a",
+      "model": "claude-cli/claude-sonnet-5-5",
+      "requested_at": "2026-12-26T03:16:11Z",
+      "cost_usd": 0.0,
+      "tokens_in": 9344,
+      "tokens_out": 6896,
+      "verdicts": [
+        {
+          "field": "headword_and_pos",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "variants",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "pronunciation.american",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "pronunciation.british",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "inflections",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "labels",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "core_idea",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "senses[0].signpost",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "senses[0].definition",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "senses[0].explanation",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "senses[0].grammar",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "senses[0].labels",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "senses[0].examples",
+          "verdict": "issue",
+          "quote": "Not all birds can fly.",
+          "severity": "minor",
+          "family": "example-policy",
+          "reason": "This states a checkable science claim about birds. A neutral generic sentence would be safer."
+        },
+        {
+          "field": "senses[0].collocations",
+          "verdict": "issue",
+          "quote": "all sorts of",
+          "severity": "minor",
+          "family": "collocation",
+          "reason": "\"All sorts of\" and \"all kinds of\" mean \"many different kinds\", not the complete amount in this definition. \"All the time\" fits the time sense better."
+        },
+        {
+          "field": "senses[0].cross_references",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "senses[0].adaptation",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "senses[1].signpost",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "senses[1].definition",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "senses[1].explanation",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "senses[1].grammar",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "senses[1].labels",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "senses[1].examples",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "senses[1].collocations",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "senses[1].cross_references",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "senses[1].adaptation",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "word_family",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "synonym_discrimination",
+          "verdict": "issue",
+          "quote": "while **all** takes a plural or uncountable noun",
+          "severity": "minor",
+          "family": "synonym-discrimination",
+          "reason": "This ignores sense 2, where all takes singular countable nouns (all day, all night). The note is incomplete as written."
+        },
+        {
+          "field": "usage_note",
+          "verdict": "issue",
+          "quote": "Before a personal pronoun object, **all** follows it rather than coming before it: *I ate it all* (or *all of it*, *all of them*), not *I ate all it*.",
+          "severity": "minor",
+          "family": "usage-note",
+          "reason": "This describes pronoun and adverb uses of all (I ate it all, all of it), which belong to the other entries. The pointer to all-pron and all-adv is also repeated in see_also."
+        },
+        {
+          "field": "learner_errors",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "etymology",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "see_also",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "adaptation",
+          "verdict": "issue",
+          "quote": "Before a noun that already has **the**, a possessive, or a demonstrative, **all** comes first and needs no **of**: *all the students*, *all my money*.",
+          "severity": "minor",
+          "family": "adaptation",
+          "reason": "This only restates the sense 1 explanation and the learner-error note. It names no specific trap."
+        },
+        {
+          "field": "sense_structure",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "consistency",
+          "verdict": "issue",
+          "quote": "**all** takes a plural or uncountable noun (*all children know*, *all the water is gone*)",
+          "severity": "minor",
+          "family": "other",
+          "reason": "This general claim conflicts with sense 2, which has all before singular countable nouns (all day, all night, all week)."
+        },
+        {
+          "field": "coverage",
+          "verdict": "issue",
+          "quote": "all three students",
+          "severity": "minor",
+          "family": "coverage",
+          "reason": "All before a number (all three students, all four of us) is a frequent determiner pattern. No sense or example shows it."
+        },
+        {
+          "field": "coverage",
+          "verdict": "issue",
+          "quote": "in all honesty / with all due respect / beyond all doubt",
+          "severity": "minor",
+          "family": "coverage",
+          "reason": "The determiner use meaning \"the greatest possible\" or \"any\" in fixed phrases is common. It is not covered by a sense or a phrase."
+        },
+        {
+          "field": "examples_fit",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        }
+      ],
+      "summary": "The entry is mostly sound. The issues are minor: a technical term and a pointless pronunciation note, one science-claim example, two collocations that don't fit sense 1, an adaptation note that repeats the explanation, and a usage note that overlaps see_also. Coverage misses \"all\" before numerals (\"all three students\") and the \"in all honesty\" use.",
+      "error": null
+    },
+    {
+      "role": "reviewer-b",
+      "model": "google/gemini-4-argon",
+      "requested_at": "2026-12-26T03:16:11Z",
+      "cost_usd": 0.0478,
+      "tokens_in": 5419,
+      "tokens_out": 1945,
+      "verdicts": [
+        {
+          "field": "headword_and_pos",
+          "verdict": "issue",
+          "quote": "**All of** is also possible before these: *all of the students*.",
+          "severity": "blocking",
+          "family": "other",
+          "reason": "By house rule 6, *X of* before a noun phrase (*all of the students*, *all of it*) belongs to the pronoun entry (`all-pron`), never the determiner entry; this appears in `senses[0].explanation`, `usage_note`, and `learner_errors[0]`."
+        },
+        {
+          "field": "variants",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "pronunciation.american",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "pronunciation.british",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "inflections",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "labels",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "core_idea",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "senses[0].signpost",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "senses[0].definition",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "senses[0].explanation",
+          "verdict": "issue",
+          "quote": "**All of** is also possible before these: *all of the students*.",
+          "severity": "blocking",
+          "family": "explanation",
+          "reason": "By house rule 6, *all of* before a noun phrase is the pronoun `all-pron`, not the determiner `all-det`."
+        },
+        {
+          "field": "senses[0].grammar",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "senses[0].labels",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "senses[0].examples",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "senses[0].collocations",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "senses[0].cross_references",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "senses[0].adaptation",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "senses[1].signpost",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "senses[1].definition",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "senses[1].explanation",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "senses[1].grammar",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "senses[1].labels",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "senses[1].examples",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "senses[1].collocations",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "senses[1].cross_references",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "senses[1].adaptation",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "word_family",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "synonym_discrimination",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "usage_note",
+          "verdict": "issue",
+          "quote": "Before a personal pronoun object, **all** follows it rather than coming before it: *I ate it all* (or *all of it*, *all of them*), not *I ate all it*.",
+          "severity": "blocking",
+          "family": "usage-note",
+          "reason": "Teaching pronoun uses (*I ate it all*, *all of it*, *all of them*) and pointing in multiple sentences to `all-pron` and `all-adv` violates the rule that another POS may only be pointed to in one clause and its uses belong in its own entry."
+        },
+        {
+          "field": "learner_errors",
+          "verdict": "issue",
+          "quote": "All of the students like the teacher.",
+          "severity": "blocking",
+          "family": "learner-error",
+          "reason": "By house rule 6, *all of* before a noun phrase belongs to `all-pron`, not `all-det`."
+        },
+        {
+          "field": "etymology",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "see_also",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "adaptation",
+          "verdict": "issue",
+          "quote": "Before a noun that already has **the**, a possessive, or a demonstrative, **all** comes first and needs no **of**: *all the students*, *all my money*. Before a plain plural or uncountable noun, **all** is used with no article: *all children*, *all water*.",
+          "severity": "minor",
+          "family": "adaptation",
+          "reason": "`adaptation.grammar` restates the exact grammar facts and examples already given in `senses[0].explanation`, violating the notes discipline rule that one fact lives in one field."
+        },
+        {
+          "field": "sense_structure",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        },
+        {
+          "field": "consistency",
+          "verdict": "issue",
+          "quote": "Before a noun that already has **the**, a possessive, or a demonstrative, **all** comes first and needs no **of**: *all the students*, *all my money*. Before a plain plural or uncountable noun, **all** is used with no article: *all children*, *all water*.",
+          "severity": "minor",
+          "family": "other",
+          "reason": "The grammar rules and examples in `adaptation.grammar` duplicate `senses[0].explanation`, and the pointer to `all-pron` and `all-adv` is given in both `usage_note` and `see_also`."
+        },
+        {
+          "field": "coverage",
+          "verdict": "issue",
+          "quote": "the only thing (*All I want is some peace and quiet*)",
+          "severity": "minor",
+          "family": "coverage",
+          "reason": "The common determiner use of *all* before a noun modified by a relative clause meaning 'the only thing' (*All I can say is...*, *that's all the money I have*) or emphatic 'the greatest possible' (*with all speed*, *in all honesty*) is not covered."
+        },
+        {
+          "field": "examples_fit",
+          "verdict": "ok",
+          "quote": null,
+          "severity": null,
+          "family": null,
+          "reason": null
+        }
+      ],
+      "summary": "The entry is mostly solid, but it includes *all of* + noun phrase and pronoun uses (*it all*, *all of it*) that belong to `all-pron` under house rules, and `adaptation.grammar` duplicates `senses[0].explanation`.",
+      "error": null
+    }
+  ]
+}

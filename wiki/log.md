@@ -4171,3 +4171,7 @@ Run 20261225T153834Z-2lk79o. Built the exclamations gosh, hell, my, ow, shit, we
 ## [2026-12-25] build | twelve phrasal verbs, blow out to call up
 
 Run 20261225T155012Z-2lk79o. Built blow out, blow up, break in, break out, breathe in, breathe out, bring in, build up, bump into, call for, call on, call up. The panel found many missing senses, added by hand; seven entries read twice. 129 decisions: 82 applied, 47 rejected, mostly requests to mark stored irregular forms (the site marks them) or to use a verb pattern the closed list lacks. Pronunciation: `call-on-phrv` disputed and American `call-for-phrv` unverified, flagged, in the curator file. Prepositional verbs take stress on the verb, as `deal-with-phrv`. Spend about US$1.26.
+
+## [2026-12-26] review | coverage pass, adult to almost
+
+Run 20261226T030547Z-eut1i6, cycle 1; weekly digest written first. Twenty entries (`adult-n` to `almost-adv`; 812 of the pass done), a second panel round on nine. New senses on `affect-v`, `afford-v`, `after-prep`, `against-prep`, `age-n`, `agree-v`, `all-pron`, `allow-v`; new phrases on `age-n`, `agree-v`, `all-adv`; *all of* plus noun moved from `all-det` to `all-pron`. Rows added to `edits.tsv` for `then-adv`, `ask-v`, `have-v`, `hold-v`. 307 decisions (270 applied, 37 rejected). Spend US$1.95.
