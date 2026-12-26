@@ -4175,3 +4175,7 @@ Run 20261225T155012Z-2lk79o. Built blow out, blow up, break in, break out, breat
 ## [2026-12-26] review | coverage pass, adult to almost
 
 Run 20261226T030547Z-eut1i6, cycle 1; weekly digest written first. Twenty entries (`adult-n` to `almost-adv`; 812 of the pass done), a second panel round on nine. New senses on `affect-v`, `afford-v`, `after-prep`, `against-prep`, `age-n`, `agree-v`, `all-pron`, `allow-v`; new phrases on `age-n`, `agree-v`, `all-adv`; *all of* plus noun moved from `all-det` to `all-pron`. Rows added to `edits.tsv` for `then-adv`, `ask-v`, `have-v`, `hold-v`. 307 decisions (270 applied, 37 rejected). Spend US$1.95.
+
+## [2026-12-26] build | twelve phrasal verbs, log in to cut back
+
+Run 20261226T033240Z-eut1i6 (closure cycle). The `closure` source was empty; four rows came from `family`, eight from `crossref`: log in, look into, mess around, mess up, cave in, cheer on, chip in, close down, come down with, count on, cry out, cut back. All transcriptions verified. 88 decisions (78 applied, 10 rejected). Eighteen back-links placed by hand. `depend-on-phrv` and `look-for-phrv` stay ruled out; point to `depend-v` and `look-v`. Spend about US$0.75.
