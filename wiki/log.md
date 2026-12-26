@@ -4179,3 +4179,7 @@ Run 20261226T030547Z-eut1i6, cycle 1; weekly digest written first. Twenty entrie
 ## [2026-12-26] build | twelve phrasal verbs, log in to cut back
 
 Run 20261226T033240Z-eut1i6 (closure cycle). The `closure` source was empty; four rows came from `family`, eight from `crossref`: log in, look into, mess around, mess up, cave in, cheer on, chip in, close down, come down with, count on, cry out, cut back. All transcriptions verified. 88 decisions (78 applied, 10 rejected). Eighteen back-links placed by hand. `depend-on-phrv` and `look-for-phrv` stay ruled out; point to `depend-v` and `look-v`. Spend about US$0.75.
+
+## [2026-12-26] build | twelve phrasal verbs, check in to drop out
+
+Run 20261226T034509Z-eut1i6. Built check in, cheer up, come across, come along, come over, cool down, cut out, dress up, drive away, drop by, drop off, drop out. All transcriptions verified. The panel found several missing senses (checking bags, *come along!*, cooling markets, *cut someone out*, *be cut out for*). 139 decisions (116 applied, 23 rejected). Back-links placed by hand. Spend about US$1.20.
