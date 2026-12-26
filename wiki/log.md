@@ -4187,3 +4187,7 @@ Run 20261226T034509Z-eut1i6. Built check in, cheer up, come across, come along, 
 ## [2026-12-26] review | coverage pass, alone to another
 
 Run 20261226T040040Z-eut1i6. Ten entries (`alone-adj` to `another-pron`; 822 of the pass done), a second panel round on four. New senses on `already-adv` (annoyed), `an-det` (*what an*), `and-conj` (surprising pair), `another-pron` (split in two); *among others* added. `crazy-adj` removed from `angry-adj`. Row for `way-n` (*along the way*) added. 143 decisions (126 applied, 17 rejected). Spend about US$0.90.
+
+## [2026-12-26] originality | run 1020
+
+Run 20261226T150538Z-0vk61x. Ten definitions sampled, searched as exact phrases and put to reviewer-b once: no exact match found, no "copied" call; 3 original, 7 generic overlap, 0 rewrites ([record](../reviews/originality/2026-12-26.md)). The `edge-n` sense 2 wording is close to a common general-dictionary formula for a blade edge, judged generic. No entries changed. Orphan branch `eut1i6` has no residue; prune line added. Spend US$0.01.
