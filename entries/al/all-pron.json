@@ -42,13 +42,13 @@
     "currency": [],
     "attitude": []
   },
-  "core_idea": null,
+  "core_idea": "**All** stands for everything or everyone, with nothing left out.",
   "senses": [
     {
       "n": 1,
       "signpost": "the whole amount",
       "definition": "the whole of a thing, with nothing left out",
-      "explanation": "**All** stands for a whole amount already clear from context, without naming it again.",
+      "explanation": "**All** stands for a whole amount that is already clear from the situation or named after **of**.",
       "grammar": {
         "countability": null,
         "transitivity": null,
@@ -80,7 +80,7 @@
           "pattern": null
         },
         {
-          "text": "We ate it all before anyone else arrived.",
+          "text": "All of my money is gone.",
           "note": null,
           "pattern": null
         }
@@ -114,9 +114,9 @@
     },
     {
       "n": 2,
-      "signpost": "every person or thing",
+      "signpost": "everyone or everything",
       "definition": "every person or thing in a group being talked about",
-      "explanation": "As a pronoun, **all** stands alone, comes just after a personal pronoun (*we all*, *I ate it all*), or is followed by **of** and a personal pronoun such as **us**, **them**, or **it**: *all of us*. Directly before a noun, or before **of** and a noun, **all** is a determiner, a separate entry.",
+      "explanation": "**All** stands alone, comes just after a personal pronoun (*we all*), or is followed by **of** and a pronoun or a noun phrase (*all of us*, *all of the students*). Directly before a noun (*all students*) it is a determiner.",
       "grammar": {
         "countability": null,
         "transitivity": null,
@@ -138,7 +138,7 @@
           "pattern": null
         },
         {
-          "text": "All of them agreed with the plan.",
+          "text": "All of the students passed the test.",
           "note": null,
           "pattern": null
         },
@@ -159,7 +159,8 @@
           "items": [
             "all of them",
             "all of us",
-            "all of you"
+            "all of these",
+            "all of the above"
           ]
         }
       ],
@@ -168,9 +169,54 @@
       "compare": [
         {
           "slug": "all-det",
-          "note": "**all** directly before a noun, or before **of** and a noun: *all students*, *all of the students*, compared with the pronoun use before a personal pronoun: *all of us*"
+          "note": null
         }
       ],
+      "subsenses": [],
+      "adaptation": {
+        "semantic": null,
+        "grammar": null,
+        "culture": null,
+        "false_friends": null,
+        "pronunciation": null
+      },
+      "l1": {}
+    },
+    {
+      "n": 3,
+      "signpost": "the only thing",
+      "definition": "the only thing or things",
+      "explanation": "Followed by a clause that says more about the thing.",
+      "grammar": {
+        "countability": null,
+        "transitivity": null,
+        "codes": [],
+        "patterns": []
+      },
+      "labels": {
+        "register": [],
+        "region": [],
+        "domain": [],
+        "currency": [],
+        "attitude": []
+      },
+      "pronunciation": null,
+      "examples": [
+        {
+          "text": "All I want is some peace and quiet.",
+          "note": null,
+          "pattern": null
+        },
+        {
+          "text": "All you have to do is press the button.",
+          "note": null,
+          "pattern": null
+        }
+      ],
+      "collocations": [],
+      "synonyms": [],
+      "antonyms": [],
+      "compare": [],
       "subsenses": [],
       "adaptation": {
         "semantic": null,
@@ -191,24 +237,24 @@
     }
   ],
   "synonym_discrimination": null,
-  "usage_note": "**All** directly before a noun, or before **of** and a noun, is a determiner: **[[all-det|all]]** *students*, *all of the students* — a separate entry. As a pronoun, **all** stands alone, comes just after a personal pronoun (*we all*, *I ate it all*), or is followed by **of** and a personal pronoun: *all of us*.",
+  "usage_note": null,
   "learner_errors": [
     {
       "incorrect": "All of we came to help.",
       "correct": "All of us came to help.",
       "note": "After **all of**, use the object form of a personal pronoun: **us**, **them**, **it**, not **we**, **they**."
+    },
+    {
+      "incorrect": "All of students like the teacher.",
+      "correct": "All of the students like the teacher.",
+      "note": "**All of** needs **the**, a possessive, or a pronoun after it; without **of**, no article is needed: *all students*."
     }
   ],
   "etymology": null,
-  "see_also": [
-    {
-      "slug": "all-det",
-      "note": "**all** directly before a noun: *all students*"
-    }
-  ],
+  "see_also": [],
   "adaptation": {
     "semantic": null,
-    "grammar": "**All** standing alone, just after a personal pronoun (*we all*, *I ate it all*), or followed by **of** and a personal pronoun (*all of us*) is a pronoun; **all** directly before a noun, or before **of** and a noun (*all students*, *all of the students*), is a determiner, a separate entry.",
+    "grammar": null,
     "culture": null,
     "false_friends": null,
     "pronunciation": null
@@ -216,7 +262,7 @@
   "l1": {},
   "provenance": {
     "created": "2026-09-19T03:38:54Z",
-    "modified": "2026-10-14T01:37:36Z",
+    "modified": "2026-12-26T03:28:47Z",
     "drafted_by": "anthropic/claude-sonnet-5",
     "run_id": "20260919T033309Z-kxdv7t",
     "reviews": [
@@ -259,6 +305,26 @@
         "ok": 34,
         "issues": 0,
         "blocking": 0
+      },
+      {
+        "run_id": "20261226T030547Z-eut1i6",
+        "role": "reviewer-a",
+        "model": "claude-cli/claude-sonnet-5-5",
+        "date": "2026-12-26",
+        "file": "reviews/20261226T030547Z-eut1i6/all-pron.json",
+        "ok": 44,
+        "issues": 2,
+        "blocking": 0
+      },
+      {
+        "run_id": "20261226T030547Z-eut1i6",
+        "role": "reviewer-b",
+        "model": "google/gemini-4-argon",
+        "date": "2026-12-26",
+        "file": "reviews/20261226T030547Z-eut1i6/all-pron.json",
+        "ok": 41,
+        "issues": 4,
+        "blocking": 2
       }
     ],
     "status": "reviewed",

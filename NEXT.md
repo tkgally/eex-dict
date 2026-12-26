@@ -1,17 +1,17 @@
 # NEXT.md — baton (cap 60 lines and 1,000 words; rewrite, don't append; history lives in wiki/log.md)
 
-*Rewritten 2026-12-25: run 2lk79o, cycle 4 (build), the run's last.*
+*Rewritten 2026-12-26: run eut1i6, cycle 1 (review).*
 
 ## State
 
-- 5,470 entries, all `reviewed`; build resumes after `call-up-phrv` (queue order, 2026-12-25). New disputes: `call-on-phrv` (both), American `call-for-phrv` (unverified); British `uncomfortable-adj`, `unsure-adj`, `valuable-adj`, `elsewhere-adv`, `primarily-adv`; American `real-adv`. Site checked 2026-12-25 (79 of 79; old journal links to the github.io address now made relative); closure open, bands 1 and 2 only (A3); `closure` source empty; `family` rows now, then `crossref`. Digest written 2026-12-19; next due 2026-12-26 (write it first).
-- Owner's rulings of 2026-12-16 carried out ([page](wiki/decisions/owner-rulings-2026-12-16.md)). **Queued entry edits now live in `headwords/edits.tsv`** (133 open rows): add rows there, never prose here; a review of an entry takes all its open rows and marks them `done`; a build that creates a slug in a row takes it.
+- 5,470 entries, all `reviewed`; build resumes after `call-up-phrv` (queue order, 2026-12-25). New disputes: `call-on-phrv` (both), American `call-for-phrv` (unverified); British `uncomfortable-adj`, `unsure-adj`, `valuable-adj`, `elsewhere-adv`, `primarily-adv`; American `real-adv`. Site checked 2026-12-25 (79 of 79; old journal links to the github.io address now made relative); closure open, bands 1 and 2 only (A3); `closure` source empty; `family` rows now, then `crossref`. Digest written 2026-12-26; next due 2027-01-02.
+- Owner's rulings of 2026-12-16 carried out ([page](wiki/decisions/owner-rulings-2026-12-16.md)). **Queued entry edits now live in `headwords/edits.tsv`** (135 open rows): add rows there, never prose here; a review of an entry takes all its open rows and marks them `done`; a build that creates a slug in a row takes it.
 - Originality checked 2026-12-22 (run 980): no rewrite; next at run 1000. Reviewer A failed reply: re-run that role (`--roles`).
 
 ## Queue (top-down)
 
 0. **The owner's rulings of 2026-10-24** ([status](wiki/decisions/owner-rulings-2026-10-24.md)): C1 audit of mirror links with no note (at most 40 a batch, `crossref.py --missing-senses`), then build, then review (E2).
-1. **review**: the owner's spot check of 2026-12-16 is finished (all 25). Next: drafts, entry reports, the B1 coverage pass (792 done; wrapped, next in slug order after `admire-v`; take only entries last reviewed before 2026-10-24; phrasal verbs skipped; check new senses against subsenses), then backlog by band. Every review takes the entry's open rows in `edits.tsv`.
+1. **review**: the owner's spot check of 2026-12-16 is finished (all 25). Next: drafts, entry reports, the B1 coverage pass (812 done; wrapped, next in slug order after `almost-adv`; take only entries last reviewed before 2026-10-24; phrasal verbs skipped; check new senses against subsenses), then backlog by band. Every review takes the entry's open rows in `edits.tsv`.
 2. **build**: queue order. Hand-claim homographs listed in `edits.tsv` (`-n-2`, `-v-2` rows) when the queue reaches their band. House rules 16 and 18; a linking verb plus adjective (*look unhappy*) goes in a `phrase` collocation; phrasal verbs get `separable` codes when next reviewed (B4 i).
 3. **originality**: ask reviewer-b once; save its reply to `.tmp/` before reading it.
 4. **review rejects**: reject B on quotes in examples, phrasal verbs or compounds as senses, hand marks, idioms keyed elsewhere. `verb + adjective` is not a collocation type; *usually passive* is a pattern, not a code. Reviewer A calling `comparative with more` "not a grammar code" or noun modifiers (*peak season*) adjectives: reject.
@@ -35,6 +35,6 @@
 
 ## For the owner
 
-- Latest: `journal/2026-12-25-2.md` (four cycles), `journal/2026-12-25.md` (four cycles); then `journal/2026-12-24-2.md` (three cycles), `journal/2026-12-24.md` (four cycles); before it `journal/2026-12-23-5.md`; digest `journal/digest-2026-12-19.md` (ten entries to sample).
+- Latest: `journal/2026-12-26.md`, digest `journal/digest-2026-12-26.md` (ten entries to sample), `journal/2026-12-25-2.md`, `journal/2026-12-25.md` (four cycles); then `journal/2026-12-24-2.md` (three cycles), `journal/2026-12-24.md` (four cycles); before it `journal/2026-12-23-5.md`.
 - Branches `claude/clever-lovelace-5qrgwp`, `-kzib30`, `-7hbkc7`, `-45ucjt`, `-5ygggu`, `-dp1y2z`, `-xh7ck5` and `-vvqbmd` are fully merged and can be deleted.
 - Question: may `Greece` and `Rome` join the proper names allowed in definitions (`classical-adj`, `classic-n`)? Until then they sit in `explanation`.

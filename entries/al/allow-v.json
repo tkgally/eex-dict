@@ -47,7 +47,7 @@
     "currency": [],
     "attitude": []
   },
-  "core_idea": "**Allow** is to say something is okay to do, or to make it possible by providing enough time, space, or money.",
+  "core_idea": "**Allow** is to say something is okay, to make it possible, or to leave room for it in a plan.",
   "senses": [
     {
       "n": 1,
@@ -61,7 +61,8 @@
         "patterns": [
           "verb + object + to-infinitive",
           "verb + object",
-          "usually passive"
+          "verb + two objects",
+          "verb + -ing form"
         ]
       },
       "labels": {
@@ -76,20 +77,20 @@
         {
           "text": "Her parents allow her to stay out late on weekends.",
           "note": null,
-          "pattern": "verb + object + to-infinitive"
+          "pattern": null
         },
         {
           "text": "Smoking is not allowed in this building.",
           "note": null,
-          "pattern": "usually passive"
-        },
-        {
-          "text": "The rules allow one bag per passenger.",
-          "note": null,
-          "pattern": "verb + object"
+          "pattern": null
         },
         {
           "text": "Are dogs allowed on the beach?",
+          "note": null,
+          "pattern": null
+        },
+        {
+          "text": "We don't allow eating in the library.",
           "note": null,
           "pattern": null
         }
@@ -107,17 +108,9 @@
         {
           "slug": "authorize-v",
           "note": null
-        },
-        {
-          "slug": "grant-v",
-          "note": null
         }
       ],
       "antonyms": [
-        {
-          "slug": "refuse-v",
-          "note": null
-        },
         {
           "slug": "forbid-v",
           "note": null
@@ -127,12 +120,7 @@
           "note": null
         }
       ],
-      "compare": [
-        {
-          "slug": "agree-v",
-          "note": null
-        }
-      ],
+      "compare": [],
       "subsenses": [],
       "adaptation": {
         "semantic": null,
@@ -146,7 +134,7 @@
     {
       "n": 2,
       "signpost": "make possible",
-      "definition": "make it possible for something to happen, or provide enough time, space, or money for something",
+      "definition": "make it possible for someone to do something, or for something to happen",
       "explanation": null,
       "grammar": {
         "countability": null,
@@ -173,35 +161,90 @@
           "pattern": null
         },
         {
-          "text": "This design allows for more space in the kitchen.",
+          "text": "The extra money allowed us to stay another night.",
           "note": null,
-          "pattern": "verb + preposition + object"
-        },
-        {
-          "text": "Please allow extra time in case the bus is late.",
-          "note": null,
-          "pattern": "verb + object"
-        },
-        {
-          "text": "The budget doesn't allow for any extra expenses.",
-          "note": null,
-          "pattern": "verb + preposition + object"
+          "pattern": null
         }
       ],
-      "collocations": [
-        {
-          "type": "verb + preposition",
-          "items": [
-            "allow for"
-          ]
-        }
-      ],
+      "collocations": [],
       "synonyms": [
         {
           "slug": "enable-v",
           "note": null
         }
       ],
+      "antonyms": [],
+      "compare": [],
+      "subsenses": [],
+      "adaptation": {
+        "semantic": null,
+        "grammar": null,
+        "culture": null,
+        "false_friends": null,
+        "pronunciation": null
+      },
+      "l1": {}
+    },
+    {
+      "n": 3,
+      "signpost": "plan for",
+      "definition": "set aside time, money, or room for something when you make a plan, or take it into account",
+      "explanation": null,
+      "grammar": {
+        "countability": null,
+        "transitivity": "transitive or intransitive",
+        "codes": [],
+        "patterns": [
+          "verb + object",
+          "verb + preposition + object"
+        ]
+      },
+      "labels": {
+        "register": [],
+        "region": [],
+        "domain": [],
+        "currency": [],
+        "attitude": []
+      },
+      "pronunciation": null,
+      "examples": [
+        {
+          "text": "Please allow extra time in case the bus is late.",
+          "note": null,
+          "pattern": null
+        },
+        {
+          "text": "The budget doesn't allow for any extra expenses.",
+          "note": null,
+          "pattern": null
+        },
+        {
+          "text": "This design allows for more space in the kitchen.",
+          "note": null,
+          "pattern": null
+        },
+        {
+          "text": "Allowing for delays, we should arrive by noon.",
+          "note": null,
+          "pattern": null
+        }
+      ],
+      "collocations": [
+        {
+          "type": "verb + noun",
+          "items": [
+            "allow enough time",
+            "allow extra time"
+          ]
+        },
+        {
+          "type": "verb + preposition",
+          "items": [
+            "allow for delays"
+          ]
+        }
+      ],
+      "synonyms": [],
       "antonyms": [],
       "compare": [],
       "subsenses": [],
@@ -241,7 +284,7 @@
   "see_also": [],
   "adaptation": {
     "semantic": null,
-    "grammar": "**Allow** needs an object before **to**: **allow someone to do something**, or use the passive: **someone is allowed to do something**. It cannot be followed directly by **to** + verb.",
+    "grammar": null,
     "culture": null,
     "false_friends": null,
     "pronunciation": null
@@ -249,7 +292,7 @@
   "l1": {},
   "provenance": {
     "created": "2026-09-21T09:35:23Z",
-    "modified": "2026-12-04T06:42:04Z",
+    "modified": "2026-12-26T03:28:47Z",
     "drafted_by": "anthropic/claude-sonnet-5",
     "run_id": "20260921T093324Z-b8bp7v",
     "reviews": [
@@ -302,6 +345,26 @@
         "ok": 32,
         "issues": 2,
         "blocking": 0
+      },
+      {
+        "run_id": "20261226T030547Z-eut1i6",
+        "role": "reviewer-a",
+        "model": "claude-cli/claude-sonnet-5-5",
+        "date": "2026-12-26",
+        "file": "reviews/20261226T030547Z-eut1i6/allow-v.json",
+        "ok": 38,
+        "issues": 8,
+        "blocking": 2
+      },
+      {
+        "run_id": "20261226T030547Z-eut1i6",
+        "role": "reviewer-b",
+        "model": "google/gemini-4-argon",
+        "date": "2026-12-26",
+        "file": "reviews/20261226T030547Z-eut1i6/allow-v.json",
+        "ok": 41,
+        "issues": 5,
+        "blocking": 3
       }
     ],
     "status": "reviewed",
