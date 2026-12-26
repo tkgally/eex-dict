@@ -4195,3 +4195,7 @@ Run 20261226T150538Z-0vk61x. Ten definitions sampled, searched as exact phrases 
 ## [2026-12-26] build | twelve phrasal verbs, dry up to get down to
 
 Run 20261226T150906Z-0vk61x: dry up, eat out, eat up, face up to, fight back, fill out, fit in, fix up, follow up, get along, get away with, get down to. New senses came from the panel (*eat it up*, *follow up with someone*, *get along* at a job). Disputed transcriptions: `face-up-to-phrv`, `get-down-to-phrv` (both varieties, the form of *to*). Five back-links placed by hand. 111 decisions (76 applied, 35 rejected), two rounds. Spend about US$0.91.
+
+## [2026-12-26] lint | hundred-and-thirty-second pass
+
+Run 20261226T152334Z-0vk61x. Caps and links clean. Back-links written by the tool in seven entries; six `NO-SENSE` pairs placed by hand. Claim files pruned. Twenty-eight unbanded rows banded by the panel (US$0.005; two wide splits settled at the lower median) and set pending. Seven promised entries still have no queue row (mostly homographs). 319 definitions use their own headword, left to reviews. Reviewer precision unchanged; no switch-offs.
