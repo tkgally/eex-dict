@@ -4183,3 +4183,7 @@ Run 20261226T033240Z-eut1i6 (closure cycle). The `closure` source was empty; fou
 ## [2026-12-26] build | twelve phrasal verbs, check in to drop out
 
 Run 20261226T034509Z-eut1i6. Built check in, cheer up, come across, come along, come over, cool down, cut out, dress up, drive away, drop by, drop off, drop out. All transcriptions verified. The panel found several missing senses (checking bags, *come along!*, cooling markets, *cut someone out*, *be cut out for*). 139 decisions (116 applied, 23 rejected). Back-links placed by hand. Spend about US$1.20.
+
+## [2026-12-26] review | coverage pass, alone to another
+
+Run 20261226T040040Z-eut1i6. Ten entries (`alone-adj` to `another-pron`; 822 of the pass done), a second panel round on four. New senses on `already-adv` (annoyed), `an-det` (*what an*), `and-conj` (surprising pair), `another-pron` (split in two); *among others* added. `crazy-adj` removed from `angry-adj`. Row for `way-n` (*along the way*) added. 143 decisions (126 applied, 17 rejected). Spend about US$0.90.
