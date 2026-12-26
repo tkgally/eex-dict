@@ -4191,3 +4191,7 @@ Run 20261226T040040Z-eut1i6. Ten entries (`alone-adj` to `another-pron`; 822 of 
 ## [2026-12-26] originality | run 1020
 
 Run 20261226T150538Z-0vk61x. Ten definitions sampled, searched as exact phrases and put to reviewer-b once: no exact match found, no "copied" call; 3 original, 7 generic overlap, 0 rewrites ([record](../reviews/originality/2026-12-26.md)). The `edge-n` sense 2 wording is close to a common general-dictionary formula for a blade edge, judged generic. No entries changed. Orphan branch `eut1i6` has no residue; prune line added. Spend US$0.01.
+
+## [2026-12-26] build | twelve phrasal verbs, dry up to get down to
+
+Run 20261226T150906Z-0vk61x: dry up, eat out, eat up, face up to, fight back, fill out, fit in, fix up, follow up, get along, get away with, get down to. New senses came from the panel (*eat it up*, *follow up with someone*, *get along* at a job). Disputed transcriptions: `face-up-to-phrv`, `get-down-to-phrv` (both varieties, the form of *to*). Five back-links placed by hand. 111 decisions (76 applied, 35 rejected), two rounds. Spend about US$0.91.
