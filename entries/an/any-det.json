@@ -46,9 +46,9 @@
   "senses": [
     {
       "n": 1,
-      "signpost": "in questions and negatives",
-      "definition": "used before a plural or uncountable noun in a question or a negative sentence for an amount or number that is not stated",
-      "explanation": "**Any** usually takes the place of **some** once a sentence becomes a question or a negative: *I have some time* becomes *Do you have any time?* and *I don't have any time*. It is also used after words with a negative idea, such as **without** and **hardly**: *I left without any money*. An offer or a request keeps **some** even though it looks like a question; the usage note below explains this and other exceptions.",
+      "signpost": "questions, negatives",
+      "definition": "used before a noun in a question, a negative sentence, or an *if* clause to talk about an amount, a number, or a thing that is not stated or may not exist",
+      "explanation": "**Any** usually takes the place of **some** once a sentence becomes a question or a negative: *I have some time* becomes *Do you have any time?* and *I don't have any time*. It is also used after words with a negative idea, such as **without** and **hardly**: *I left without any money*.",
       "grammar": {
         "countability": null,
         "transitivity": null,
@@ -75,12 +75,12 @@
           "pattern": null
         },
         {
-          "text": "There isn't any milk left in the fridge.",
+          "text": "Is there any chance you could help me tomorrow?",
           "note": null,
           "pattern": null
         },
         {
-          "text": "Is there any chance you could help me tomorrow?",
+          "text": "If you have any problems, please call me.",
           "note": null,
           "pattern": null
         }
@@ -107,14 +107,6 @@
         {
           "slug": "no-det",
           "note": null
-        },
-        {
-          "slug": "whatever-det",
-          "note": null
-        },
-        {
-          "slug": "any-pron",
-          "note": null
         }
       ],
       "subsenses": [],
@@ -131,7 +123,7 @@
       "n": 2,
       "signpost": "no matter which",
       "definition": "used before a noun to mean it does not matter which person, thing, or amount is chosen",
-      "explanation": "This **any** offers a completely free choice: *take any seat* means every seat is equally fine. It is common in a positive statement and also possible in a question: *Any doctor here can help you*.",
+      "explanation": "This **any** offers a completely free choice: *take any seat* means every seat is equally fine. It is most common in positive statements and offers.",
       "grammar": {
         "countability": null,
         "transitivity": null,
@@ -219,24 +211,13 @@
       "note": null
     }
   ],
-  "synonym_discrimination": {
-    "words": [
-      "any-det",
-      "some-det"
-    ],
-    "note": "**Some** is the normal choice in a positive statement, an offer, or a request: *I have some free time*; *Would you like some cake?* **Any** usually takes its place in a question or a negative statement: *Do you have any free time?* *I don't have any free time*. In a positive statement, **any** means it makes no difference which one: *Sit in any chair*."
-  },
-  "usage_note": "**Any** is the more usual choice after **if** in a real condition when the amount is still unknown (*If you need any help, let me know*); **some** is also possible there when the speaker already assumes there is something to give (*If you need some help, let me know*). In an offer or a request, **some** is usually kept even though the sentence looks like a question: *Would you like some coffee?* When **any** stands alone, without a noun (*I don't have any*), it is a pronoun and has its own entry: **[[any-pron|any]]** (pronoun).",
+  "synonym_discrimination": null,
+  "usage_note": "In an offer or a request, **some** is usually kept even though the sentence looks like a question: *Would you like some coffee?* In an *if* clause, **some** is also possible when the speaker assumes there is something to give: *If you need some help, let me know*.",
   "learner_errors": [
     {
       "incorrect": "I want any coffee.",
       "correct": "I want some coffee.",
       "note": "**Any** is not the normal choice in an ordinary positive statement about an amount; use **some**."
-    },
-    {
-      "incorrect": "Have you some questions?",
-      "correct": "Do you have any questions?",
-      "note": "In a real question, **any** takes the place of **some**."
     },
     {
       "incorrect": "I didn't see some problem with the plan.",
@@ -252,8 +233,8 @@
     }
   ],
   "adaptation": {
-    "semantic": "**Any** marks an unstated amount in a question or negative, and a free choice in a positive statement; many languages use one word for both, or none at all.",
-    "grammar": "**Any** usually shifts in from **some** when a sentence becomes a question or a negative: *I need some help* becomes *Do you need any help?* and *I don't need any help*. Some exceptions, such as offers and requests, keep **some**.",
+    "semantic": "In a positive statement, **any** means *no matter which*, so it usually cannot be translated with the word for *some*.",
+    "grammar": null,
     "culture": null,
     "false_friends": null,
     "pronunciation": null
@@ -261,7 +242,7 @@
   "l1": {},
   "provenance": {
     "created": "2026-09-16T15:47:44Z",
-    "modified": "2026-09-22T21:44:27Z",
+    "modified": "2026-12-27T03:28:19Z",
     "drafted_by": "anthropic/claude-sonnet-5",
     "run_id": "20260916T154500Z-dryrun",
     "reviews": [
@@ -304,6 +285,26 @@
         "ok": 33,
         "issues": 1,
         "blocking": 0
+      },
+      {
+        "run_id": "20261227T030551Z-wssxj7",
+        "role": "reviewer-a",
+        "model": "claude-cli/claude-sonnet-5-5",
+        "date": "2026-12-27",
+        "file": "reviews/20261227T030551Z-wssxj7/any-det.json",
+        "ok": 25,
+        "issues": 11,
+        "blocking": 4
+      },
+      {
+        "run_id": "20261227T030551Z-wssxj7",
+        "role": "reviewer-b",
+        "model": "google/gemini-4-argon",
+        "date": "2026-12-27",
+        "file": "reviews/20261227T030551Z-wssxj7/any-det.json",
+        "ok": 30,
+        "issues": 6,
+        "blocking": 3
       }
     ],
     "status": "reviewed",
