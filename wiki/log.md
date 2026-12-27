@@ -4219,3 +4219,7 @@ Run 20261227T035015Z-wssxj7, cycle 3. Twenty entries (`beach-n` to `bone-n`; 862
 ## [2026-12-27] build | twelve phrasal verbs, kick off to live on
 
 Run 20261227T041640Z-wssxj7, cycle 4, the run's last. Built kick off, kick out, knock down, knock out, knock over, lay down, lay off, lay out, let down, light up, line up, live on. The panel found missing senses (removing from a team, proving a claim wrong, lighting a cigarette, taking sides, letting air out of a tire). Twenty back-links placed by hand; one `edits.tsv` row added (`life-n`). All transcriptions verified. 116 decisions (98 applied, 18 rejected), two rounds. Spend about US$1.04.
+
+## [2026-12-27] closure | twelve phrasal verbs, lock up to pick out
+
+Run 20261227T150541Z-8fmykc, cycle 1. `closure` and `family` had nothing to claim; `crossref` gave lock up, log out, look through, look up to, meet up, miss out, mix up, note down, open up, pack up, pay off, pick out. The panel found missing senses (*computer locked up*, *mixing me up*, mixing food) and generic adaptation notes on nine entries, now removed. Second round on two. 24 back-links placed by hand. `look-up-to-phrv` transcriptions unverified, flagged. One `edits.tsv` row (`mix-v`). Spend about US$0.81.
