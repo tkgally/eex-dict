@@ -46,8 +46,8 @@
   "senses": [
     {
       "n": 1,
-      "signpost": "in questions and negatives",
-      "definition": "used alone, in place of a noun, in a question or a negative sentence for an amount or number that is not stated",
+      "signpost": "questions, negatives",
+      "definition": "used in place of a noun, alone or before **of**, in a question, a negative sentence, or an *if* clause for an amount or number that is not stated",
       "explanation": "**Any** as a pronoun stands for a noun already clear from context: *Do you need help? I don't need any*. Like the determiner, it usually replaces **some** once a sentence becomes a question or a negative, though an offer or a request often keeps **some** even in question form: *Would you like some?*",
       "grammar": {
         "countability": null,
@@ -65,22 +65,22 @@
       "pronunciation": null,
       "examples": [
         {
-          "text": "Do you have any left?",
-          "note": null,
-          "pattern": null
-        },
-        {
           "text": "I looked for cookies, but there weren't any.",
           "note": null,
           "pattern": null
         },
         {
-          "text": "Is there any I could borrow?",
+          "text": "Did any of you see it?",
           "note": null,
           "pattern": null
         },
         {
-          "text": "We don't have any right now.",
+          "text": "I haven't read any of these books.",
+          "note": null,
+          "pattern": null
+        },
+        {
+          "text": "Take some more if you need any.",
           "note": null,
           "pattern": null
         }
@@ -89,18 +89,15 @@
         {
           "type": "phrase",
           "items": [
-            "not any",
-            "hardly any"
+            "hardly any",
+            "any left",
+            "any of them"
           ]
         }
       ],
       "synonyms": [],
       "antonyms": [],
       "compare": [
-        {
-          "slug": "any-det",
-          "note": "**any** directly before a noun: *any questions*, compared with the pronoun use standing alone: *I don't have any*"
-        },
         {
           "slug": "some-pron",
           "note": null
@@ -119,8 +116,8 @@
     {
       "n": 2,
       "signpost": "no matter which",
-      "definition": "used without a following noun to mean it does not matter which one of a group",
-      "explanation": "This use offers a free choice among a group already mentioned. It can stand alone or be followed by **of** and the group named.",
+      "definition": "used to mean any one or any part of a group, no matter which",
+      "explanation": "This use offers a free choice among a group already mentioned.",
       "grammar": {
         "countability": null,
         "transitivity": null,
@@ -179,15 +176,49 @@
       "l1": {}
     }
   ],
-  "phrases": [],
+  "phrases": [
+    {
+      "sub_id": "if-any",
+      "text": "if any",
+      "definition": "used to say that there are probably very few or none at all",
+      "explanation": null,
+      "labels": {
+        "register": [],
+        "region": [],
+        "domain": [],
+        "currency": [],
+        "attitude": []
+      },
+      "examples": [
+        {
+          "text": "There are few mistakes in the report, if any.",
+          "note": null,
+          "pattern": null
+        },
+        {
+          "text": "What difference, if any, did it make?",
+          "note": null,
+          "pattern": null
+        }
+      ],
+      "adaptation": {
+        "semantic": null,
+        "grammar": null,
+        "culture": null,
+        "false_friends": null,
+        "pronunciation": null
+      },
+      "l1": {}
+    }
+  ],
   "word_family": [],
   "synonym_discrimination": null,
-  "usage_note": "**Any** directly before a noun is a determiner: **[[any-det|any]]** *questions* — a separate entry. As a pronoun, **any** is not directly followed by a noun; it stands on its own, or is followed by **of**: *any of the questions*, *I don't have any*.",
+  "usage_note": null,
   "learner_errors": [
     {
-      "incorrect": "Have you got some?",
-      "correct": "Have you got any?",
-      "note": "In an ordinary question about an unstated amount, **any** is the normal choice; **some** is more usual in a positive statement or a request such as *would you like some?*"
+      "incorrect": "I don't need some, thanks.",
+      "correct": "I don't need any, thanks.",
+      "note": "In a negative sentence, **any** is the normal choice."
     }
   ],
   "etymology": null,
@@ -207,7 +238,7 @@
   "l1": {},
   "provenance": {
     "created": "2026-09-19T03:38:54Z",
-    "modified": "2026-09-25T00:50:21Z",
+    "modified": "2026-12-27T03:33:17Z",
     "drafted_by": "anthropic/claude-sonnet-5",
     "run_id": "20260919T033309Z-kxdv7t",
     "reviews": [
@@ -249,6 +280,26 @@
         "file": "reviews/20260925T004259Z-i5xgxl/any-pron.json",
         "ok": 34,
         "issues": 0,
+        "blocking": 0
+      },
+      {
+        "run_id": "20261227T030551Z-wssxj7",
+        "role": "reviewer-a",
+        "model": "claude-cli/claude-sonnet-5-5",
+        "date": "2026-12-27",
+        "file": "reviews/20261227T030551Z-wssxj7/any-pron.json",
+        "ok": 27,
+        "issues": 11,
+        "blocking": 1
+      },
+      {
+        "run_id": "20261227T030551Z-wssxj7",
+        "role": "reviewer-b",
+        "model": "google/gemini-4-argon",
+        "date": "2026-12-27",
+        "file": "reviews/20261227T030551Z-wssxj7/any-pron.json",
+        "ok": 31,
+        "issues": 5,
         "blocking": 0
       }
     ],

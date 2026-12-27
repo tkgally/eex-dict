@@ -4203,3 +4203,7 @@ Run 20261226T152334Z-0vk61x. Caps and links clean. Back-links written by the too
 ## [2026-12-26] build | twelve entries, confront to go in
 
 Run 20261226T152730Z-0vk61x: confront, encounter, log (verbs), balloon, check-in (nouns), damn (adjective), break into, call out, get through, give away, give in, go in. All transcriptions verified. The panel found missing senses (*call out sick*, *give someone away*, *break into a conversation*, *get through a crowd*). Eleven back-links placed by hand. 109 decisions (82 applied, 27 rejected), two rounds. Spend about US$1.07.
+
+## [2026-12-27] review | coverage pass, answer to be
+
+Run 20261227T030551Z-wssxj7, cycle 1. Twenty entries (`answer-v` to `be-v`; 842 of the pass done), a second panel round on six. New senses on `answer-v`, `anything-pron`, `anyway-adv`, `app-n`, `around-prep`, `as-prep`, `at-prep`, `basic-adj`; `bathroom-n`'s toilet sense folded into a phrase *go to the bathroom*; new phrases on `any-pron`, `anybody-pron`, `anything-pron`, `apple-n`, `be-v`. Eight `edits.tsv` rows done. 237 decisions (218 applied, 19 rejected). Spend US$1.73. Orphan branch `0vk61x` has no residue; prune line added.
