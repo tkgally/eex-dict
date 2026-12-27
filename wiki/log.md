@@ -4207,3 +4207,7 @@ Run 20261226T152730Z-0vk61x: confront, encounter, log (verbs), balloon, check-in
 ## [2026-12-27] review | coverage pass, answer to be
 
 Run 20261227T030551Z-wssxj7, cycle 1. Twenty entries (`answer-v` to `be-v`; 842 of the pass done), a second panel round on six. New senses on `answer-v`, `anything-pron`, `anyway-adv`, `app-n`, `around-prep`, `as-prep`, `at-prep`, `basic-adj`; `bathroom-n`'s toilet sense folded into a phrase *go to the bathroom*; new phrases on `any-pron`, `anybody-pron`, `anything-pron`, `apple-n`, `be-v`. Eight `edits.tsv` rows done. 237 decisions (218 applied, 19 rejected). Spend US$1.73. Orphan branch `0vk61x` has no residue; prune line added.
+
+## [2026-12-27] build | eleven phrasal verbs, hand in to join in
+
+Run 20261227T033545Z-wssxj7. Built hand in, hand out, hang around, hang on, hang out, head out, heat up, help out, hold back, hold up, join in. *Happen to* was drafted and dropped on both reviewers' objection (covered by *happen*; queue row now `duplicate`). Added exception rows so *hang* phrasal verbs lose the execution note. 106 decisions (81 applied, 25 rejected), two rounds. Eleven back-links placed by hand. All transcriptions verified. Spend about US$1.09.
