@@ -4227,3 +4227,7 @@ Run 20261227T150541Z-8fmykc, cycle 1. `closure` and `family` had nothing to clai
 ## [2026-12-27] build | twelve phrasal verbs, look back to put in
 
 Run 20261227T152007Z-8fmykc, cycle 2. Built look back, make out, pass out, pay back, plan out, plug in, pop up, print out, pull off, pull out, pull up, put in. The panel found missing senses (*pull up weeds* and clothes, returning a kindness, *put in* salt, *toast popped up*) and generic adaptation notes on most entries, now removed. Second rounds on four or more. 18 back-links placed by hand. All transcriptions verified. Note for drafting: leave `adaptation.semantic` null unless it names a specific trap; the panel rejects "these senses are different verbs". Spend about US$1.23.
+
+## [2026-12-27] review | coverage pass, bored to cash
+
+Run 20261227T153644Z-8fmykc, cycle 3. Twenty entries (`bored-adj` to `cash-n`, band 1, last read before 2026-10-24; 882 of the pass done), a second round on `by-prep` and `born-adj`. Mostly notes repeating one fact in two to four fields, now single. New senses: `by-prep` (according to, unit, part held, alone), `born-adj` (ideas starting). Three `edits.tsv` rows added. 222 decisions, mostly applied. Spend about US$1.51.
