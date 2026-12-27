@@ -4223,3 +4223,7 @@ Run 20261227T041640Z-wssxj7, cycle 4, the run's last. Built kick off, kick out, 
 ## [2026-12-27] closure | twelve phrasal verbs, lock up to pick out
 
 Run 20261227T150541Z-8fmykc, cycle 1. `closure` and `family` had nothing to claim; `crossref` gave lock up, log out, look through, look up to, meet up, miss out, mix up, note down, open up, pack up, pay off, pick out. The panel found missing senses (*computer locked up*, *mixing me up*, mixing food) and generic adaptation notes on nine entries, now removed. Second round on two. 24 back-links placed by hand. `look-up-to-phrv` transcriptions unverified, flagged. One `edits.tsv` row (`mix-v`). Spend about US$0.81.
+
+## [2026-12-27] build | twelve phrasal verbs, look back to put in
+
+Run 20261227T152007Z-8fmykc, cycle 2. Built look back, make out, pass out, pay back, plan out, plug in, pop up, print out, pull off, pull out, pull up, put in. The panel found missing senses (*pull up weeds* and clothes, returning a kindness, *put in* salt, *toast popped up*) and generic adaptation notes on most entries, now removed. Second rounds on four or more. 18 back-links placed by hand. All transcriptions verified. Note for drafting: leave `adaptation.semantic` null unless it names a specific trap; the panel rejects "these senses are different verbs". Spend about US$1.23.
