@@ -4211,3 +4211,7 @@ Run 20261227T030551Z-wssxj7, cycle 1. Twenty entries (`answer-v` to `be-v`; 842 
 ## [2026-12-27] build | eleven phrasal verbs, hand in to join in
 
 Run 20261227T033545Z-wssxj7. Built hand in, hand out, hang around, hang on, hang out, head out, heat up, help out, hold back, hold up, join in. *Happen to* was drafted and dropped on both reviewers' objection (covered by *happen*; queue row now `duplicate`). Added exception rows so *hang* phrasal verbs lose the execution note. 106 decisions (81 applied, 25 rejected), two rounds. Eleven back-links placed by hand. All transcriptions verified. Spend about US$1.09.
+
+## [2026-12-27] review | coverage pass, beach to bone
+
+Run 20261227T035015Z-wssxj7, cycle 3. Twenty entries (`beach-n` to `bone-n`; 862 of the pass done), a second panel round on three. New or split senses on `before-prep`, `below-prep` (dignity sense replaced by lower position), `between-prep`, `behind-prep`, `blue-adj`; new phrases on `believe-v`, `bike-n`, `bird-n`, `blood-n`; *flesh and blood* moved to `flesh-n`; two `edits.tsv` rows done. 205 decisions (189 applied, 16 rejected). Spend about US$1.61.
