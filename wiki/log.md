@@ -4231,3 +4231,7 @@ Run 20261227T152007Z-8fmykc, cycle 2. Built look back, make out, pass out, pay b
 ## [2026-12-27] review | coverage pass, bored to cash
 
 Run 20261227T153644Z-8fmykc, cycle 3. Twenty entries (`bored-adj` to `cash-n`, band 1, last read before 2026-10-24; 882 of the pass done), a second round on `by-prep` and `born-adj`. Mostly notes repeating one fact in two to four fields, now single. New senses: `by-prep` (according to, unit, part held, alone), `born-adj` (ideas starting). Three `edits.tsv` rows added. 222 decisions, mostly applied. Spend about US$1.51.
+
+## [2026-12-27] build | eleven phrasal verbs, put out to set out
+
+Run 20261227T155620Z-8fmykc, cycle 4, the run's last. Built put out, put up with, reach out, rip off, roll up, rule out, run into, run over, save up, screw up, set out. *Rely on* marked duplicate of `rely-v`; `count-on-phrv` now points there. The panel found narrow definitions (*reach out* as simple contact) and a missing *roll up* "arrive". 20 back-links placed by hand. One `edits.tsv` row (`sleeve-n`). All transcriptions verified. Spend about US$0.80.
