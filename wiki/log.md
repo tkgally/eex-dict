@@ -4215,3 +4215,7 @@ Run 20261227T033545Z-wssxj7. Built hand in, hand out, hang around, hang on, hang
 ## [2026-12-27] review | coverage pass, beach to bone
 
 Run 20261227T035015Z-wssxj7, cycle 3. Twenty entries (`beach-n` to `bone-n`; 862 of the pass done), a second panel round on three. New or split senses on `before-prep`, `below-prep` (dignity sense replaced by lower position), `between-prep`, `behind-prep`, `blue-adj`; new phrases on `believe-v`, `bike-n`, `bird-n`, `blood-n`; *flesh and blood* moved to `flesh-n`; two `edits.tsv` rows done. 205 decisions (189 applied, 16 rejected). Spend about US$1.61.
+
+## [2026-12-27] build | twelve phrasal verbs, kick off to live on
+
+Run 20261227T041640Z-wssxj7, cycle 4, the run's last. Built kick off, kick out, knock down, knock out, knock over, lay down, lay off, lay out, let down, light up, line up, live on. The panel found missing senses (removing from a team, proving a claim wrong, lighting a cigarette, taking sides, letting air out of a tire). Twenty back-links placed by hand; one `edits.tsv` row added (`life-n`). All transcriptions verified. 116 decisions (98 applied, 18 rejected), two rounds. Spend about US$1.04.
