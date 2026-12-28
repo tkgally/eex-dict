@@ -33,6 +33,11 @@ jobs:
       - name: Build the site into docs/
         run: python3 tools/build_site.py --out docs
 
+      # sitemap.xml, for search engines; https://www.gally.net/sitemap.xml points to it. A failure here never stops a deploy.
+      - name: Sitemap
+        continue-on-error: true
+        run: python3 tools/make_sitemap.py docs https://www.gally.net/eex-dict/
+
       - name: Deploy to Cloudflare
         if: ${{ env.CLOUDFLARE_API_TOKEN != '' }}
         uses: cloudflare/wrangler-action@v3
