@@ -4243,3 +4243,7 @@ Run 20261228T030544Z-r1dzpr, cycle 1. Twenty entries (`cat-n` to `community-n`; 
 ## [2026-12-28] lint | hundred-and-thirty-third pass
 
 Run 20261228T033529Z-r1dzpr. Caps and links clean. Back-links written by the tool; nineteen `NO-SENSE` pairs placed by hand, one (`believe-v` from `feel-v` sense 6) left open as a poor synonym. Claim files pruned. Forty-two unbanded rows banded (US$0.007). The missing-senses report has about 1,500 lines, the backlog of the C1 audit. Precision unchanged; no switch-offs.
+
+## [2026-12-28] build | eleven entries, get together to settle down
+
+Run 20261228T033855Z-r1dzpr, cycle 3. Built get together, go into, come around, give out, head for, pull down, settle down (phrasal verbs), distribute, submit, log (noun), damn (adverb). *Crash into* drafted and dropped as covered by `crash-v` (queue row `duplicate`). The panel found missing senses (a number that goes into another, pulling down a score, feeling at home, *submit that*). Reviewers asked for marks on listed irregular forms; rejected. One `edits.tsv` row (`get-v`). 106 decisions (74 applied, 32 rejected), two rounds. Forty-six back-links placed by hand. Spend about US$1.05.
