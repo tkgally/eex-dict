@@ -4235,3 +4235,7 @@ Run 20261227T153644Z-8fmykc, cycle 3. Twenty entries (`bored-adj` to `cash-n`, b
 ## [2026-12-27] build | eleven phrasal verbs, put out to set out
 
 Run 20261227T155620Z-8fmykc, cycle 4, the run's last. Built put out, put up with, reach out, rip off, roll up, rule out, run into, run over, save up, screw up, set out. *Rely on* marked duplicate of `rely-v`; `count-on-phrv` now points there. The panel found narrow definitions (*reach out* as simple contact) and a missing *roll up* "arrive". 20 back-links placed by hand. One `edits.tsv` row (`sleeve-n`). All transcriptions verified. Spend about US$0.80.
+
+## [2026-12-28] review | coverage pass, cat to community
+
+Run 20261228T030544Z-r1dzpr, cycle 1. Twenty entries (`cat-n` to `community-n`; 902 of the pass done), a second panel round on six. Mostly facts repeated across fields, now stated once. New phrases on `cat-n`, `chance-n`, `chicken-n`, `choose-v`, `city-n`, `clock-n`; `chair-n` sense 2 now covers a department head. 206 decisions (187 applied, 19 rejected). Spend about US$1.89. Orphan branch `8fmykc` has no residue; prune line added.
