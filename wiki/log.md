@@ -4255,3 +4255,7 @@ Run 20261228T035422Z-r1dzpr, cycle 4, the run's last. Site built (5,587 entries,
 ## [2026-12-28] build | twelve phrasal verbs, settle for to stand up for
 
 Run 20261228T150538Z-xjo8pt, cycle 1. Built settle for, show off, shut down, sign in, sign out, sign up, sit up, sort out, speak up, stand by, stand out, stand up for. The panel found sign out's transitive use and a missing shut-down sense (stopping talk or a speaker); both fixed. Reviewer B again asked for hand marks on listed irregular forms; rejected. 74 decisions (56 applied, 18 rejected). `stand-up-for-phrv` transcriptions unverified (flag, curator line). Eight back-links placed by hand. Spend about US$0.66.
+
+## [2026-12-28] review | coverage pass, compare to danger
+
+Run 20261228T151810Z-xjo8pt, cycle 2. Twenty band-1 entries (`compare-v` to `danger-n`). Fixes mostly remove facts stated in two or three note fields, wrong synonyms (look/consider, model/copy, straight/correct), and add *could use something*, *holy cow*, a *couldn't* (impossible) subsense. 231 decisions (188 applied, 43 rejected). Queued `politically-correct-adj`. The new sense and phrases were not put to the panel again. Spend about US$1.34.
