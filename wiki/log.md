@@ -4259,3 +4259,7 @@ Run 20261228T150538Z-xjo8pt, cycle 1. Built settle for, show off, shut down, sig
 ## [2026-12-28] review | coverage pass, compare to danger
 
 Run 20261228T151810Z-xjo8pt, cycle 2. Twenty band-1 entries (`compare-v` to `danger-n`). Fixes mostly remove facts stated in two or three note fields, wrong synonyms (look/consider, model/copy, straight/correct), and add *could use something*, *holy cow*, a *couldn't* (impossible) subsense. 231 decisions (188 applied, 43 rejected). Queued `politically-correct-adj`. The new sense and phrases were not put to the panel again. Spend about US$1.34.
+
+## [2026-12-28] build | twelve phrasal verbs, start out to switch off
+
+Run 20261228T153833Z-xjo8pt, cycle 3. Built start out, stay away, stay out, stay up, stick out, stick to, stick with, stop by, stress out, stretch out, sum up, switch off. The panel found missing senses (stay up *not fall*, stretch out *make longer*, stay away from food) and a fused sense in stick with; all fixed. Both reviewers again asked for marks on listed irregular forms; rejected. 64 decisions (47 applied, 17 rejected). Seven back-links placed by hand. Spend about US$0.68.
