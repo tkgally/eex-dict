@@ -4263,3 +4263,7 @@ Run 20261228T151810Z-xjo8pt, cycle 2. Twenty band-1 entries (`compare-v` to `dan
 ## [2026-12-28] build | twelve phrasal verbs, start out to switch off
 
 Run 20261228T153833Z-xjo8pt, cycle 3. Built start out, stay away, stay out, stay up, stick out, stick to, stick with, stop by, stress out, stretch out, sum up, switch off. The panel found missing senses (stay up *not fall*, stretch out *make longer*, stay away from food) and a fused sense in stick with; all fixed. Both reviewers again asked for marks on listed irregular forms; rejected. 64 decisions (47 applied, 17 rejected). Seven back-links placed by hand. Spend about US$0.68.
+
+## [2026-12-28] closure | ten phrasal verbs and in.
+
+Run 20261228T154917Z-xjo8pt, cycle 4, the run's last (the `closure` and `family` sources were empty; `crossref` used). Built switch on, take down, take on, throw out, try out, turn in, walk away, wear out, wind up, wrap up, and `in-abbr`. *Take part* is a phrase under `part-n` (row `duplicate`). The panel found many missing senses, including the literal *walk away*; added without a second panel round. 72 decisions (54 applied, 18 rejected). Eight back-links placed by hand. Spend about US$0.60. `wind-up-phrv` inherits the inflection note of another *wind* from the exceptions table.
