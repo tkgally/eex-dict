@@ -4251,3 +4251,7 @@ Run 20261228T033855Z-r1dzpr, cycle 3. Built get together, go into, come around, 
 ## [2026-12-28] site | build and checks, all 79 pass
 
 Run 20261228T035422Z-r1dzpr, cycle 4, the run's last. Site built (5,587 entries, 4,661 headword pages) and checked at phone and desktop widths: 79 of 79 pass. No changes to the builder. No paid calls.
+
+## [2026-12-28] build | twelve phrasal verbs, settle for to stand up for
+
+Run 20261228T150538Z-xjo8pt, cycle 1. Built settle for, show off, shut down, sign in, sign out, sign up, sit up, sort out, speak up, stand by, stand out, stand up for. The panel found sign out's transitive use and a missing shut-down sense (stopping talk or a speaker); both fixed. Reviewer B again asked for hand marks on listed irregular forms; rejected. 74 decisions (56 applied, 18 rejected). `stand-up-for-phrv` transcriptions unverified (flag, curator line). Eight back-links placed by hand. Spend about US$0.66.
