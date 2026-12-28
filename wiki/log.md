@@ -4247,3 +4247,7 @@ Run 20261228T033529Z-r1dzpr. Caps and links clean. Back-links written by the too
 ## [2026-12-28] build | eleven entries, get together to settle down
 
 Run 20261228T033855Z-r1dzpr, cycle 3. Built get together, go into, come around, give out, head for, pull down, settle down (phrasal verbs), distribute, submit, log (noun), damn (adverb). *Crash into* drafted and dropped as covered by `crash-v` (queue row `duplicate`). The panel found missing senses (a number that goes into another, pulling down a score, feeling at home, *submit that*). Reviewers asked for marks on listed irregular forms; rejected. One `edits.tsv` row (`get-v`). 106 decisions (74 applied, 32 rejected), two rounds. Forty-six back-links placed by hand. Spend about US$1.05.
+
+## [2026-12-28] site | build and checks, all 79 pass
+
+Run 20261228T035422Z-r1dzpr, cycle 4, the run's last. Site built (5,587 entries, 4,661 headword pages) and checked at phone and desktop widths: 79 of 79 pass. No changes to the builder. No paid calls.
