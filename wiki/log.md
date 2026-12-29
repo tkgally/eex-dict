@@ -4275,3 +4275,7 @@ Run 20261229T030548Z-w247fi, cycle 1. Ten sampled fields: six original, four gen
 ## [2026-12-29] build | twelve entries, throw up to kg
 
 Run 20261229T030910Z-w247fi, cycle 2. Built throw up, tidy up, turn around, warm up and ATM, CEO, DIY, ft, GPS, HR, ID, kg. `bless you` and `never mind` rows marked duplicate, `e.g.` deferred (deny list, like `etc.`), `id` noun row duplicate of `id-abbr`. Added senses (build quickly, DIY before a noun, ft *featuring*) got a second panel round. 83 decisions (60 applied, 23 rejected). One `edits.tsv` row (`hand-n`). Spend about US$0.80.
+
+## [2026-12-29] review | coverage pass, dangerous to doubt
+
+Run 20261229T032139Z-w247fi, cycle 3. Twenty band-1 entries (`dangerous-adj` to `doubt-n`; 942 of the pass done). Mostly facts stated in two or three note fields and loose synonyms (girl/daughter, impossible/difficult, hang on/depend), removed with their mirrors. Added *top dog*; widened *in doubt* and *door*. Aux entries list no forms by design: reject that objection. 167 decisions (145 applied, 22 rejected). New wording not re-panelled. Spend about US$1.33. Run the panel in the background with a long timeout.
