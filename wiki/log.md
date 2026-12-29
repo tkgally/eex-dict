@@ -4271,3 +4271,7 @@ Run 20261228T154917Z-xjo8pt, cycle 4, the run's last (the `closure` and `family`
 ## [2026-12-29] originality | run 1040, nothing rewritten
 
 Run 20261229T030548Z-w247fi, cycle 1. Ten sampled fields: six original, four generic overlap. Reviewer B called two definitions copied (`speaker-n`, `shortage-n`), quoting our own text; search showed no such wording at the named sources. No entry changed. Spend US$0.008. Orphan branch `xjo8pt` has no residue; prune line added.
+
+## [2026-12-29] build | twelve entries, throw up to kg
+
+Run 20261229T030910Z-w247fi, cycle 2. Built throw up, tidy up, turn around, warm up and ATM, CEO, DIY, ft, GPS, HR, ID, kg. `bless you` and `never mind` rows marked duplicate, `e.g.` deferred (deny list, like `etc.`), `id` noun row duplicate of `id-abbr`. Added senses (build quickly, DIY before a noun, ft *featuring*) got a second panel round. 83 decisions (60 applied, 23 rejected). One `edits.tsv` row (`hand-n`). Spend about US$0.80.
