@@ -4267,3 +4267,7 @@ Run 20261228T153833Z-xjo8pt, cycle 3. Built start out, stay away, stay out, stay
 ## [2026-12-28] closure | ten phrasal verbs and in.
 
 Run 20261228T154917Z-xjo8pt, cycle 4, the run's last (the `closure` and `family` sources were empty; `crossref` used). Built switch on, take down, take on, throw out, try out, turn in, walk away, wear out, wind up, wrap up, and `in-abbr`. *Take part* is a phrase under `part-n` (row `duplicate`). The panel found many missing senses, including the literal *walk away*; added without a second panel round. 72 decisions (54 applied, 18 rejected). Eight back-links placed by hand. Spend about US$0.60. `wind-up-phrv` inherits the inflection note of another *wind* from the exceptions table.
+
+## [2026-12-29] originality | run 1040, nothing rewritten
+
+Run 20261229T030548Z-w247fi, cycle 1. Ten sampled fields: six original, four generic overlap. Reviewer B called two definitions copied (`speaker-n`, `shortage-n`), quoting our own text; search showed no such wording at the named sources. No entry changed. Spend US$0.008. Orphan branch `xjo8pt` has no residue; prune line added.
