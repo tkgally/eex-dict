@@ -4279,3 +4279,7 @@ Run 20261229T030910Z-w247fi, cycle 2. Built throw up, tidy up, turn around, warm
 ## [2026-12-29] review | coverage pass, dangerous to doubt
 
 Run 20261229T032139Z-w247fi, cycle 3. Twenty band-1 entries (`dangerous-adj` to `doubt-n`; 942 of the pass done). Mostly facts stated in two or three note fields and loose synonyms (girl/daughter, impossible/difficult, hang on/depend), removed with their mirrors. Added *top dog*; widened *in doubt* and *door*. Aux entries list no forms by design: reject that objection. 167 decisions (145 applied, 22 rejected). New wording not re-panelled. Spend about US$1.33. Run the panel in the background with a long timeout.
+
+## [2026-12-29] build | twelve entries, km to beneath
+
+Run 20261229T034510Z-w247fi, cycle 4, the run's last. Built km, m, Ms., St., URL, whichever (determiner, pronoun), certain (pronoun), amid, anti, as to, beneath. `lab` and `photo` abbr rows duplicate their noun entries. *Beneath the surface* placed under `surface-n`. `url-abbr` British disputed (curator line). Note: `tools/entry_path.py` shards one-letter headwords (`m/`), so build paths with it. 48 decisions (43 applied, 5 rejected). Spend about US$0.57. Lint is due next run.
