@@ -4291,3 +4291,7 @@ Run 20261230T150557Z-tkwq3v. Caps and links clean. The tool wrote back-links in 
 ## [2026-12-30] review | coverage pass, doubt to egg
 
 Run 20261230T150950Z-tkwq3v, cycle 2. Twenty band-1 entries (`doubt-v` to `egg-n`; 962 of the pass done). Mostly one fact stated in two or three note fields, loose cross-references (removed with mirrors), and missing uses: *could easily* (very possibly), *as early as*, *economies of scale*, *turn a deaf ear*, *wet behind the ears*, *spare no effort* (the one `edits.tsv` row, done). Corn *ear* tried as a sense, rejected by the second panel round as a homograph; `edits.tsv` row for `ear-n-2`. 233 decisions (187 applied, 46 rejected). Spend about US$1.56.
+
+## [2026-12-30] build | eleven entries, come to to assuming
+
+Run 20261230T153116Z-tkwq3v, cycle 3. Built come to, come by, keep away, keep out (phrasal verbs), damn (verb), distribution, kilo, owing to, pending, pro, assuming. *Far from* is a phrase under `far-adv` (row `duplicate`). The panel asked for meanings of *come to* that `come-v` already holds; rejected. Added senses (damn *show guilt*, keep away *not use*). `owing-to-prep` disputed, `come-to-phrv` unverified (curator lines). 64 decisions (40 applied, 24 rejected), two rounds. Six back-links placed by hand. Spend about US$0.71.
