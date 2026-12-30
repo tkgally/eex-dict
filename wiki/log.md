@@ -2,10 +2,6 @@
 
 *Append-only, newest first. Each header is two hashes, a space, the date in square brackets (YYYY-MM-DD), then `<operation> | <title>`. At most 200 words per entry.*
 
-## [2026-12-30] lint | hundred-and-thirty-fourth pass
-
-Run 20261230T150557Z-tkwq3v. Caps and links clean. The tool wrote back-links in three entries; ten `NO-SENSE` pairs placed by hand, one (`believe-v` from `feel-v` sense 6) left open again as a poor synonym. One claim file pruned. Twenty-two unbanded rows banded by the panel (US$0.0045, no wide splits) and set pending. One `edits.tsv` row (`join-in-phrv` names a ruled-out target; the other two ruled-out references already had rows). Seven promised entries have no queue row, as before. 317 definitions use their own headword, left to reviews. Reviewer precision unchanged; no switch-offs.
-
 ## [2026-12-25] lint | hundred-and-thirty-first pass
 
 Run 6x4z0k cycle 4, the run's last. Caps and links clean. Back-links written in three entries; three `NO-SENSE` pairs placed by hand. Claim files pruned. Eleven unbanded rows banded by the panel (US$0.003) and set pending. Seven promised entries still have no queue row (mostly homographs already in `edits.tsv`). 318 definitions use their own headword, left to reviews. Reviewer precision unchanged; no switch-offs.
@@ -4287,3 +4283,7 @@ Run 20261229T032139Z-w247fi, cycle 3. Twenty band-1 entries (`dangerous-adj` to 
 ## [2026-12-29] build | twelve entries, km to beneath
 
 Run 20261229T034510Z-w247fi, cycle 4, the run's last. Built km, m, Ms., St., URL, whichever (determiner, pronoun), certain (pronoun), amid, anti, as to, beneath. `lab` and `photo` abbr rows duplicate their noun entries. *Beneath the surface* placed under `surface-n`. `url-abbr` British disputed (curator line). Note: `tools/entry_path.py` shards one-letter headwords (`m/`), so build paths with it. 48 decisions (43 applied, 5 rejected). Spend about US$0.57. Lint is due next run.
+
+## [2026-12-30] lint | hundred-and-thirty-fourth pass
+
+Run 20261230T150557Z-tkwq3v. Caps and links clean. The tool wrote back-links in three entries; ten `NO-SENSE` pairs placed by hand, one (`believe-v` from `feel-v` sense 6) left open again as a poor synonym. One claim file pruned. Twenty-two unbanded rows banded by the panel (US$0.0045, no wide splits) and set pending. One `edits.tsv` row (`join-in-phrv` names a ruled-out target; the other two ruled-out references already had rows). Seven promised entries have no queue row, as before. 317 definitions use their own headword, left to reviews. Reviewer precision unchanged; no switch-offs.
