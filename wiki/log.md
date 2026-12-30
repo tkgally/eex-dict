@@ -4287,3 +4287,7 @@ Run 20261229T034510Z-w247fi, cycle 4, the run's last. Built km, m, Ms., St., URL
 ## [2026-12-30] lint | hundred-and-thirty-fourth pass
 
 Run 20261230T150557Z-tkwq3v. Caps and links clean. The tool wrote back-links in three entries; ten `NO-SENSE` pairs placed by hand, one (`believe-v` from `feel-v` sense 6) left open again as a poor synonym. One claim file pruned. Twenty-two unbanded rows banded by the panel (US$0.0045, no wide splits) and set pending. One `edits.tsv` row (`join-in-phrv` names a ruled-out target; the other two ruled-out references already had rows). Seven promised entries have no queue row, as before. 317 definitions use their own headword, left to reviews. Reviewer precision unchanged; no switch-offs.
+
+## [2026-12-30] review | coverage pass, doubt to egg
+
+Run 20261230T150950Z-tkwq3v, cycle 2. Twenty band-1 entries (`doubt-v` to `egg-n`; 962 of the pass done). Mostly one fact stated in two or three note fields, loose cross-references (removed with mirrors), and missing uses: *could easily* (very possibly), *as early as*, *economies of scale*, *turn a deaf ear*, *wet behind the ears*, *spare no effort* (the one `edits.tsv` row, done). Corn *ear* tried as a sense, rejected by the second panel round as a homograph; `edits.tsv` row for `ear-n-2`. 233 decisions (187 applied, 46 rejected). Spend about US$1.56.
