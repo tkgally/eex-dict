@@ -4295,3 +4295,7 @@ Run 20261230T150950Z-tkwq3v, cycle 2. Twenty band-1 entries (`doubt-v` to `egg-n
 ## [2026-12-30] build | eleven entries, come to to assuming
 
 Run 20261230T153116Z-tkwq3v, cycle 3. Built come to, come by, keep away, keep out (phrasal verbs), damn (verb), distribution, kilo, owing to, pending, pro, assuming. *Far from* is a phrase under `far-adv` (row `duplicate`). The panel asked for meanings of *come to* that `come-v` already holds; rejected. Added senses (damn *show guilt*, keep away *not use*). `owing-to-prep` disputed, `come-to-phrv` unverified (curator lines). 64 decisions (40 applied, 24 rejected), two rounds. Six back-links placed by hand. Spend about US$0.71.
+
+## [2026-12-30] build | twelve entries, considering to alternate
+
+Run 20261230T154230Z-tkwq3v, cycle 4, the run's last. Built considering, given, only, provided (conjunctions), accelerate, accommodate, administer, air, alert, align, allocate, alternate (verbs). Reviewers objected to *usually passive* on verbs whose examples were active, and to conjunction examples that were really preposition uses; fixed. `accelerate-v` American disputed (curator line). One `edits.tsv` row (`near-prep` names a ruled-out target). 76 decisions (68 applied, 8 rejected), two rounds. Eight back-links placed by hand. Spend about US$0.83.

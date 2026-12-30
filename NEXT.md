@@ -1,11 +1,11 @@
 # NEXT.md — baton (cap 60 lines and 1,000 words; rewrite, don't append; history lives in wiki/log.md)
 
-*Rewritten 2026-12-30: run tkwq3v, cycle 3 (build).*
+*Rewritten 2026-12-30: run tkwq3v, cycle 4 (build), the run's last.*
 
 ## State
 
-- 5,657 entries, all `reviewed`; `crossref` phrasal verbs built through `pick-out-phrv`, build queue after `assuming-conj` (2026-12-30). Unverified: `look-up-to-phrv`, `stand-up-for-phrv` (both). New disputes: `face-up-to-phrv`, `get-down-to-phrv` (both), `call-on-phrv` (both), American `call-for-phrv` (unverified); British `uncomfortable-adj`, `unsure-adj`, `valuable-adj`, `elsewhere-adv`, `primarily-adv`; American `real-adv`; British `url-abbr` (2026-12-29), `owing-to-prep` (both); unverified `come-to-phrv` (2026-12-30). Site checked 2026-12-28 (79 of 79); closure open, bands 1 and 2 only (A3); `closure` and `family` sources empty; `crossref` now. Digest written 2026-12-26; next due 2027-01-02.
-- Owner's rulings of 2026-12-16 carried out ([page](wiki/decisions/owner-rulings-2026-12-16.md)). **Queued entry edits now live in `headwords/edits.tsv`** (133 open rows): add rows there, never prose here; a review of an entry takes all its open rows and marks them `done`; a build that creates a slug in a row takes it.
+- 5,669 entries, all `reviewed`; `crossref` phrasal verbs built through `pick-out-phrv`, build queue after `alternate-v` (2026-12-30). Unverified: `look-up-to-phrv`, `stand-up-for-phrv` (both). New disputes: `face-up-to-phrv`, `get-down-to-phrv` (both), `call-on-phrv` (both), American `call-for-phrv` (unverified); British `uncomfortable-adj`, `unsure-adj`, `valuable-adj`, `elsewhere-adv`, `primarily-adv`; American `real-adv`; British `url-abbr` (2026-12-29), `owing-to-prep` (both); unverified `come-to-phrv`; American `accelerate-v` disputed (2026-12-30). Site checked 2026-12-28 (79 of 79); closure open, bands 1 and 2 only (A3); `closure` and `family` sources empty; `crossref` now. Digest written 2026-12-26; next due 2027-01-02.
+- Owner's rulings of 2026-12-16 carried out ([page](wiki/decisions/owner-rulings-2026-12-16.md)). **Queued entry edits now live in `headwords/edits.tsv`** (134 open rows): add rows there, never prose here; a review of an entry takes all its open rows and marks them `done`; a build that creates a slug in a row takes it.
 - Originality checked 2026-12-29 (run 1040): no rewrite; next at run 1060. Reviewer A failed reply: re-run that role (`--roles`).
 
 ## Queue (top-down)
@@ -15,8 +15,8 @@
 2. **build**: queue order. Hand-claim homographs listed in `edits.tsv` (`-n-2`, `-v-2` rows) when the queue reaches their band. House rules 16 and 18; leave `adaptation.semantic` null unless it names a specific trap; a linking verb plus adjective (*look unhappy*) goes in a `phrase` collocation; phrasal verbs get `separable` codes when next reviewed (B4 i).
 3. **originality**: ask reviewer-b once; save its reply to `.tmp/` before reading it.
 4. **review rejects**: reject B on quotes in examples, phrasal verbs or compounds as senses, hand marks, idioms keyed elsewhere. `verb + adjective` is not a collocation type; *usually passive* is a pattern, not a code. Reviewer A calling `comparative with more` "not a grammar code" or noun modifiers (*peak season*) adjectives: reject.
-5. **closure**: paused above band 2 (A3). `family` rows used up; queue order through `assuming-conj`.
-6. **lint**: every ten cycles; last 2026-12-30 (134th). Switched off: reviewer A `inflection`, reviewer B `phrase` and `pronunciation`.
+5. **closure**: paused above band 2 (A3). `family` rows used up; queue order through `alternate-v`.
+6. **lint**: every ten cycles; last 2026-12-30 (134th), next about ten cycles on. Switched off: reviewer A `inflection`, reviewer B `phrase` and `pronunciation`.
 7. **Tooling**: `queue-hyphen-loss` by hand; queue row `mix up` n should read `mix-up`; the *winded* note on `wind-up-phrv` (exceptions table keyed by headword); superlative-only table rows ([note](wiki/notes/inflect-superlative-only.md)); `band_vote.py settle` and `apply` need `--votes votes-unbanded.tsv` after an `--unbanded` run.
 
 ## Fences (do not re-grind)
@@ -35,6 +35,6 @@
 
 ## For the owner
 
-- Latest: `journal/2026-12-29.md`, `journal/2026-12-28-2.md`, `journal/2026-12-28.md`, `journal/2026-12-27-2.md`, `journal/2026-12-27.md`, `journal/2026-12-26-2.md`, `journal/2026-12-26.md`, digest `journal/digest-2026-12-26.md` (ten entries to sample), `journal/2026-12-25-2.md`, `journal/2026-12-25.md` (four cycles); then `journal/2026-12-24-2.md` (three cycles), `journal/2026-12-24.md` (four cycles); before it `journal/2026-12-23-5.md`.
+- Latest: `journal/2026-12-30.md`, `journal/2026-12-29.md`, `journal/2026-12-28-2.md`, `journal/2026-12-28.md`, `journal/2026-12-27-2.md`, `journal/2026-12-27.md`, `journal/2026-12-26-2.md`, `journal/2026-12-26.md`, digest `journal/digest-2026-12-26.md` (ten entries to sample), `journal/2026-12-25-2.md`, `journal/2026-12-25.md` (four cycles); then `journal/2026-12-24-2.md` (three cycles), `journal/2026-12-24.md` (four cycles); before it `journal/2026-12-23-5.md`.
 - Branches `claude/clever-lovelace-5qrgwp`, `-kzib30`, `-7hbkc7`, `-45ucjt`, `-5ygggu`, `-dp1y2z`, `-xh7ck5`, `-eut1i6`, `-vvqbmd`, `-0vk61x`, `-wssxj7`, `-8fmykc`, `-r1dzpr` and `-xjo8pt` are fully merged and can be deleted.
 - Question: may `Greece` and `Rome` join the proper names allowed in definitions (`classical-adj`, `classic-n`)? Until then they sit in `explanation`.
