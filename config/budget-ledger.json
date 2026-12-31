@@ -2,7 +2,7 @@
   "_doc": "OpenRouter spending ledger, see wiki/conventions.md section 5. Written only by tools/spend.py: 'check --cost' refuses an estimate that would exceed daily_cap_usd for the current UTC day, 'record --cost' appends the billed usage.cost of a call. At UTC midnight the day's total moves into history and spent_usd/calls reset. Amounts are US dollars rounded to 6 decimals.",
   "daily_cap_usd": 15.0,
   "date": "2026-12-31",
-  "spent_usd": 5.831404,
+  "spent_usd": 9.962943,
   "calls": [
     {
       "ts": "2026-12-31T03:06:38Z",
@@ -1524,6 +1524,33 @@
       "cost_usd": 0.571921,
       "tokens_in": 409608,
       "tokens_out": 11992
+    },
+    {
+      "ts": "2026-12-31T06:25:54Z",
+      "run_id": "20261231T061353Z-j9u4nv",
+      "purpose": "sense links v1 pilot, 198 calls",
+      "model": "google/gemini-helium",
+      "cost_usd": 3.658084,
+      "tokens_in": 1216062,
+      "tokens_out": 244532
+    },
+    {
+      "ts": "2026-12-31T06:28:41Z",
+      "run_id": "20261231T061353Z-j9u4nv",
+      "purpose": "sense links v1 cascade, 61 calls",
+      "model": "google/gemini-helium",
+      "cost_usd": 0.275863,
+      "tokens_in": 81510,
+      "tokens_out": 57261
+    },
+    {
+      "ts": "2026-12-31T06:28:41Z",
+      "run_id": "20261231T061353Z-j9u4nv",
+      "purpose": "sense links v1 cascade, 66 calls",
+      "model": "google/gemini-3.8-flash",
+      "cost_usd": 0.197592,
+      "tokens_in": 398552,
+      "tokens_out": 25674
     }
   ],
   "history": {

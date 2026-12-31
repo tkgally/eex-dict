@@ -49,10 +49,36 @@ Gemini and Terra both answered "none fits" for 16 of the 2,866 words. Read by ha
 - The cost is what was billed, scaled up by words. Definitions and notes would roughly double it.
 - Half-price batch endpoints exist for both models and were not tried.
 
+## Follow-up: Gemini Helium (same day)
+
+*The owner asked whether `google/gemini-helium` is more accurate and what it would cost. Spend: US$4.13.*
+
+**Answer.** Yes: about 99.5 percent right against 98.6 for Gemini 3.8 Flash, which is roughly 1,400 wrong links in all examples instead of 3,800. All examples would cost about US$76 at the half-price "flex" tier.
+
+On 320 words the best arms are only a few words apart, so `blind.py` compares them on all 2,866. The five arms gave the same answer for all but 202 of the other 2,546 words. The session ruled on those 202 from a sheet with the answers shuffled and no model names, before scoring.
+
+| Arm | Wrong of 2,866 | Right | US$, list price | US$, flex |
+|---|---|---|---|---|
+| Gemini Helium, medium effort | 15 | **99.5%** | 152.68 | 76 |
+| Two cheap models, Helium for the disputes (below) | 20 | 99.3% | not run | 53 |
+| Gemini Helium, low effort | 22 | 99.2% | 123.11 | 62 |
+| GPT-6.1 Terra | 36 | 98.7% | 54.34 | not tried |
+| Gemini 3.8 Flash, low effort | 40 | 98.6% | 36.95 | 19 |
+| Gemini Helium, minimal effort | 48 | 98.3% | 71.81 | 36 |
+
+- **Helium needs its reasoning.** At minimal effort it is no better than Flash.
+- **Helium notices gaps better.** At medium effort it gave a wrong sense where none fits twice; Flash did so nine times outside the 320.
+- **Flex works.** `cascade.py` sent real calls with `service_tier: flex`; they were billed at exactly half the list price and answered in 5 to 16 seconds. One Flash entry of 40 came back incomplete and would need a second call. The flex figures for Helium over all words are half the list-price bill, not a separate run.
+- **The mixed scheme.** Gemini 3.8 Flash and GPT-6 Luna answer every word; Helium (medium) decides only the 306 of 2,866 where they differ. It saves about US$23 and needs three models and two passes.
+
+**Recommendation.** Helium at medium effort, flex tier, for everything: the fewest errors and the simplest to run. For new entries it is about 1.3 cents each.
+
+**Limits.** Words on which all five arms agree were taken as right, so every percentage is slightly high. The rulings accept any defensible sense. The top three rows are too close to rank with confidence. Helium's lead over Flash is not chance (words only one of them got wrong: 34 to 9 at medium effort, 33 to 15 at low; sign test p = 0.0002 and 0.013).
+
 ## Before a full pass
 
 1. Offer the single word's senses beside a multi-word match (the *come to* error).
 2. Decide where the choices are stored and how they follow a renumbered, added, or reworded sense.
 3. Add the site's side: a pop-up for one sense, and no link where nothing fits.
 
-Files: `sample.json`, `gold.json`, `answers.json` (each arm's answers to the 320 words), `results.json`. The full replies stay in `.tmp/`; `run.py` reproduces them. The verdict for the wiki is [the note](../../wiki/notes/sense-links-v1.md).
+Files: `sample.json`, `gold.json`, `answers.json` (each arm's answers to the 320 words), `results.json`, `disputed.json` (the 202 words of the follow-up; the rulings are in `blind.py`). The full replies stay in `.tmp/`; `run.py` reproduces them. The verdict for the wiki is [the note](../../wiki/notes/sense-links-v1.md).
