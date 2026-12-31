@@ -487,12 +487,31 @@
     return preview;
   }
 
-  function renderPayload(d, a) {
-    var html = '';
+  /* The one meaning a link names in data-s ("country-n#3", "temper-n~keep-your-temper"), or null. */
+  function chosenMeaning(d, a) {
+    var m = /^([^#~]+)([#~])(.+)$/.exec(a.getAttribute('data-s') || '');
+    if (!m) { return null; }
     var entries = d.e || [];
     for (var i = 0; i < entries.length; i++) {
       var en = entries[i];
-      html += '<p><span class="preview-hw">' + escapeHtml(d.w) + '</span>' +
+      if (en.s !== m[1]) { continue; }
+      if (m[2] === '~') {
+        var ph = (en.ph || {})[m[3]];
+        return ph ? { w: ph[0], hn: 1, pos: 'phrase', d: ph[1] } : null;
+      }
+      var text = (en.m || {})[m[3]];
+      return text ? { w: d.w, hn: en.hn, pos: en.pos, d: text } : null;
+    }
+    return null;
+  }
+
+  function renderPayload(d, a) {
+    var html = '';
+    var one = chosenMeaning(d, a);
+    var entries = one ? [one] : (d.e || []);
+    for (var i = 0; i < entries.length; i++) {
+      var en = entries[i];
+      html += '<p><span class="preview-hw">' + escapeHtml(en.w || d.w) + '</span>' +
         (en.hn > 1 ? '<sup>' + en.hn + '</sup>' : '') +
         '<span class="preview-pos">' + escapeHtml(en.pos || '') + '</span> ' +
         escapeHtml(en.d || '') + '</p>';

@@ -51,6 +51,7 @@
 - [notes-discipline](decisions/notes-discipline.md) — ruling B2: note fields null by default, one fact one field, real learner errors only, adaptation notes name a trap, fix all copies, a validator warning for overlapping prose fields.
 - [consistency-rules](decisions/consistency-rules.md) — ruling B4: `separable`/`inseparable` codes for phrasal verbs, *look forward to* is transitive; lint reports of promised entries and circular definitions; the IPA house form (no period beside a stress mark) and the one script allowed to move periods.
 - [cross-reference-display](decisions/cross-reference-display.md) — rulings C1 to C3: no fallback back-links, ruled-out targets refused, the audit; missing targets muted or hidden on the site; display forms keep hyphens and periods.
+- [sense-links](decisions/sense-links.md) — the pop-up of a word in an example shows the one meaning a model chose; how choices are stored, re-asked, and paid for; words and senses it finds missing go on the to-do lists.
 - [word-links](decisions/word-links.md) — ruling C4: every word with an entry stays linked except the closed list `no_link_words` (39 words); word links out of the Tab order.
 - [reviewer-house-rules](decisions/reviewer-house-rules.md) — rulings B1, E1, E2: a house-rules file for both reviewers, the required `coverage` and example-fit checks, the reviewer-b trial rule, the coverage pass, and the second-round review order.
 - [process-overhead](decisions/process-overhead.md) — rulings E3 and E5: lint every ten runs, originality every twenty; `NEXT.md` capped at 1,000 words; one journal per run with a section per cycle; a weekly digest; nothing depends on the run schedule.
@@ -62,7 +63,7 @@
 
 - [pronunciation-model-test-v1](notes/pronunciation-model-test-v1.md) — the experiment result: model transcriptions against the CMU dictionary, the amended normalization, the adopted two-vote rule.
 - [decision-models-v1](notes/decision-models-v1.md) — sixteen OpenRouter decision models on eight checking tasks: where they match the reviewer, where they fail, two real-data pilots.
-- [sense-links-v1](notes/sense-links-v1.md) — pilot: a model chooses the sense a word link shows; 99.5 percent right at about US$76 for all examples (98.6 at US$19); waits for the owner's ruling.
+- [sense-links-v1](notes/sense-links-v1.md) — pilot: a model chooses the sense a word link shows; 99.5 percent right at about US$76 for all examples (98.6 at US$19); adopted ([sense-links](decisions/sense-links.md)).
 - [routine-dry-run-v1](notes/routine-dry-run-v1.md) — a Sonnet-class dry run of the Routine prompt: what worked, what the prompt got wrong, what changed.
 - [inflection-exceptions-check](notes/inflection-exceptions-check.md) — the two-model check of the inflection exceptions table: what was applied and what was rejected.
 - [seed-set-drafting](notes/seed-set-drafting.md) — how the seed set was drafted and the judgment calls the drafters flagged.

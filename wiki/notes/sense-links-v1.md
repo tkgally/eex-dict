@@ -1,6 +1,6 @@
 # Sense links v1: result
 
-*Owner-requested pilot, 2026-12-31. Report, sample, key, and answers: [experiments/sense-links-v1](../../experiments/sense-links-v1/README.md). Nothing here changes the pipeline or the site; a full pass waits for the owner's ruling.*
+*Owner-requested pilot, 2026-12-31. Report, sample, key, and answers: [experiments/sense-links-v1](../../experiments/sense-links-v1/README.md). Adopted the same day.*
 
 **The problem.** The pop-up on a linked word shows sense 1 of every entry with that spelling. On 320 random words of example sentences it shows only the right meaning for 42 percent, the right one among others for 32, a wrong one for 22, and no link for 3 (the form belongs to two headwords).
 
@@ -22,4 +22,4 @@
 
 **Follow-up the same day: Gemini Helium.** Compared on all 2,866 words, with the 202 disputed ones judged blind: medium effort 99.5 percent right, low effort 99.2, against 98.6 for Gemini 3.8 Flash. OpenRouter's `service_tier: flex` halves the price, checked with real calls: about US$76 for all examples at medium effort, US$62 at low, US$19 for Flash. Recommended: Helium, medium, flex.
 
-**Needs the owner.** Who may write the choices (model chooses, script records, as with bands); an exception to the 40-entry cap for the backfill; examples only, or definitions and notes too (about twice the cost).
+**Ruling, 2026-12-31:** go ahead with Helium for all example sentences ([sense-links](../decisions/sense-links.md)).

@@ -56,6 +56,7 @@ from urllib.parse import quote, urlsplit
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import eexlib  # noqa: E402
+import link_senses  # noqa: E402
 import link_words  # noqa: E402
 
 SITE_NAME = "TKG English Learner's Dictionary"
@@ -444,6 +445,8 @@ class Builder:
             if isinstance(old, str) and isinstance(new, str) and old not in self.redirects:
                 self.redirects[old] = new
         self.index = link_words.build_index(entries)
+        self.targets = link_senses.Targets(entries)
+        self.chosen = {}            # slug -> its stored sense links (links/), read when its page is rendered
         self.display_map = eexlib.queue_display_map(eexlib.load_queue_rows(self.root))
         for e in entries:
             if e.get("pos") == "phrv":
@@ -523,8 +526,13 @@ class Builder:
         return self.index.link(text, slug, base)
 
     def example_prose(self, text, slug, base):
-        """An example sentence: linked like prose, with the entry's own headword marked (wiki/decisions/inline-markup.md)."""
-        return self.index.link(text, slug, base, mark_self=True)
+        """An example sentence: the entry's own headword marked (wiki/decisions/inline-markup.md), and each word
+        linked to the one meaning chosen for it (wiki/decisions/sense-links.md); a word with no current choice
+        is linked like prose."""
+        if slug not in self.chosen:
+            self.chosen = {slug: link_senses.load_links(slug, self.root)}
+        choices = link_senses.current_choices(self.chosen[slug].get(link_senses.digest(text)), self.targets)
+        return self.index.link(text, slug, base, mark_self=True, choices=choices)
 
     def pos_label(self, code):
         return (self.vocab.get("pos", {}).get(code) or {}).get("label") or code
@@ -765,7 +773,8 @@ class Builder:
             letter = sub.get("letter") or ""
             sub_head = '<span class="subsense-letter">%s</span><span class="def">%s</span>' % (
                 esc(letter), self.prose(sub.get("definition", ""), slug, base))
-            subs.append('<li class="subsense"><p class="def-line">%s</p>%s</li>' % (sub_head, self.render_sense_body(sub, slug, base, context=e)))
+            sub_id = ' id="%s%s"' % (esc(sense_id), esc(letter)) if sense_id and letter else ""
+            subs.append('<li class="subsense"%s><p class="def-line">%s</p>%s</li>' % (sub_id, sub_head, self.render_sense_body(sub, slug, base, context=e)))
         if subs:
             body.append('<ol class="subsenses">%s</ol>' % "".join(subs))
         title = "For translators (sense %s)" % n if n else "For translators"
@@ -951,8 +960,16 @@ class Builder:
         payload = {"w": group["display"], "e": []}
         for e in group["entries"]:
             first = (e.get("senses") or [{}])[0]
-            payload["e"].append({"s": e["slug"], "pos": self.pos_label(e.get("pos")),
-                                 "hn": int(e.get("homograph") or 1), "d": plain_prose(first.get("definition", ""))})
+            item = {"s": e["slug"], "pos": self.pos_label(e.get("pos")),
+                    "hn": int(e.get("homograph") or 1), "d": plain_prose(first.get("definition", ""))}
+            # "m": every meaning by its number ("3", "2a"); "ph": every phrase as [text, meaning].  A link with
+            # data-s shows the one it names; any other link shows "d" of every entry.
+            meanings = {tid[len(e["slug"]):]: plain_prose(text) for tid, text in link_senses.target_texts(e)}
+            item["m"] = {k[1:]: v for k, v in meanings.items() if k[0] == "#"}
+            phrases = {ph.get("sub_id"): [ph.get("text") or "", meanings["~%s" % ph.get("sub_id")]] for ph in e.get("phrases") or []}
+            if phrases:
+                item["ph"] = phrases
+            payload["e"].append(item)
         self.write("p/%s.json" % page, json.dumps(payload, ensure_ascii=False, sort_keys=True, separators=(",", ":")))
 
     def search_index(self):
@@ -1213,7 +1230,7 @@ class Builder:
             '<p>Grammar codes are explained in the <a href="grammar-key.html">grammar key</a>, usage labels in the '
             '<a href="labels-key.html">labels key</a>, and the phonetic symbols in the <a href="pronunciation-key.html">pronunciation key</a>. '
             'A word in a definition, explanation, example, or note that has an entry of its own is a link; resting the pointer on it '
-            '(or tapping it once on a phone) shows a preview. The commonest little words are never linked, so that the links stay '
+            '(or tapping it once on a phone) shows a preview. In more and more example sentences the preview shows only the meaning that the word has there. The commonest little words are never linked, so that the links stay '
             'readable: %s. Their entries can still be found with the search box. ' % no_link +
             'In an explanation or a note, a word in <b class="mention">bold</b> is being talked about as a word, '
             'and a phrase in <i class="illus">italics</i> is quoted as an illustration of use; in an example sentence the headword itself is in bold. '

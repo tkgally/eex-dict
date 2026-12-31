@@ -53,6 +53,12 @@ The rules
   begins with one (``in spite of``) and an explicit override still link.
 * Every word link carries ``tabindex="-1"``: word links are out of the Tab
   order, so a keyboard user tabs through the page's controls, not every word.
+* ``choices`` (example sentences on the site; tools/link_senses.py) settles words
+  one by one: ``{(start, end): target or None}``, offsets in the source text.  A
+  target (``country-n#3``, ``temper-n~keep-your-temper``) links to that sense or
+  phrase and carries ``data-s``, so the preview shows that meaning alone; None
+  means that no meaning fits, and the word is not linked.  A word that is not in
+  ``choices`` follows the rules above.
 * A possessive ending ("bank's") is split off and left unlinked.
 * Everything else is HTML-escaped and left as it is.
 
@@ -92,7 +98,7 @@ WORD_RE = re.compile(r"[^\W_]+(?:['’][^\W_]+)*")
 OVERRIDE_RE = re.compile(r"\[\[([a-z0-9]+(?:-[a-z0-9]+)*)(?:\|([^\]]*))?\]\]")
 SOFT_SEP_RE = re.compile(r"^(?:[\s\-–]+|\.)$")
 POSSESSIVE_RE = re.compile(r"^(.+)(['’]s)$")
-LINK_RE = re.compile(r'<a class="w" href="([^"]*)" data-hw="([^"]*)" tabindex="-1">([^<]*)</a>')
+LINK_RE = re.compile(r'<a class="w" href="([^"]*)" data-hw="([^"]*)"(?: data-s="[^"]*")? tabindex="-1">([^<]*)</a>')
 
 
 def load_no_link_words(root=None):
@@ -389,6 +395,18 @@ class Index:
             key = form_key(headword_from_slug(self_slug))
         return key
 
+    def sense_anchor(self, target, visible, base_rel):
+        """The link to one sense or phrase, ``data-s`` naming it for the preview; plain text when its entry is gone."""
+        slug, sep, rest = re.match(r"([^#~]+)([#~])(.+)$", target).groups()
+        hw_key = self.slug_hw.get(slug)
+        if hw_key is None:
+            return html.escape(visible, quote=False)
+        info = self.headwords[hw_key]
+        place = "%s-s%s" % (slug, rest) if sep == "#" else "%s-%s" % (slug, rest)
+        return '<a class="w" href="%s" data-hw="%s" data-s="%s" tabindex="-1">%s</a>' % (
+            html.escape("%sw/%s.html#%s" % (base_rel, info["page"], place), quote=True),
+            html.escape(info["display"], quote=True), html.escape(target, quote=True), html.escape(visible, quote=False))
+
     def anchor(self, hit, visible, base_rel):
         """The ``<a class="w">`` element for a resolved hit around ``visible`` (unescaped text)."""
         hw_key, slug = hit
@@ -399,9 +417,10 @@ class Index:
         return '<a class="w" href="%s" data-hw="%s" tabindex="-1">%s</a>' % (
             html.escape(href, quote=True), html.escape(info["display"], quote=True), html.escape(visible, quote=False))
 
-    def link(self, text, self_slug=None, base_rel="", mark_self=False):
+    def link(self, text, self_slug=None, base_rel="", mark_self=False, choices=None):
         """The HTML of ``text`` with links placed, ``[[slug|text]]`` overrides honoured, and the
-        inline marks rendered; ``mark_self`` marks the entry's own headword (see the module docstring)."""
+        inline marks rendered; ``mark_self`` marks the entry's own headword, and ``choices`` gives the
+        meaning of single words (see the module docstring)."""
         text = "" if text is None else str(text)
         self_key = self._self_key(self_slug)
         marks = list(eexlib.iter_markup(text))
@@ -410,26 +429,26 @@ class Index:
         out = []
         pos = 0
         for kind, inner, start, end in marks:
-            out.append(self._link_segment(text[pos:start], self_key, base_rel, auto))
+            out.append(self._link_segment(text[pos:start], self_key, base_rel, auto, choices, pos))
             if kind == "b" and mark_self:
                 out.append('<b class="ex-hw">%s</b>' % html.escape(inner, quote=False))
             elif kind == "b":
-                out.append('<b class="mention">%s</b>' % self._link_segment(inner, self_key, base_rel, False))
+                out.append('<b class="mention">%s</b>' % self._link_segment(inner, self_key, base_rel, False, choices, start + 2))
             else:
-                out.append('<i class="illus">%s</i>' % self._link_segment(inner, self_key, base_rel, False))
+                out.append('<i class="illus">%s</i>' % self._link_segment(inner, self_key, base_rel, False, choices, start + 1))
             pos = end
-        out.append(self._link_segment(text[pos:], self_key, base_rel, auto))
+        out.append(self._link_segment(text[pos:], self_key, base_rel, auto, choices, pos))
         return "".join(out)
 
-    def _link_segment(self, text, self_key, base_rel, mark_self):
+    def _link_segment(self, text, self_key, base_rel, mark_self, choices=None, offset=0):
         """Links in a stretch of text with no marks: overrides honoured, the rest linked word by word."""
         out = []
         pos = 0
         for m in OVERRIDE_RE.finditer(text):
-            out.append(self._link_plain(text[pos:m.start()], self_key, base_rel, mark_self))
+            out.append(self._link_plain(text[pos:m.start()], self_key, base_rel, mark_self, choices, offset + pos))
             out.append(self._override(m.group(1), m.group(2), base_rel))
             pos = m.end()
-        out.append(self._link_plain(text[pos:], self_key, base_rel, mark_self))
+        out.append(self._link_plain(text[pos:], self_key, base_rel, mark_self, choices, offset + pos))
         return "".join(out)
 
     def _override(self, slug, visible, base_rel):
@@ -447,7 +466,9 @@ class Index:
         """True when ``key`` is a listed form of the entry's own headword (ambiguity with another headword aside)."""
         return bool(self_key) and self_key in (self.forms.get(key) or {})
 
-    def _link_plain(self, seg, self_key, base_rel, mark_self=False):
+    def _link_plain(self, seg, self_key, base_rel, mark_self=False, choices=None, offset=0):
+        """``offset`` is where ``seg`` starts in the source text, which is what ``choices`` counts from."""
+        choices = choices or {}
         if not seg:
             return ""
         tokens = list(WORD_RE.finditer(seg))
@@ -463,12 +484,17 @@ class Index:
             tok = m.group(0)
             key = _norm_token(tok)
             if key in self.multi_first and self.max_tokens > 1:
-                hit_span = self._match_multi(seg, tokens, i, self_key, mark_self)
+                hit_span = self._match_multi(seg, tokens, i, self_key, mark_self, choices, offset)
                 if hit_span is not None:
                     hit, span = hit_span
                     last = tokens[i + span - 1]
                     visible = seg[m.start():last.end()]
-                    out.append(self._self_mark(visible) if hit == "self" else self.anchor(hit, visible, base_rel))
+                    if hit == "self":
+                        out.append(self._self_mark(visible))
+                    elif isinstance(hit, str):
+                        out.append(self.sense_anchor(hit, visible, base_rel))
+                    else:
+                        out.append(self.anchor(hit, visible, base_rel))
                     pos = last.end()
                     i += span
                     continue
@@ -477,8 +503,13 @@ class Index:
             if pm:
                 base, suffix = pm.group(1), pm.group(2)
             cut = len(tok) - len(suffix)
+            place = (offset + m.start(), offset + m.start() + cut)
             hit = None if base in self.no_link else self.resolve(base)
-            if hit is not None and hit[0] != self_key:
+            if place in choices:
+                target = choices[place]
+                out.append((self.sense_anchor(target, tok[:cut], base_rel) if target else html.escape(tok[:cut], quote=False))
+                           + html.escape(tok[cut:], quote=False))
+            elif hit is not None and hit[0] != self_key:
                 out.append(self.anchor(hit, tok[:cut], base_rel) + html.escape(tok[cut:], quote=False))
             elif mark_self and self._is_self_form(base, self_key):
                 out.append(self._self_mark(tok[:cut]) + html.escape(tok[cut:], quote=False))
@@ -491,9 +522,10 @@ class Index:
         out.append(html.escape(seg[pos:], quote=False))
         return "".join(out)
 
-    def _match_multi(self, seg, tokens, i, self_key, mark_self=False):
+    def _match_multi(self, seg, tokens, i, self_key, mark_self=False, choices=None, offset=0):
         """``(hit, span)`` for the longest multi-word form starting at token ``i``; ``hit`` is ``"self"``
-        for the entry's own headword when ``mark_self`` is set.  Self forms are never linked."""
+        for the entry's own headword when ``mark_self`` is set (self forms are never linked), and a target
+        string when ``choices`` names one.  A unit that ``choices`` rejects is passed over."""
         n = len(tokens)
         for span in range(min(self.max_tokens, n - i), 1, -1):
             ok = True
@@ -502,6 +534,11 @@ class Index:
                     ok = False
                     break
             if not ok:
+                continue
+            place = (offset + tokens[i].start(), offset + tokens[i + span - 1].end())
+            if choices and place in choices:
+                if choices[place]:
+                    return choices[place], span
                 continue
             mkey = " ".join(_norm_token(t.group(0)) for t in tokens[i:i + span])
             hit = self.resolve_exact(mkey)

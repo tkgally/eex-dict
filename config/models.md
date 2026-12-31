@@ -13,6 +13,7 @@ Code refers to roles; only this file names model slugs. Every OpenRouter slug be
 | wordlist-1 | openai/gpt-5.6-terra | 2026-10-25 | 2.00 / 12.00 | Defining-vocabulary and band panel, OpenAI. Not moved with pronunciation-1: a band-vote comparison comes first. |
 | wordlist-2 | google/gemini-3.8-flash | 2026-10-25 | 0.825 / 4.125 | Defining-vocabulary and band panel, Google. |
 | wordlist-3 | deepseek/deepseek-v4-pro | 2026-10-25 | 0.209 / 0.418 | Defining-vocabulary and band panel, DeepSeek. |
+| sense-linker | google/gemini-helium | 2026-12-31 | 1.50 / 7.50 | Chooses the meaning a word link shows in an example (`tools/link_senses.py`), medium reasoning effort, `service_tier: flex` (billed at half these prices). The owner's ruling of 2026-12-31 after `experiments/sense-links-v1/`. |
 
 How to re-verify: fetch the model list (no key needed) and confirm each OpenRouter slug is present; for a `claude-cli/` slug, `python3 tools/openrouter.py --role reviewer-a --prompt "Say OK"` must answer. Update the Verified date. A slug that has disappeared is replaced by the nearest current model from the same lab, with a line in `wiki/log.md`.
 

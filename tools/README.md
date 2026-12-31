@@ -61,7 +61,7 @@ All tools are Python 3 standard library only and run from the repository root. E
 | `python3 tools/build_site.py [--out docs]` | render the site from `entries/`, `journal/`, and `metrics/` (never committed; GitHub Actions runs it on merge) |
 | `python3 tools/make_sitemap.py docs https://www.gally.net/eex-dict/` | write `sitemap.xml`, the list of every page for search engines, into the built site (GitHub Actions runs it after each build; https://www.gally.net/sitemap.xml points to it) |
 | `python3 tools/link_words.py` | the build-time linker: links every word that has an entry except the closed list `no_link_words` (ruling C4), out of the Tab order, renders the inline marks, and marks the headword in example sentences (library used by build_site.py; `--text "..."` shows links for a string) |
-| `python3 tools/link_senses.py` | pilot, not in the pipeline (`wiki/notes/sense-links-v1.md`): asks a model which entry and sense each linkable word of an example has; `--show` and `--prompt` are free, `--model M --out DIR` is paid |
+| `python3 tools/link_senses.py update \| status \| gaps \| show \| prompt` | the one meaning each word link of an example shows (`wiki/decisions/sense-links.md`): `update` asks a model about what is missing or out of date and stores it under `links/` (paid); `gaps` lists words no entry or sense covers, `--set` settles them |
 | `python3 tools/site_check.py` | Playwright checks at phone and desktop widths (home page, three entry pages, search of an inflected form and of a phrase, "Did you mean", `?q=`, the 404 page, the sense menu, grey missing cross-references, the menu, a preview; no sideways scroll on any entry page at 360 px; no link on a no-link word) |
 
 ## Integrity and caps
