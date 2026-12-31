@@ -26,6 +26,7 @@
 | `pronunciation.*.checked_by` and `status` (`tools/pronounce_check.py`) | `labels` at every level, `core_idea` |
 | `frequency.band`, `frequency.defining_vocabulary` (`tools/queue.py stamp`) | every `senses[]` field: definition, explanation, grammar, examples, collocations, cross-references, subsenses, adaptation |
 | `provenance.created`, `modified`, `run_id`, `reviews`, `status`, `flags` | `phrases`, `word_family`, `synonym_discrimination`, `usage_note`, `learner_errors`, `etymology`, `see_also`, entry-level `adaptation` |
+| `links/`: a model chooses the meaning a word link shows, `tools/link_senses.py` records it (`wiki/decisions/sense-links.md`) | |
 | build-time links (`tools/link_words.py`, in `docs/` only) and back-links that mirror an existing forward reference (`tools/crossref.py`) | `l1` |
 | JSON key order and formatting (`tools/validate.py --fix-format`) | |
 
@@ -41,7 +42,7 @@ In this order: `tools/validate.py <files>` → `tools/inflect.py <slugs>` → `t
 
 **Work** on the harness-assigned `claude/*` branch, never on `main`. Claim headwords before drafting (`tools/claim.py`); claims on unmerged branches count as taken.
 
-**Finish, every session.** `python3 tools/validate.py --gate`; `python3 tools/check_caps.py`; `python3 tools/check_links.py`; `python3 -m unittest discover -s tools/tests -t .`; `python3 tools/metrics.py`; update `wiki/index.md` and `wiki/log.md`; rewrite `NEXT.md`; write the journal entry (`clear-reports` style: plain, self-contained English; one file per run, each cycle adding its section). Commit with an imperative subject prefixed by the mode or stage (`build: …`, `site: …`, `setup: …`). `git push -u origin <branch>` (on network failure retry 4 times: 2, 4, 8, 16 seconds). Then the atomic tail, with no other work in between:
+**Finish, every session.** `python3 tools/link_senses.py update` when entries changed; `python3 tools/validate.py --gate`; `python3 tools/check_caps.py`; `python3 tools/check_links.py`; `python3 -m unittest discover -s tools/tests -t .`; `python3 tools/metrics.py`; update `wiki/index.md` and `wiki/log.md`; rewrite `NEXT.md`; write the journal entry (`clear-reports` style: plain, self-contained English; one file per run, each cycle adding its section). Commit with an imperative subject prefixed by the mode or stage (`build: …`, `site: …`, `setup: …`). `git push -u origin <branch>` (on network failure retry 4 times: 2, 4, 8, 16 seconds). Then the atomic tail, with no other work in between:
 
 1. `mcp__github__create_pull_request` (`owner: "tkgally"`, `repo: "eex-dict"`, `base: "main"`, ready, not draft); the body is a report to the owner in plain English.
 2. Poll `mcp__github__pull_request_read` with `method: "get_check_runs"` (never `get_status`). Green = `total_count >= 1` and every run `completed` with conclusion `success`, `neutral`, or `skipped`; failed = any other completed conclusion; pending = anything else. While pending, `python3 tools/wait.py 60` in the foreground (a backgrounded `sleep` returns at once), then re-poll; at most 15 polls.

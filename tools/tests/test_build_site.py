@@ -250,6 +250,7 @@ class BuildSiteTests(unittest.TestCase):
         self.assertEqual(payload["w"], "bank")
         self.assertEqual(payload["e"][0]["pos"], "noun")
         self.assertTrue(payload["e"][0]["d"].startswith("a business"))
+        self.assertEqual(payload["e"][0]["m"]["1"], payload["e"][0]["d"])       # every meaning, for a link that names one
 
     def test_redirects(self):
         page = self.site.read("redirect/banc-n.html")

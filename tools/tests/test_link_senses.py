@@ -4,6 +4,7 @@
 Run from the repository root:  python3 -m unittest discover -s tools/tests -t .
 """
 
+import copy
 import json
 import sys
 import tempfile
@@ -58,6 +59,7 @@ class Words(unittest.TestCase):
 
     def test_auxiliary_is_offered_for_listed_forms(self):
         self.assertEqual(self.ids("It was sold.", "was"), ["be-aux#1", "be-v#1"])
+        self.assertEqual(self.ids("They were sold.", "were"), ["be-aux#1", "be-v#1"])
 
     def test_separated_phrasal_verb(self):
         self.assertIn("put-down-phrv#1", self.ids("Put the heavy box down.", "Put"))
@@ -99,6 +101,152 @@ class Replies(unittest.TestCase):
         self.assertEqual([(x["word"], x["target"]) for x in r["links"]],
                          [("kept", "invalid"), ("country", "country-n#2")])
         self.assertEqual(r["usage"]["calls"], 1)
+
+
+class Units(unittest.TestCase):
+    """A multi-word headword is asked about beside its single words; only what counts is kept."""
+
+    def setUp(self):
+        self.linker = ls.SenseLinker(CORPUS)
+        self.words = self.linker.words("Put down the box.", "none-n")
+
+    def test_the_unit_and_its_words_are_items(self):
+        self.assertEqual([(w["word"], w["span"]) for w in self.words], [("Put down", 2), ("Put", 1)])
+
+    def test_a_chosen_unit_hides_its_words(self):
+        got = ls.settle(self.words, ["put-down-phrv#1", "put-v#1"])
+        self.assertEqual([(w["word"], t) for w, t in got], [("Put down", "put-down-phrv#1")])
+
+    def test_a_rejected_unit_leaves_its_words(self):
+        got = ls.settle(self.words, [ls.NONE, "put-v#1"])
+        self.assertEqual([(w["word"], t) for w, t in got], [("Put down", ls.NONE), ("Put", "put-v#1")])
+        self.assertEqual(ls.settle(self.words, [ls.INVALID, "put-v#1"])[0][0]["word"], "Put")
+
+    def test_the_site_follows_the_choice(self):
+        link = self.linker.index.link
+        text = "Put down the box."
+        self.assertIn(">Put down</a>", link(text))
+        html = link(text, choices={(0, 8): None, (0, 3): "put-v#1"})
+        self.assertIn('href="w/put.html#put-v-s1" data-hw="put" data-s="put-v#1" tabindex="-1">Put</a> down', html)
+        self.assertIn('data-s="put-down-phrv#1" tabindex="-1">Put down</a>', link(text, choices={(0, 8): "put-down-phrv#1"}))
+        self.assertEqual(link("He left.", choices={(3, 7): None}), "He left.")
+        self.assertIn('#leave-v-s1"', link("He left.", choices={(3, 7): "leave-v#1"}))      # two headwords: unlinked before
+        self.assertIn('#temper-n-keep-your-temper" data-hw="temper" data-s="temper-n~keep-your-temper"',
+                      link("He *kept* on.", choices={(4, 8): "temper-n~keep-your-temper"}))     # offsets count the marks
+
+
+class Store(unittest.TestCase):
+    """What is asked again, and what is not, when the dictionary changes."""
+
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.root = Path(tmp.name)
+        self.entries = copy.deepcopy(CORPUS)
+        self.asked = []
+        real = ls.now_iso
+        self.addCleanup(setattr, ls, "now_iso", real)
+        self.day = 0
+
+    def pass_(self, pick=lambda word, options: options[0]["id"]):
+        """One update of temper-n with a stub model; the words it asked about."""
+        self.asked = []
+        self.day += 1
+        ls.now_iso = lambda: "2026-01-0%dT00:00:00Z" % self.day
+        up = ls.Updater(self.entries, self.root, model="x/y")
+        due = up.due("temper-n")
+        texts, words = due
+        flat = [w for ws in words.values() for w in ws]
+
+        def call(model, messages, purpose, estimate, **kw):
+            self.asked = [w["word"] for w in flat]
+            _p, items = ls.build_prompt([{"path": p, "text": texts[p], "words": ws} for p, ws in words.items()])
+            reply = {}
+            for n, (_s, w, options) in enumerate(items, 1):
+                target = pick(w["word"], w["options"])
+                reply[str(n)] = 0 if target == ls.NONE else [o["id"] for o in options].index(target) + 1
+            return {"text": json.dumps(reply), "cost": 0.0, "tokens_in": 1, "tokens_out": 1}
+        up.call = call
+        up.run_entry("temper-n", due)
+        return self.asked
+
+    def choices(self):
+        text = "He kept his temper in the country."
+        return ls.current_choices(ls.load_links("temper-n", self.root)[ls.digest(text)], ls.Targets(self.entries))
+
+    def test_nothing_is_asked_twice(self):
+        self.assertEqual(self.pass_(), ["kept", "country"])
+        self.assertEqual(self.choices(), {(3, 7): "keep-v#1", (26, 33): "country-n#1"})
+        self.assertEqual(self.pass_(), [])
+        country = self.entries[0]
+
+        # renumbered and nothing else: the link follows the definition, no call
+        country["senses"].reverse()
+        for n, s in enumerate(country["senses"], 1):
+            s["n"] = n
+        self.assertEqual(self.pass_(), [])
+        self.assertEqual(self.choices()[26, 33], "country-n#2")
+
+        # reworded: the old choice no longer counts and only that word is asked about
+        country["senses"][1]["definition"] = "a land with its own government"
+        self.assertNotIn((26, 33), self.choices())
+        self.assertEqual(self.pass_(lambda w, o: ls.NONE), ["country"])
+        self.assertEqual(self.choices(), {(3, 7): "keep-v#1", (26, 33): None})
+
+        # another sense reworded: a word that nothing fitted is asked about again, and still nothing fits
+        country["senses"][0]["definition"] = "land where few people live"
+        self.assertEqual(self.pass_(lambda w, o: ls.NONE), ["country"])
+        self.assertEqual(self.pass_(), [])
+
+        # a sense added: a word with no fitting sense is asked about again
+        country["senses"].append({"n": 3, "definition": "new", "examples": [], "subsenses": []})
+        self.assertEqual(self.pass_(lambda w, o: "country-n#3"), ["country"])
+        self.assertEqual(self.choices()[26, 33], "country-n#3")
+
+        # an entry built later: its word is asked about, the others are left alone
+        self.entries.append(entry("his", "det", [("belonging", "belonging to him")]))
+        self.assertEqual(self.pass_(), ["his"])
+        self.assertEqual(len(self.choices()), 3)
+
+    def test_an_unanswered_word_stays_due(self):
+        up = ls.Updater(self.entries, self.root, model="x/y",
+                        call=lambda *a, **k: {"text": '{"1": 1}', "cost": 0.0, "tokens_in": 1, "tokens_out": 1})
+        self.assertEqual(up.run_entry("temper-n"), (2, 1, 0.0))
+        self.assertEqual([w["word"] for ws in up.due("temper-n")[1].values() for w in ws], ["country"])
+
+    def test_gaps_keep_their_status_and_go_when_filled(self):
+        self.entries[7]["senses"][0]["examples"].append({"text": "He skated near Paris."})
+        linker, targets = ls.SenseLinker(self.entries), ls.Targets(self.entries)
+        rows = ls.refresh_gaps(linker, targets, self.root)
+        self.assertIn(("skated", "no-entry", "open"), [(r["word"], r["kind"], r["status"]) for r in rows])
+        self.assertNotIn("paris", [r["word"] for r in rows])
+        for r in rows:
+            r["status"], r["note"] = "queued", "seen"
+        ls.save_gaps(rows, self.root)
+        again = ls.refresh_gaps(linker, targets, self.root)
+        self.assertEqual({(r["status"], r["note"]) for r in again}, {("queued", "seen")})
+        self.entries.append(entry("skate", "v", [("ice", "move on ice")], {"past_tense": "skated"}))
+        left = ls.refresh_gaps(ls.SenseLinker(self.entries), ls.Targets(self.entries), self.root)
+        self.assertNotIn("skated", [r["word"] for r in left])
+
+
+class Repository(unittest.TestCase):
+    """The stored links of this repository are well formed (runs in CI)."""
+
+    def test_every_links_file(self):
+        root = eexlib.ROOT / "links"
+        for path in sorted(root.rglob("*.json")):
+            data = json.loads(path.read_text(encoding="utf-8"))
+            self.assertEqual(path, ls.links_path(data["slug"]), path)
+            for key, record in data["sentences"].items():
+                self.assertRegex(key, r"^[0-9a-f]{10}$", path)
+                self.assertRegex(record["at"], r"^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ$", path)
+                for start, end, target, h in record["links"]:
+                    self.assertTrue(0 <= start < end, path)
+                    self.assertTrue(target == ls.NONE and h == "" or
+                                    ls.re.fullmatch(r"[a-z0-9-]+(#\d+[a-z]?|~[a-z0-9-]+)", target) and len(h) == 6, (path, target))
+        for row in ls.load_gaps():
+            self.assertIn(row["status"], ls.GAP_STATUSES)
 
 
 class Metering(unittest.TestCase):

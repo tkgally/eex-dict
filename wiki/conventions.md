@@ -49,6 +49,8 @@ One JSON file per entry at `entries/<shard>/<slug>.json`, shaped by `schema/entr
 
 **Redirects.** `headwords/redirects.json`: a flat object, old slug to new slug.
 
+**Sense links.** `links/<shard>/<slug>.json`, `links/seen.tsv`, `links/gaps.tsv`: written only by `tools/link_senses.py`, whose docstring gives the formats ([sense-links](decisions/sense-links.md)).
+
 ## 4. Reviews and adjudication
 
 **Review file.** `reviews/<run-id>/<slug>.json`: `{"run_id", "slug", "entry_modified", "reviewers": [{"role", "model", "requested_at", "cost_usd", "tokens_in", "tokens_out", "verdicts": [{"field", "verdict", "quote", "severity", "family", "reason"}], "summary", "error"}]}`. `field` is a path such as `senses[0].definition` or `pronunciation.british`; `verdict` is `ok` or `issue`; on `issue`, `quote` is the exact text objected to, `severity` is `blocking` or `minor`, `family` is an issue family, `reason` is one line. Every field in the checklist gets a verdict.

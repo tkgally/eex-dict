@@ -12,6 +12,8 @@
 
 (39 words.)
 
+**Examples (2026-12-31).** Which meaning a link in an example shows, and when such a word is not linked, is [sense-links](sense-links.md).
+
 **Unchanged.** The words' own entries and pages exist and are unchanged. Search finds them, and they may still be linked where a cross-reference names them, or where an author forces a link with `[[slug|text]]`.
 
 **Keyboard.** Word links are taken out of the Tab order (`tabindex="-1"`), so a keyboard user tabs through the page's controls and cross-references, not through every word. Hover and tap previews are unchanged.
