@@ -4307,3 +4307,7 @@ Run 20261231T030552Z-rdhqfc, cycle 1. Twenty band-1 entries (`either-conj` to `e
 ## [2026-12-31] build | twelve verbs, appoint to bar
 
 Run 20261231T033226Z-rdhqfc, cycle 2. Built appoint, approximate, arouse, assault, astonish, await, backpack, baffle, balloon, bandage, bankrupt, bar (verbs). Recurring reviewer finds: missing second senses (appoint a time, approximate a figure, assault a place or the senses, balloon with air), participle phrases typed as adverb + verb, wrong *not used in continuous tenses* codes. 79 decisions (73 applied, 6 rejected), two rounds. Back-links placed by hand. Spend about US$0.79.
+
+## [2026-12-31] closure | twelve entries, curl to boast
+
+Run 20261231T034239Z-rdhqfc, cycle 3. Built curl, dig, exclamation, Hinduism, knight, photographic, sexually, circular, lentil, beam, blush, boast (the last three from `crossref`). Fifteen closure rows were inflected forms or wrong parts of speech (*curls*, *necklaces*, *slightest*, *erupt* noun, *medal* adjective): marked duplicate. The guessed-noun closure rows are mostly junk. 67 decisions (60 applied, 7 rejected), two rounds. Spend about US$0.89.
