@@ -4299,3 +4299,7 @@ Run 20261230T153116Z-tkwq3v, cycle 3. Built come to, come by, keep away, keep ou
 ## [2026-12-30] build | twelve entries, considering to alternate
 
 Run 20261230T154230Z-tkwq3v, cycle 4, the run's last. Built considering, given, only, provided (conjunctions), accelerate, accommodate, administer, air, alert, align, allocate, alternate (verbs). Reviewers objected to *usually passive* on verbs whose examples were active, and to conjunction examples that were really preposition uses; fixed. `accelerate-v` American disputed (curator line). One `edits.tsv` row (`near-prep` names a ruled-out target). 76 decisions (68 applied, 8 rejected), two rounds. Eight back-links placed by hand. Spend about US$0.83.
+
+## [2026-12-31] review | coverage pass, either to everyone
+
+Run 20261231T030552Z-rdhqfc, cycle 1. Twenty band-1 entries (`either-conj` to `everyone-pron`; 982 of the pass done). Mostly one fact in several note fields, removed. New senses: *had enough* (fed up), *even* before a stronger word, *ever* more and more, *every two weeks*, *every reason*; an *-er* subsense for noun bases; phrases *even as*, *in the event that*, *why ever*, *every so often*, *every once in a while*, *every bit as*, *enough is enough*. Seven re-panelled. 178 decisions (165 applied, 13 rejected). Spend about US$1.59.
