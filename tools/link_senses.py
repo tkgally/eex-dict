@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
-"""Sense links: the one meaning that the pop-up of a linked word shows in an
-example sentence.  A model chooses it; this script asks, records, and re-asks.
+"""Sense links: the one meaning that the pop-up of a linked word shows, in the
+examples, definitions, collocations, and notes of an entry.  A model chooses it;
+this script asks, records, and re-asks.
 
     python3 tools/link_senses.py update [--max-usd N] [--reserve N] [<slug> ...]   # paid: choose what is missing or out of date
     python3 tools/link_senses.py status                   # how much is chosen, missing, out of date; no call
-    python3 tools/link_senses.py gaps [--n 10]            # words of examples that no entry or sense covers, to triage
+    python3 tools/link_senses.py gaps [--n 10]            # words that no entry or sense covers, to triage
     python3 tools/link_senses.py gaps --set "<word>" queued|edit|no --note "..."
     python3 tools/link_senses.py show <slug> | prompt <slug>   # the words and options of an entry, or its prompts; no call
 
-Rules: wiki/decisions/sense-links.md (the owner's ruling of 2026-12-31).  Measured
+Rules: wiki/decisions/sense-links.md (the owner's rulings of 2026-12-31).  Measured
 in experiments/sense-links-v1.  It never writes to entries/.
 
 How it works
@@ -20,13 +21,17 @@ How it works
   settles which one is meant; and the single words inside a multi-word headword
   are items too, used only when the model says the words are not that unit
   (*come to* in *come to the party*).
+* ``text_items`` lists the texts of an entry: its examples, then its prose (every
+  field the site renders with links).  In prose a word in ``**bold**`` is an item
+  too: it is a word being talked about.
 * The options of a word are every sense and subsense of every entry it could
   belong to, plus two kinds that are offered only when the sentence contains
   their words: a phrase of any entry that the word is part of (*kept* and
   *temper* both get *keep your temper*), and a separated phrasal verb (*put* the
   box *down*).
-* One call covers one entry's examples (at most MAX_ITEMS words a call); the
-  options of a word are listed once per call.  The reply is a JSON object, item
+* One call covers one entry's examples or its prose, never both (at most MAX_ITEMS
+  words a call); the options of a word are listed once per call.  A prose call also
+  lists the entry's own senses, and each line says what it is.  The reply is a JSON object, item
   number to option number, 0 for "none fits".  A missing or impossible answer is
   not stored, so it is asked again next time.
 * A target is ``<slug>#<sense>`` (``country-n#3``, ``get-v#2a``) or
@@ -34,8 +39,8 @@ How it works
 
 What is stored
 --------------
-* ``links/<shard>/<slug>.json``, one line per example sentence, keyed by a hash
-  of the sentence: when it was chosen, and ``[start, end, target, hash of the
+* ``links/<shard>/<slug>.json``, one line per sentence (or other text), keyed by a
+  hash of it: when it was chosen, and ``[start, end, target, hash of the
   definition]`` for each word (``none`` when nothing fits).  A changed sentence
   has a new key, so it is asked about again; a moved one keeps its links.
 * ``links/seen.tsv``: for every entry its number of senses, and for every phrase
@@ -44,7 +49,7 @@ What is stored
   choice, or, for a word that nothing fitted, when a definition there was reworded.
   A sense that was only renumbered is followed by its definition; a word whose
   chosen sense was reworded is asked about again.
-* ``links/gaps.tsv``: every word of an example with no entry and no queue row (``no-entry``) or
+* ``links/gaps.tsv``: every word (NO_GAPS aside) with no entry and no queue row (``no-entry``) or
   whose meaning no option gave (``no-sense``), with what a session decided.  A row
   disappears when the word gets its link.
 * The site (tools/build_site.py) uses only choices that are still current; any
@@ -89,6 +94,12 @@ PHRASE_SLACK = frozenset("""
 a an the someone something somebody somewhere someone's something's your yours yourself one's oneself doing etc
 """.split())
 
+# Fields whose words are not gaps: notes for translators and on pronunciation or origin quote foreign words and sounds.
+NO_GAPS = re.compile(r"adaptation|pronunciation|etymology|\bl1\b")
+
+# A prefix, a suffix, or a letter pattern quoted in a note: "-ence", "un-".
+AFFIX_RE = re.compile(r"(?<!\w)[-–]\w+(?:-\w+)*|\w+-(?!\w)")
+
 SYSTEM = """You link the words of example sentences in an English learner's dictionary to the dictionary's own senses. \
 When a learner points at a word in a sentence, a small box shows one meaning of it. Your choice decides which meaning is shown, \
 so it must be the meaning the word has in that sentence.
@@ -107,6 +118,19 @@ the sentence. If they only stand side by side ("come to the party"), answer 0; t
 
 Reply with one JSON object and nothing else. Each key is an item number and each value an option number: {"1": 3, "2": 0}. \
 Answer every item."""
+
+# Added for the calls about definitions, collocations, and notes; the examples keep the prompt that was measured.
+PROSE_SYSTEM = """
+
+This time the lines are not example sentences but other parts of one entry. ENTRY gives its headword and senses. Each line begins \
+with a label in angle brackets that says what it is: a definition, an explanation, a collocation (a typical word combination), or a \
+note, and which sense of the headword it belongs to. Read it with that sense in mind: a collocation of "bank" (money) is about money.
+
+- A word between double asterisks is being talked about as a word. Choose the meaning the note has in mind; if the note is about \
+the word in general, choose its most basic meaning.
+- Words between single asterisks are quoted examples of use: choose the meaning the word has there.
+- Answer 0 for a word or form of another language, even when an English word is spelled the same, and for a spelling that only \
+shows a sound ("KUN-tree")."""
 
 
 class Meter:
@@ -157,13 +181,13 @@ class Meter:
 # Plain text and options
 # --------------------------------------------------------------------------
 
-def plain(text, headword_of=None):
-    """Prose with the inline marks and link overrides reduced to their visible text."""
+def plain(text, headword_of=None, marks=False):
+    """Prose with the link overrides, and the inline marks unless ``marks``, reduced to their visible text."""
     def shown(m):
         if m.group(2):
             return m.group(2)
         return (headword_of or link_words.headword_from_slug)(m.group(1))
-    return link_words.OVERRIDE_RE.sub(shown, eexlib.strip_markup(text))
+    return link_words.OVERRIDE_RE.sub(shown, text if marks else eexlib.strip_markup(text))
 
 
 def example_items(entry):
@@ -177,6 +201,80 @@ def example_items(entry):
     for i, ph in enumerate(entry.get("phrases") or []):
         for k, ex in enumerate(ph.get("examples") or []):
             yield "phrases[%d].examples[%d]" % (i, k), ex.get("text") or ""
+
+
+ADAPTATION = ("semantic", "grammar", "culture", "false_friends", "pronunciation")
+
+
+def prose_items(entry):
+    """``(path, text, label)`` for every other text of an entry that the site renders with links
+    (tools/build_site.py, ``prose``; a test compares the two)."""
+    def notes(path, refs, label):
+        for i, r in enumerate(refs or []):
+            if r and r.get("note"):
+                head = link_words.headword_from_slug(r["slug"]) if r.get("slug") else r.get("form") or ""
+                yield "%s[%d].note" % (path, i), r["note"], label % head if "%s" in label else label
+
+    def for_translators(path, x, about):
+        for kind in ADAPTATION:
+            text = (x.get("adaptation") or {}).get(kind)
+            if text:
+                yield "%sadaptation.%s" % (path, kind), text, "%snote for translators" % about
+        for code, value in sorted((x.get("l1") or {}).items()):
+            if isinstance(value, dict) and value.get("note"):
+                yield "%sl1.%s.note" % (path, code), value["note"], "%snote for translators" % about
+
+    def pronunciation(path, p):
+        yield from notes(path + "pronunciation.variants", (p or {}).get("variants"), "note on pronunciation")
+        if (p or {}).get("notes"):
+            yield path + "pronunciation.notes", p["notes"], "note on pronunciation"
+
+    def body(path, s, about):
+        for field in ("definition", "explanation"):
+            if s.get(field):
+                yield path + field, s[field], about + field
+        yield from pronunciation(path, s.get("pronunciation"))
+        for i, ex in enumerate(s.get("examples") or []):
+            if ex.get("note"):
+                yield "%sexamples[%d].note" % (path, i), ex["note"], about + "note on an example"
+        for i, c in enumerate(s.get("collocations") or []):
+            for k, item in enumerate((c or {}).get("items") or []):
+                yield "%scollocations[%d].items[%d]" % (path, i, k), item, about + "collocation"
+        for field in ("synonyms", "antonyms", "compare"):
+            yield from notes(path + field, s.get(field), about + "note on the related word %s")
+        yield from for_translators(path, s, about)
+
+    if entry.get("core_idea"):
+        yield "core_idea", entry["core_idea"], "note on the whole entry"
+    yield from pronunciation("", entry.get("pronunciation"))
+    yield from notes("variants", entry.get("variants"), "note on the form %s")
+    if (entry.get("inflections") or {}).get("note"):
+        yield "inflections.note", entry["inflections"]["note"], "note on the forms"
+    for i, s in enumerate(entry.get("senses") or []):
+        yield from body("senses[%d]." % i, s, "sense %s, " % s.get("n"))
+        for j, sub in enumerate(s.get("subsenses") or []):
+            yield from body("senses[%d].subsenses[%d]." % (i, j), sub, "sense %s%s, " % (s.get("n"), sub.get("letter") or ""))
+    for i, ph in enumerate(entry.get("phrases") or []):
+        yield from body("phrases[%d]." % i, ph, 'phrase "%s", ' % ph.get("text"))
+    if entry.get("usage_note"):
+        yield "usage_note", entry["usage_note"], "note on usage"
+    if (entry.get("synonym_discrimination") or {}).get("note"):
+        yield "synonym_discrimination.note", entry["synonym_discrimination"]["note"], "note on similar words"
+    for i, x in enumerate(entry.get("learner_errors") or []):
+        if x.get("note"):
+            yield "learner_errors[%d].note" % i, x["note"], 'note on the mistake "%s"' % x.get("incorrect")
+    yield from notes("word_family", entry.get("word_family"), "note on the related word %s")
+    yield from notes("see_also", entry.get("see_also"), "note on the related word %s")
+    if (entry.get("etymology") or {}).get("text"):
+        yield "etymology.text", entry["etymology"]["text"], "note on the origin of the word"
+    yield from for_translators("", entry, "")
+
+
+def text_items(entry):
+    """``(path, text, label)`` for every text whose words are linked; the label of an example is empty."""
+    for path, text in example_items(entry):
+        yield path, text, ""
+    yield from prose_items(entry)
 
 
 class SenseLinker:
@@ -197,20 +295,26 @@ class SenseLinker:
         for slug, e in self.by_slug.items():
             if e.get("pos") == "aux":
                 self.aux.setdefault(self.index.slug_hw[slug], []).append(slug)
-        self.phrases = {}           # lemma -> [(slug, phrase, [lemmas of each word])]
+        self._options, self._lemmas = {}, {}
+        self.phrases = {}           # lemma of one of its words -> [(option, [lemmas of each word], all of them)]
         for slug, e in self.by_slug.items():
             for ph in e.get("phrases") or []:
-                words = [w for w in link_words.form_key(ph.get("text") or "").split(" ") if w and w not in PHRASE_SLACK]
+                text = link_words.form_key(ph.get("text") or "").replace(" to do something", " to")     # "in order to do something"
+                words = [w for w in text.split(" ") if w and w not in PHRASE_SLACK]
                 if len(words) < 2:
                     continue
                 sets = [self.lemmas(w) for w in words]
-                for lemma in set().union(*sets):
-                    self.phrases.setdefault(lemma, []).append((slug, ph, sets))
+                option = {"id": "%s~%s" % (slug, ph.get("sub_id")),
+                          "text": 'phrase "%s": %s' % (ph.get("text"), plain(ph.get("definition")))}
+                for lemma in min(sets, key=lambda s: sum(len(self.phrases.get(x, ())) for x in s)):
+                    self.phrases.setdefault(lemma, []).append((option, sets, frozenset().union(*sets)))
 
     # -- options ----------------------------------------------------------
 
     def sense_options(self, slug):
         """Every sense and subsense of an entry as ``{"id", "text"}``."""
+        if slug in self._options:
+            return self._options[slug]
         e = self.by_slug[slug]
         pos = self.pos_label.get(e.get("pos"), e.get("pos") or "")
         if e.get("pos") == "phrv":
@@ -223,13 +327,17 @@ class SenseLinker:
             for sub in s.get("subsenses") or []:
                 out.append({"id": "%s#%s%s" % (slug, s["n"], sub.get("letter") or ""),
                             "text": "%s: %s" % (lead, plain(sub.get("definition")))})
+        self._options[slug] = out
         return out
 
-    def phrase_options(self, word_lemmas, sentence):
-        """The phrases a word is part of, when each of their words stands in the sentence (a list of lemma sets)."""
-        found = {}
-        for lemma in word_lemmas:
-            for slug, ph, sets in self.phrases.get(lemma, ()):
+    def phrases_in(self, sentence):
+        """``[(option, lemmas of its words)]`` for every phrase whose words all stand in the sentence (a list of
+        lemma sets), by id."""
+        found, everything = {}, set().union(*sentence)
+        for lemma in everything:
+            for option, sets, words in self.phrases.get(lemma, ()):
+                if option["id"] in found or any(wanted.isdisjoint(everything) for wanted in sets):
+                    continue
                 free = list(sentence)
                 for wanted in sets:
                     hit = next((t for t in free if t & wanted), None)
@@ -237,14 +345,16 @@ class SenseLinker:
                         break
                     free.remove(hit)
                 else:
-                    found["%s~%s" % (slug, ph.get("sub_id"))] = 'phrase "%s": %s' % (ph.get("text"), plain(ph.get("definition")))
-        return [{"id": i, "text": found[i]} for i in sorted(found)]
+                    found[option["id"]] = (option, words)
+        return [found[i] for i in sorted(found)]
 
     def lemmas(self, key):
         """The headword keys one normalized word can belong to, and the word itself."""
-        base = link_words.POSSESSIVE_RE.sub(r"\1", key)
-        base = eexlib.split_clitic(base)[0]
-        return {base} | set(self._hits(base))
+        if key not in self._lemmas:
+            base = link_words.POSSESSIVE_RE.sub(r"\1", key)
+            base = eexlib.split_clitic(base)[0]
+            self._lemmas[key] = frozenset({base} | set(self._hits(base)))
+        return self._lemmas[key]
 
     def _hits(self, key):
         """``{headword key: slugs}`` for a word: its listed forms, else its lemmas."""
@@ -262,23 +372,26 @@ class SenseLinker:
 
     # -- the words of a sentence -------------------------------------------
 
-    def words(self, text, self_slug):
-        """The linkable words of one example: ``{"start", "end", "word", "slugs", "options"}`` in order.
+    def words(self, text, self_slug, prose=False):
+        """The linkable words of one text: ``{"start", "end", "word", "slugs", "options"}`` in order.
 
-        ``start`` and ``end`` are offsets in the source text, marks included.
+        ``start`` and ``end`` are offsets in the source text, marks included.  ``**bold**`` marks the
+        headword in an example (skipped) and a word that is talked about in ``prose`` (kept).
         """
         self_key = self.index.slug_hw.get(self_slug)
-        closed = [(s, e) for kind, _i, s, e in eexlib.iter_markup(text) if kind == "b"]
+        closed = [(s, e) for kind, _i, s, e in eexlib.iter_markup(text) if kind == "b" and not prose]
         closed += [m.span() for m in link_words.OVERRIDE_RE.finditer(text)]
         tokens = list(link_words.WORD_RE.finditer(text))
         keys = [link_words._norm_token(t.group(0)) for t in tokens]
         lemmas = [self.lemmas(k) for k in keys]
+        phrases = self.phrases_in(lemmas)
         out = []
 
         def add(i, span, slugs, end):
             ordered = sorted(slugs)
             options = [o for s in ordered for o in self.sense_options(s)]
-            options += self.phrase_options(set().union(*lemmas[i:i + span]), lemmas)
+            mine = set().union(*lemmas[i:i + span])
+            options += [o for o, words in phrases if not mine.isdisjoint(words)]
             start = tokens[i].start()
             out.append({"start": start, "end": end, "word": text[start:end], "slugs": ordered, "options": options,
                         "span": span})
@@ -338,19 +451,30 @@ class SenseLinker:
     # -- calls --------------------------------------------------------------
 
     def batches(self, slug):
-        """The entry's examples as call-sized lists of ``{"path", "text", "words"}``."""
-        batch, size = [], 0
-        for path, text in example_items(self.by_slug[slug]):
-            words = self.words(text, slug)
-            if not words:
-                continue
-            if batch and size + len(words) > MAX_ITEMS:
-                yield batch
-                batch, size = [], 0
-            batch.append({"path": path, "text": text, "words": words})
-            size += len(words)
-        if batch:
+        """The entry's texts as call-sized lists of ``{"path", "text", "label", "words"}``."""
+        return pack({"path": path, "text": text, "label": label, "words": self.words(text, slug, bool(label))}
+                    for path, text, label in text_items(self.by_slug[slug]))
+
+    def head(self, slug):
+        """The lines that tell a call about prose which entry the prose belongs to."""
+        e = self.by_slug[slug]
+        return ["ENTRY", "%s (%s)" % (e["headword"], self.pos_label.get(e.get("pos"), e.get("pos") or ""))] + [
+            "  %s %s" % (tid[len(slug) + 1:], plain(text)) for tid, text in target_texts(e) if "#" in tid] + [""]
+
+
+def pack(sentences):
+    """Call-sized batches: at most MAX_ITEMS words, and examples (no label) never with prose."""
+    batch, size = [], 0
+    for sent in sentences:
+        if not sent["words"]:
+            continue
+        if batch and (size + len(sent["words"]) > MAX_ITEMS or bool(sent["label"]) != bool(batch[0]["label"])):
             yield batch
+            batch, size = [], 0
+        batch.append(sent)
+        size += len(sent["words"])
+    if batch:
+        yield batch
 
 
 def list_name(n):
@@ -363,8 +487,9 @@ def list_name(n):
     return name
 
 
-def build_prompt(batch):
-    """``(user prompt, items)``; item ``n`` (from 1) is ``items[n-1]`` = ``(sentence, word, options)``."""
+def build_prompt(batch, head=()):
+    """``(user prompt, items)``; item ``n`` (from 1) is ``items[n-1]`` = ``(sentence, word, options)``.
+    ``head`` (``SenseLinker.head``) opens a prompt about prose."""
     lists = {}                      # tuple of slugs -> {"name", "words", "options"}
     for sent in batch:
         for w in sent["words"]:
@@ -373,15 +498,16 @@ def build_prompt(batch):
                 if o["id"] not in group["ids"]:
                     group["ids"].add(o["id"])
                     group["options"].append(o)
-    lines = ["WORD LISTS"]
+    prose = bool(batch[0].get("label"))
+    lines = (list(head) if prose else []) + ["WORD LISTS"]
     for slugs, group in lists.items():
         heads = sorted({link_words.headword_from_slug(s) for s in slugs})
         lines.append("[%s] %s" % (group["name"], ", ".join(heads)))
         lines += ["  %d %s" % (n, o["text"]) for n, o in enumerate(group["options"], 1)]
-    lines += ["", "SENTENCES"]
+    lines += ["", "LINES" if prose else "SENTENCES"]
     items = []
     for sent in batch:
-        lines.append(plain(sent["text"]))
+        lines.append("<%s> %s" % (sent["label"], plain(sent["text"], marks=True)) if prose else plain(sent["text"]))
         cells = []
         seen = {}
         for w in sent["words"]:
@@ -389,7 +515,7 @@ def build_prompt(batch):
             items.append((sent, w, group["options"]))
             key = w["word"].lower()
             seen[key] = seen.get(key, 0) + 1
-            nth = " (number %d in the sentence)" % seen[key] if seen[key] > 1 else ""
+            nth = " (number %d in the %s)" % (seen[key], "line" if prose else "sentence") if seen[key] > 1 else ""
             cells.append("%d %s%s [%s]" % (len(items), w["word"], nth, group["name"]))
         lines.append("  " + "; ".join(cells))
     return "\n".join(lines), items
@@ -410,19 +536,20 @@ def read_reply(reply, items):
 
 
 def link_entry(linker, slug, model, reasoning=None, call=None, run_id=None):
-    """Ask ``model`` about every linkable word in the examples of ``slug``; the result as a dict."""
+    """Ask ``model`` about every linkable word of ``slug``; the result as a dict."""
     model = openrouter.model_for(model)
     call = call or openrouter.call_with_budget      # one ledger record a call; pass a Meter for many entries
     reasoning = reasoning or openrouter.reasoning_for(model)
     links, usage = [], {"calls": 0, "cost_usd": 0.0, "tokens_in": 0, "tokens_out": 0}
     for batch in linker.batches(slug):
-        prompt, items = build_prompt(batch)
+        prompt, items = build_prompt(batch, linker.head(slug))
+        system = SYSTEM + PROSE_SYSTEM if batch[0].get("label") else SYSTEM
         thinking = 0 if reasoning.get("enabled") is False else 8000
         max_tokens = 200 + 10 * len(items) + thinking
-        estimate = openrouter.estimate_cost(model, int((len(SYSTEM) + len(prompt)) / CHARS_PER_TOKEN),
+        estimate = openrouter.estimate_cost(model, int((len(system) + len(prompt)) / CHARS_PER_TOKEN),
                                             10 * len(items) + thinking // 6)
         try:
-            r = call(model, [{"role": "system", "content": SYSTEM}, {"role": "user", "content": prompt}],
+            r = call(model, [{"role": "system", "content": system}, {"role": "user", "content": prompt}],
                      "sense links %s" % slug, estimate, max_tokens=max_tokens, temperature=0, reasoning=reasoning,
                      response_format={"type": "json_object"}, run_id=run_id)
         except openrouter.OpenRouterError as err:
@@ -595,19 +722,12 @@ def due_words(words, record, targets, since):
 class Only:
     """The batches of an entry cut down to the words that are due (``{path: [word, ...]}``)."""
 
-    def __init__(self, texts, due):
-        self.texts, self.due = texts, due
+    def __init__(self, linker, texts, due):
+        self.head, self.texts, self.due = linker.head, texts, due
 
     def batches(self, _slug):
-        batch, size = [], 0
-        for path, words in self.due.items():
-            if batch and size + len(words) > MAX_ITEMS:
-                yield batch
-                batch, size = [], 0
-            batch.append({"path": path, "text": self.texts[path], "words": words})
-            size += len(words)
-        if batch:
-            yield batch
+        return pack({"path": path, "text": self.texts[path][0], "label": self.texts[path][1], "words": words}
+                    for path, words in self.due.items())
 
 
 class Updater:
@@ -622,15 +742,15 @@ class Updater:
         self.call, self.model = call, model or openrouter.model_for(ROLE)
 
     def due(self, slug):
-        """``(texts, due words by path)`` of one entry."""
+        """``({path: (text, label)}, due words by path)`` of one entry."""
         stored = load_links(slug, self.root)
-        texts = dict(example_items(self.linker.by_slug[slug]))
+        texts = {path: (text, label) for path, text, label in text_items(self.linker.by_slug[slug])}
         out, asked = {}, set()
-        for path, text in texts.items():
+        for path, (text, label) in texts.items():
             if text in asked:           # the same sentence twice in an entry shares its links
                 continue
             asked.add(text)
-            words = due_words(self.linker.words(text, slug), stored.get(digest(text)), self.targets, self.since)
+            words = due_words(self.linker.words(text, slug, bool(label)), stored.get(digest(text)), self.targets, self.since)
             if words:
                 out[path] = words
         return texts, out
@@ -639,10 +759,10 @@ class Updater:
         """Ask about the due words of ``slug`` and store the answers; ``(words asked, unanswered, cost)``."""
         texts, words = due or self.due(slug)
         stored = load_links(slug, self.root)
-        sentences = {k: v for k, v in stored.items() if k in {digest(t) for t in texts.values()}}
+        sentences = {k: v for k, v in stored.items() if k in {digest(t) for t, _label in texts.values()}}
         cost = asked = missing = 0
         if words:
-            result = link_entry(Only(texts, words), slug, self.model, REASONING, self.call)
+            result = link_entry(Only(self.linker, texts, words), slug, self.model, REASONING, self.call)
             cost = result["usage"]["cost_usd"]
             answers = {}
             for x in result["links"]:
@@ -653,7 +773,7 @@ class Updater:
                 missing += got.count(INVALID)
                 if all(t == INVALID for t in got):
                     continue            # nothing learned: the old record stays, and stays due
-                self.store(sentences, texts[path], ws, got)
+                self.store(sentences, texts[path][0], ws, got)
         if sentences != stored:
             save_links(slug, sentences, self.model, self.root)
         return asked, missing, cost
@@ -687,14 +807,17 @@ def order(entries, root=None):
 # --------------------------------------------------------------------------
 
 def find_gaps(linker, targets, root=None):
-    """``[(word, kind, entry, sentence)]``: every word of an example with no entry and no queue row (one row a
+    """``[(word, kind, entry, sentence)]``: every word of a text (NO_GAPS aside) with no entry and no queue row (one row a
     word), or with no fitting option (one row a sentence)."""
     out, no_entry = {}, {}
     listed = {link_words.form_key(row["headword"]) for row in eexlib.load_queue_rows(root or eexlib.ROOT)}
     for slug, e in linker.by_slug.items():
         stored = load_links(slug, root)
-        for _path, text in example_items(e):
-            for m in link_words.WORD_RE.finditer(eexlib.strip_markup(link_words.OVERRIDE_RE.sub(" . ", text))):
+        for path, text, _label in text_items(e):
+            if NO_GAPS.search(path):
+                continue
+            bare = AFFIX_RE.sub(" . ", eexlib.strip_markup(link_words.OVERRIDE_RE.sub(" . ", text)))
+            for m in link_words.WORD_RE.finditer(bare):
                 raw = m.group(0)
                 key = eexlib.split_clitic(link_words._norm_token(raw))[0]
                 if raw[0].isupper() or not key.isalpha() or len(key) < 2 or key in no_entry:
@@ -862,18 +985,19 @@ def update(args):
 def status():
     entries = link_words.published_entries()
     linker, targets, since = SenseLinker(entries), Targets(entries), refresh_seen(entries, save=False)
-    done = due = none = 0
+    count = {"examples": [0, 0, 0], "definitions, collocations, notes": [0, 0, 0]}
     for e in entries:
         stored = load_links(e["slug"])
-        for _path, text in example_items(e):
-            words = linker.words(text, e["slug"])
+        for _path, text, label in text_items(e):
             record = stored.get(digest(text))
-            waiting = len(due_words(words, record, targets, since))
-            due += waiting
-            done += len((record or {}).get("links") or [])
-            none += sum(x[2] == NONE for x in (record or {}).get("links") or [])
-    print("%d of %d entries have links; %d words chosen (%d of them none), %d due" % (
-        sum(links_path(e["slug"]).is_file() for e in entries), len(entries), done, none, due))
+            links = (record or {}).get("links") or []
+            row = count["definitions, collocations, notes" if label else "examples"]
+            row[0] += len(links)
+            row[1] += sum(x[2] == NONE for x in links)
+            row[2] += len(due_words(linker.words(text, e["slug"], bool(label)), record, targets, since))
+    print("%d of %d entries have links" % (sum(links_path(e["slug"]).is_file() for e in entries), len(entries)))
+    for name, row in count.items():
+        print("%s: %d words chosen (%d of them none), %d due" % (name, *row))
     return 0
 
 
@@ -886,7 +1010,7 @@ def main(argv=None):
     p.add_argument("--reserve", type=float, help="stop when this much of the day's budget is left (default: the same file)")
     p.add_argument("--jobs", type=int, default=16, help="entries asked about at once (default 16)")
     sub.add_parser("status", help="how much is chosen, missing, and out of date")
-    p = sub.add_parser("gaps", help="words of examples that no entry or sense covers")
+    p = sub.add_parser("gaps", help="words that no entry or sense covers")
     p.add_argument("--n", type=int, default=10)
     p.add_argument("--set", nargs=2, metavar=("WORD", "STATUS"), help="settle every open row of a word: %s" % ", ".join(GAP_STATUSES))
     p.add_argument("--note", default="", help="what was decided, e.g. the queue row (with --set)")
@@ -922,7 +1046,7 @@ def main(argv=None):
             show(linker, slug)
         else:
             for batch in linker.batches(slug):
-                print(build_prompt(batch)[0])
+                print(build_prompt(batch, linker.head(slug))[0])
     return 0
 
 

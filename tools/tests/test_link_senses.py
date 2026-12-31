@@ -15,6 +15,16 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import eexlib  # noqa: E402
 import link_senses as ls  # noqa: E402
 
+_lemmatizer = ls.link_words.external_lemmatizer
+
+
+def setUpModule():
+    ls.link_words.external_lemmatizer = lambda known: None      # the built-in rules: loading lint_vocab's takes a second each time
+
+
+def tearDownModule():
+    ls.link_words.external_lemmatizer = _lemmatizer
+
 
 def entry(headword, pos, senses, forms=None, phrases=()):
     return {
@@ -71,6 +81,11 @@ class Words(unittest.TestCase):
         self.assertIn("temper-n~keep-your-temper", self.ids("She kept her temper.", "temper"))
         self.assertNotIn("temper-n~keep-your-temper", self.ids("She kept her coat.", "kept"))
 
+    def test_to_do_something_stands_for_any_verb(self):
+        entries = CORPUS + [entry("order", "n", [("instruction", "an instruction")], phrases=[("in order to do something", "so that you can")])]
+        words = ls.SenseLinker(entries).words("He ran in order to win.", "none-n")
+        self.assertIn("order-n~in-order-to-do-something", [o["id"] for w in words if w["word"] == "order" for o in w["options"]])
+
     def test_own_headword_marks_overrides_and_no_link_words_are_skipped(self):
         words = self.linker.words("The **country** left [[keep-v|kept]] countries.", "country-n")
         self.assertEqual([w["word"] for w in words], ["left"])
@@ -101,6 +116,43 @@ class Replies(unittest.TestCase):
         self.assertEqual([(x["word"], x["target"]) for x in r["links"]],
                          [("kept", "invalid"), ("country", "country-n#2")])
         self.assertEqual(r["usage"]["calls"], 1)
+
+
+class Prose(unittest.TestCase):
+    """Definitions, collocations, and notes: which texts, which words, and the prompt."""
+
+    def setUp(self):
+        self.entries = copy.deepcopy(CORPUS)
+        self.temper = self.entries[7]
+        self.temper["usage_note"] = "**Keep** your **temper**, not *leave the country*."
+        self.temper["senses"][0]["collocations"] = [{"type": "verb + noun", "items": ["keep in the country"]}]
+        self.linker = ls.SenseLinker(self.entries)
+
+    def test_a_word_in_bold_is_an_item_in_prose_only(self):
+        note = self.temper["usage_note"]
+        self.assertEqual([w["word"] for w in self.linker.words(note, "temper-n", True)], ["Keep", "leave", "country"])
+        self.assertEqual([w["word"] for w in self.linker.words(note, "temper-n")], ["leave", "country"])
+
+    def test_examples_and_prose_go_in_separate_calls(self):
+        batches = list(self.linker.batches("temper-n"))
+        self.assertEqual([bool(b[0]["label"]) for b in batches], [False, True])
+        first, _ = ls.build_prompt(batches[0], self.linker.head("temper-n"))
+        self.assertTrue(first.startswith("WORD LISTS"))
+        second, _ = ls.build_prompt(batches[1], self.linker.head("temper-n"))
+        self.assertTrue(second.startswith("ENTRY\ntemper (noun)\n  1 how quickly"), second)
+        self.assertIn("<sense 1, collocation> keep in the country", second)
+        self.assertIn("<note on usage> **Keep** your **temper**", second)
+
+    def test_the_site_shows_the_choice_in_a_note(self):
+        html = self.linker.index.link(self.temper["usage_note"], "temper-n", choices={(2, 6): "keep-v#1"})
+        self.assertIn('<b class="mention"><a class="w" href="w/keep.html#keep-v-s1" data-hw="keep" data-s="keep-v#1"', html)
+
+    def test_translators_notes_are_no_gaps(self):
+        self.temper["adaptation"] = {"culture": "The zorble word."}
+        self.temper["usage_note"] = "A blimble word."
+        words = [r[0] for r in ls.find_gaps(ls.SenseLinker(self.entries), ls.Targets(self.entries), Path("/nonexistent"))]
+        self.assertIn("blimble", words)
+        self.assertNotIn("zorble", words)
 
 
 class Units(unittest.TestCase):
@@ -156,11 +208,11 @@ class Store(unittest.TestCase):
         up = ls.Updater(self.entries, self.root, model="x/y")
         due = up.due("temper-n")
         texts, words = due
-        flat = [w for ws in words.values() for w in ws]
+        flat = [w for path, ws in words.items() if not texts[path][1] for w in ws]
 
         def call(model, messages, purpose, estimate, **kw):
             self.asked = [w["word"] for w in flat]
-            _p, items = ls.build_prompt([{"path": p, "text": texts[p], "words": ws} for p, ws in words.items()])
+            _p, items = ls.build_prompt([{"path": p, "text": texts[p][0], "label": texts[p][1], "words": ws} for p, ws in words.items()])
             reply = {}
             for n, (_s, w, options) in enumerate(items, 1):
                 target = pick(w["word"], w["options"])

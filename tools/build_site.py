@@ -522,17 +522,19 @@ class Builder:
 
     # -- prose and small renderers ------------------------------------------
 
-    def prose(self, text, slug, base):
-        return self.index.link(text, slug, base)
-
-    def example_prose(self, text, slug, base):
-        """An example sentence: the entry's own headword marked (wiki/decisions/inline-markup.md), and each word
-        linked to the one meaning chosen for it (wiki/decisions/sense-links.md); a word with no current choice
-        is linked like prose."""
+    def prose(self, text, slug, base, mark_self=False):
+        """A text of the entry ``slug``, each word linked to the one meaning chosen for it
+        (wiki/decisions/sense-links.md), or to its headword when there is no current choice.  A field rendered
+        here is also listed by ``link_senses.prose_items``."""
         if slug not in self.chosen:
             self.chosen = {slug: link_senses.load_links(slug, self.root)}
-        choices = link_senses.current_choices(self.chosen[slug].get(link_senses.digest(text)), self.targets)
-        return self.index.link(text, slug, base, mark_self=True, choices=choices)
+        stored = self.chosen[slug]
+        choices = link_senses.current_choices(stored.get(link_senses.digest(text)), self.targets) if stored else None
+        return self.index.link(text, slug, base, mark_self=mark_self, choices=choices)
+
+    def example_prose(self, text, slug, base):
+        """An example sentence: like prose, with the entry's own headword marked (wiki/decisions/inline-markup.md)."""
+        return self.prose(text, slug, base, mark_self=True)
 
     def pos_label(self, code):
         return (self.vocab.get("pos", {}).get(code) or {}).get("label") or code
@@ -1230,7 +1232,7 @@ class Builder:
             '<p>Grammar codes are explained in the <a href="grammar-key.html">grammar key</a>, usage labels in the '
             '<a href="labels-key.html">labels key</a>, and the phonetic symbols in the <a href="pronunciation-key.html">pronunciation key</a>. '
             'A word in a definition, explanation, example, or note that has an entry of its own is a link; resting the pointer on it '
-            '(or tapping it once on a phone) shows a preview. In more and more example sentences the preview shows only the meaning that the word has there. The commonest little words are never linked, so that the links stay '
+            '(or tapping it once on a phone) shows a preview. In more and more entries the preview shows only the meaning that the word has there. The commonest little words are never linked, so that the links stay '
             'readable: %s. Their entries can still be found with the search box. ' % no_link +
             'In an explanation or a note, a word in <b class="mention">bold</b> is being talked about as a word, '
             'and a phrase in <i class="illus">italics</i> is quoted as an illustration of use; in an example sentence the headword itself is in bold. '

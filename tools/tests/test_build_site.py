@@ -152,6 +152,28 @@ class BuildSiteTests(unittest.TestCase):
             with self.subTest(page=rel):
                 self.assertTrue((self.site.out / rel).is_file(), rel)
 
+    def test_every_linked_text_can_get_a_chosen_meaning(self):
+        """link_senses.text_items lists exactly the texts that an entry's page links."""
+        import link_senses
+        entry = copy.deepcopy(self.site.fixture)
+        entry["l1"] = {"ja": {"equivalents": [], "note": "A note.", "status": "draft"}}
+        entry["variants"] = [{"form": "banke", "kind": "spelling", "region": None, "note": "Old."}]
+        entry["inflections"]["note"] = "Regular."
+        entry["etymology"] = {"text": "From a bench.", "sources_consulted": [], "checked": None}
+        entry["word_family"] = [{"slug": "run-v", "form": "run", "note": "A family note."}]
+        entry["see_also"] = [{"slug": "run-v", "note": "A see-also note."}]
+        entry["senses"][0]["adaptation"] = {"culture": "Money."}
+        entry["senses"][0]["synonyms"] = [{"slug": "run-v", "note": "A synonym note."}]
+        entry["senses"][0]["subsenses"] = [{"letter": "a", "definition": "A subsense.", "examples": [{"text": "One.", "note": "Two."}]}]
+        seen = []
+        real = self.builder.prose
+        self.builder.prose = lambda text, slug, base, **kw: seen.append(text) or real(text, slug, base, **kw)
+        try:
+            self.builder.render_entry(entry, "../")
+        finally:
+            del self.builder.prose
+        self.assertEqual(sorted(set(seen)), sorted({text for _path, text, _label in link_senses.text_items(entry)}))
+
     def test_draft_entries_are_not_published(self):
         bank = self.site.read("w/bank.html")
         self.assertNotIn('id="bank-v"', bank)
