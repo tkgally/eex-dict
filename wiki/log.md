@@ -4339,3 +4339,7 @@ Run 20261231T150531Z-nt9unw, cycle 1. Built twelve band 3 verbs in queue order (
 ## [2026-12-31] lint | hundred-and-thirty-fifth pass: band vote on 1,344 words
 
 Run 20261231T151548Z-nt9unw, cycle 2. Caps and links clean. Band vote on all 1,344 `unbanded` rows (US$0.19); 85 wide splits settled, six off the lower median. Back-links: `crossref.py` wrote four entries; six `NO-SENSE` pairs placed by hand; `accommodate-v` needs a housing sense (`edits.tsv`). TYPE-MISMATCH pairs left. Promises report: six, mostly homographs; circular definitions 320, none changed. No reviewer switch-off. Index and notes agree with the pages.
+
+## [2026-12-31] build | twelve common words, from *except* to *project*
+
+Run 20261231T152018Z-nt9unw, cycle 3. Built `except-conj`, `so-that-conj`, `comment-v`, `comment-n`, `dig-v`, `gonna-modal`, `gotta-modal`, `gym-n`, `master-n`, `pizza-n`, `population-n`, `project-n` (band 1; all but *gonna*, *gotta* from queue order). Queue rows for *gonna* and *gotta* changed from verb to modal. Reviewers: 46 issues (11 blocking), 35 applied, 11 rejected. *so that* transcriptions disputed (space-between-words note). Made the missing `entries/gy/` shard by hand. Spend US$0.64.
