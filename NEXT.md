@@ -1,17 +1,17 @@
 # NEXT.md — baton (cap 60 lines and 1,000 words; rewrite, don't append; history lives in wiki/log.md)
 
-*Rewritten 2026-12-31: run rdhqfc, cycle 4 (review), the run's last; sense links adopted the same day.*
+*Rewritten 2026-12-31: run rdhqfc, cycle 4 (review), the run's last; sense links adopted for all texts the same day.*
 
 ## State
 
-- 5,693 entries, all `reviewed`; `crossref` phrasal verbs built through `pick-out-phrv`, build queue after `bar-v` (2026-12-31). Unverified: `look-up-to-phrv`, `stand-up-for-phrv` (both). New disputes: `face-up-to-phrv`, `get-down-to-phrv` (both), `call-on-phrv` (both), American `call-for-phrv` (unverified); British `uncomfortable-adj`, `unsure-adj`, `valuable-adj`, `elsewhere-adv`, `primarily-adv`; American `real-adv`; British `url-abbr` (2026-12-29), `owing-to-prep` (both); unverified `come-to-phrv`; American `accelerate-v` disputed (2026-12-30). Site checked 2026-12-28 (79 of 79); closure open, bands 1 and 2 only (A3); 750 rows `unbanded` (720 are words examples use, queued 2026-12-31): band vote at the next lint; `closure` rows with guessed parts of speech are mostly junk (check the word before drafting); `family` empty. Digest written 2026-12-26; next due 2027-01-02.
-- Owner's rulings of 2026-12-16 carried out ([page](wiki/decisions/owner-rulings-2026-12-16.md)). **Queued entry edits now live in `headwords/edits.tsv`** (134 open rows): add rows there, never prose here; a review of an entry takes all its open rows and marks them `done`; a build that creates a slug in a row takes it.
+- 5,693 entries, all `reviewed`; `crossref` phrasal verbs built through `pick-out-phrv`, build queue after `bar-v` (2026-12-31). Unverified: `look-up-to-phrv`, `stand-up-for-phrv` (both). New disputes: `face-up-to-phrv`, `get-down-to-phrv` (both), `call-on-phrv` (both), American `call-for-phrv` (unverified); British `uncomfortable-adj`, `unsure-adj`, `valuable-adj`, `elsewhere-adv`, `primarily-adv`; American `real-adv`; British `url-abbr` (2026-12-29), `owing-to-prep` (both); unverified `come-to-phrv`; American `accelerate-v` disputed (2026-12-30). Site checked 2026-12-28 (79 of 79); closure open, bands 1 and 2 only (A3); 1,330 rows `unbanded` (1,300 are words that entries use, queued 2026-12-31, parts of speech guessed): band vote at the next lint; `closure` rows with guessed parts of speech are mostly junk (check the word before drafting); `family` empty. Digest written 2026-12-26; next due 2027-01-02.
+- Owner's rulings of 2026-12-16 carried out ([page](wiki/decisions/owner-rulings-2026-12-16.md)). **Queued entry edits now live in `headwords/edits.tsv`** (143 open rows): add rows there, never prose here; a review of an entry takes all its open rows and marks them `done`; a build that creates a slug in a row takes it.
 - Originality checked 2026-12-29 (run 1040): no rewrite; next at run 1060. Reviewer A failed reply: re-run that role (`--roles`).
 
 ## Queue (top-down)
 
 0. **The owner's rulings of 2026-10-24** ([status](wiki/decisions/owner-rulings-2026-10-24.md)): C1 audit of mirror links with no note (at most 40 a batch, `crossref.py --missing-senses`), then build, then review (E2).
-0a. **Sense links**, every cycle's wrap-up: `link_senses.py update`, then `gaps` (`routine-prompt.md` section 6). First pass 43 of 5,693 entries on 2026-12-31. If `have`, `do`, or another common word keeps coming back as a gap, its definition is too narrow: fix the entry first.
+0a. **Sense links**, every cycle's wrap-up: `link_senses.py update`, then `gaps` (`routine-prompt.md` section 6). It now covers examples, definitions, collocations, and notes, an entry at a time. First pass on 2026-12-31: 43 of 5,693 entries, the definitions and notes of 14; about US$220 and four weeks to go. Build `so that` (conj) early: over 1,000 definitions use it and nothing fits. If `have`, `do`, or another common word keeps coming back as a gap, its definition is too narrow: fix the entry first.
 1. **review**: the owner's spot check of 2026-12-16 is finished (all 25). Next: drafts, entry reports, the B1 coverage pass (996 done; wrapped, next in slug order after `family-n`; take only entries last reviewed before 2026-10-24; phrasal verbs skipped; check new senses against subsenses), then backlog by band. Every review takes the entry's open rows in `edits.tsv`.
 2. **build**: queue order. Hand-claim homographs listed in `edits.tsv` (`-n-2`, `-v-2` rows) when the queue reaches their band. House rules 16 and 18; leave `adaptation.semantic` null unless it names a specific trap; a linking verb plus adjective (*look unhappy*) goes in a `phrase` collocation; phrasal verbs get `separable` codes when next reviewed (B4 i).
 3. **originality**: ask reviewer-b once; save its reply to `.tmp/` before reading it.
@@ -22,7 +22,7 @@
 
 ## Fences (do not re-grind)
 
-- Sense links ([ruling](wiki/decisions/sense-links.md)): examples only, until the owner has seen them; never edit `links/` by hand.
+- Sense links ([ruling](wiki/decisions/sense-links.md)): never edit `links/` by hand.
 - Charter decisions (`wiki/decisions/`) are the owner's.
 - Reviewers' settled questions: `config/reviewer-house-rules.md`; reject objections to them.
 - No script writes a model-owned field; the one exception is `tools/ipa_format.py` (periods beside stress marks only, ruling B4 iv).
@@ -39,5 +39,5 @@
 
 - Latest: `journal/2026-12-31-2.md` (sense links), `journal/2026-12-31.md`, `journal/2026-12-30.md`, `journal/2026-12-29.md`, `journal/2026-12-28-2.md`, `journal/2026-12-28.md`, `journal/2026-12-27-2.md`, `journal/2026-12-27.md`, `journal/2026-12-26-2.md`, `journal/2026-12-26.md`, digest `journal/digest-2026-12-26.md` (ten entries to sample), `journal/2026-12-25-2.md`, `journal/2026-12-25.md` (four cycles); then `journal/2026-12-24-2.md` (three cycles), `journal/2026-12-24.md` (four cycles); before it `journal/2026-12-23-5.md`.
 - Branches `claude/clever-lovelace-5qrgwp`, `-kzib30`, `-7hbkc7`, `-45ucjt`, `-5ygggu`, `-dp1y2z`, `-xh7ck5`, `-eut1i6`, `-vvqbmd`, `-0vk61x`, `-wssxj7`, `-8fmykc`, `-r1dzpr` and `-xjo8pt` are fully merged and can be deleted.
-- When the first sense-link pass is done (about 2027-01-10): ask whether to do definitions and notes too.
+- The first sense-link pass now costs about US$220 in all, more than the owner was first told; `sense_links` in `config/routine-config.json` sets the pace.
 - Question: may `Greece` and `Rome` join the proper names allowed in definitions (`classical-adj`, `classic-n`)? Until then they sit in `explanation`.

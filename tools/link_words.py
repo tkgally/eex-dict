@@ -53,7 +53,7 @@ The rules
   begins with one (``in spite of``) and an explicit override still link.
 * Every word link carries ``tabindex="-1"``: word links are out of the Tab
   order, so a keyboard user tabs through the page's controls, not every word.
-* ``choices`` (example sentences on the site; tools/link_senses.py) settles words
+* ``choices`` (the texts of an entry on the site; tools/link_senses.py) settles words
   one by one: ``{(start, end): target or None}``, offsets in the source text.  A
   target (``country-n#3``, ``temper-n~keep-your-temper``) links to that sense or
   phrase and carries ``data-s``, so the preview shows that meaning alone; None

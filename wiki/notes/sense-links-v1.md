@@ -22,4 +22,4 @@
 
 **Follow-up the same day: Gemini Helium.** Compared on all 2,866 words, with the 202 disputed ones judged blind: medium effort 99.5 percent right, low effort 99.2, against 98.6 for Gemini 3.8 Flash. OpenRouter's `service_tier: flex` halves the price, checked with real calls: about US$76 for all examples at medium effort, US$62 at low, US$19 for Flash. Recommended: Helium, medium, flex.
 
-**Ruling, 2026-12-31:** go ahead with Helium for all example sentences ([sense-links](../decisions/sense-links.md)).
+**Ruling, 2026-12-31:** go ahead with Helium for all example sentences, then for definitions and notes too ([sense-links](../decisions/sense-links.md)).
