@@ -1,6 +1,6 @@
 # NEXT.md — baton (cap 60 lines and 1,000 words; rewrite, don't append; history lives in wiki/log.md)
 
-*Rewritten 2026-12-30: run tkwq3v, cycle 4 (build), the run's last.*
+*Rewritten 2026-12-31: run rdhqfc, cycle 1 (review).*
 
 ## State
 
@@ -11,7 +11,7 @@
 ## Queue (top-down)
 
 0. **The owner's rulings of 2026-10-24** ([status](wiki/decisions/owner-rulings-2026-10-24.md)): C1 audit of mirror links with no note (at most 40 a batch, `crossref.py --missing-senses`), then build, then review (E2).
-1. **review**: the owner's spot check of 2026-12-16 is finished (all 25). Next: drafts, entry reports, the B1 coverage pass (962 done; wrapped, next in slug order after `egg-n`; take only entries last reviewed before 2026-10-24; phrasal verbs skipped; check new senses against subsenses), then backlog by band. Every review takes the entry's open rows in `edits.tsv`.
+1. **review**: the owner's spot check of 2026-12-16 is finished (all 25). Next: drafts, entry reports, the B1 coverage pass (982 done; wrapped, next in slug order after `everyone-pron`; take only entries last reviewed before 2026-10-24; phrasal verbs skipped; check new senses against subsenses), then backlog by band. Every review takes the entry's open rows in `edits.tsv`.
 2. **build**: queue order. Hand-claim homographs listed in `edits.tsv` (`-n-2`, `-v-2` rows) when the queue reaches their band. House rules 16 and 18; leave `adaptation.semantic` null unless it names a specific trap; a linking verb plus adjective (*look unhappy*) goes in a `phrase` collocation; phrasal verbs get `separable` codes when next reviewed (B4 i).
 3. **originality**: ask reviewer-b once; save its reply to `.tmp/` before reading it.
 4. **review rejects**: reject B on quotes in examples, phrasal verbs or compounds as senses, hand marks, idioms keyed elsewhere. `verb + adjective` is not a collocation type; *usually passive* is a pattern, not a code. Reviewer A calling `comparative with more` "not a grammar code" or noun modifiers (*peak season*) adjectives: reject.
@@ -35,6 +35,6 @@
 
 ## For the owner
 
-- Latest: `journal/2026-12-30.md`, `journal/2026-12-29.md`, `journal/2026-12-28-2.md`, `journal/2026-12-28.md`, `journal/2026-12-27-2.md`, `journal/2026-12-27.md`, `journal/2026-12-26-2.md`, `journal/2026-12-26.md`, digest `journal/digest-2026-12-26.md` (ten entries to sample), `journal/2026-12-25-2.md`, `journal/2026-12-25.md` (four cycles); then `journal/2026-12-24-2.md` (three cycles), `journal/2026-12-24.md` (four cycles); before it `journal/2026-12-23-5.md`.
+- Latest: `journal/2026-12-31.md`, `journal/2026-12-30.md`, `journal/2026-12-29.md`, `journal/2026-12-28-2.md`, `journal/2026-12-28.md`, `journal/2026-12-27-2.md`, `journal/2026-12-27.md`, `journal/2026-12-26-2.md`, `journal/2026-12-26.md`, digest `journal/digest-2026-12-26.md` (ten entries to sample), `journal/2026-12-25-2.md`, `journal/2026-12-25.md` (four cycles); then `journal/2026-12-24-2.md` (three cycles), `journal/2026-12-24.md` (four cycles); before it `journal/2026-12-23-5.md`.
 - Branches `claude/clever-lovelace-5qrgwp`, `-kzib30`, `-7hbkc7`, `-45ucjt`, `-5ygggu`, `-dp1y2z`, `-xh7ck5`, `-eut1i6`, `-vvqbmd`, `-0vk61x`, `-wssxj7`, `-8fmykc`, `-r1dzpr` and `-xjo8pt` are fully merged and can be deleted.
 - Question: may `Greece` and `Rome` join the proper names allowed in definitions (`classical-adj`, `classic-n`)? Until then they sit in `explanation`.
