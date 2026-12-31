@@ -4311,3 +4311,7 @@ Run 20261231T033226Z-rdhqfc, cycle 2. Built appoint, approximate, arouse, assaul
 ## [2026-12-31] closure | twelve entries, curl to boast
 
 Run 20261231T034239Z-rdhqfc, cycle 3. Built curl, dig, exclamation, Hinduism, knight, photographic, sexually, circular, lentil, beam, blush, boast (the last three from `crossref`). Fifteen closure rows were inflected forms or wrong parts of speech (*curls*, *necklaces*, *slightest*, *erupt* noun, *medal* adjective): marked duplicate. The guessed-noun closure rows are mostly junk. 67 decisions (60 applied, 7 rejected), two rounds. Spend about US$0.89.
+
+## [2026-12-31] review | coverage pass, everywhere to family
+
+Run 20261231T035437Z-rdhqfc, cycle 4, the run's last. Fourteen band-1 entries (`everywhere-adv` to `family-n`; 996 of the pass done). Mostly facts repeated across note fields, dropped with their mirrors. Fixed science claims in examples (`family-n`, `exist-v`), a name outside the list (`except-prep`), clause uses under a preposition. New senses: *extra* (slang, too much), *family* of things. 160 decisions (141 applied, 19 rejected), two rounds. Spend about US$0.98.
