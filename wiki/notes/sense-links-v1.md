@@ -20,4 +20,6 @@
 2. "None fits" finds true gaps: 9 in 2,866 words, among them the verbs *skate* and *rock* and the noun *well*. They could feed the queue and `headwords/edits.tsv`.
 3. It also exposed a live linking error: *come to the party* links to `come-to-phrv` ("become conscious again"), because a multi-word match hides the single word. Seven cases in 2,866 words. Fix it before a full pass.
 
+**Follow-up the same day: Gemini Helium.** Compared on all 2,866 words, with the 202 disputed ones judged blind: medium effort 99.5 percent right, low effort 99.2, against 98.6 for Gemini 3.8 Flash. OpenRouter's `service_tier: flex` halves the price, checked with real calls: about US$76 for all examples at medium effort, US$62 at low, US$19 for Flash. Recommended: Helium, medium, flex.
+
 **Needs the owner.** Who may write the choices (model chooses, script records, as with bands); an exception to the 40-entry cap for the backfill; examples only, or definitions and notes too (about twice the cost).

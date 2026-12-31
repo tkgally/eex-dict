@@ -18,6 +18,9 @@ ARMS = {
     "deepseek-flash": ("deepseek/deepseek-v4.1-flash", OFF),
     "gemini-flash": ("google/gemini-3.8-flash", LOW),
     "terra": ("openai/gpt-6.1-terra", OFF),
+    # the follow-up the owner asked for the same day
+    "helium-minimal": ("google/gemini-helium", {"effort": "minimal"}), "helium-low": ("google/gemini-helium", LOW),
+    "helium-medium": ("google/gemini-helium", {"effort": "medium"}),
     # the cheap models again with at most 20 words a call instead of 60
     "haiku-20": ("anthropic/claude-haiku-5.5", OFF), "luna-20": ("openai/gpt-6-luna", OFF),
     "luna-low-20": ("openai/gpt-6-luna", LOW), "deepseek-flash-20": ("deepseek/deepseek-v4.1-flash", OFF),
