@@ -2,7 +2,7 @@
   "_doc": "OpenRouter spending ledger, see wiki/conventions.md section 5. Written only by tools/spend.py: 'check --cost' refuses an estimate that would exceed daily_cap_usd for the current UTC day, 'record --cost' appends the billed usage.cost of a call. At UTC midnight the day's total moves into history and spent_usd/calls reset. Amounts are US dollars rounded to 6 decimals.",
   "daily_cap_usd": 15.0,
   "date": "2026-12-31",
-  "spent_usd": 4.241503,
+  "spent_usd": 5.831404,
   "calls": [
     {
       "ts": "2026-12-31T03:06:38Z",
@@ -1425,6 +1425,105 @@
       "cost_usd": 0.0,
       "tokens_in": 10762,
       "tokens_out": 9231
+    },
+    {
+      "ts": "2026-12-31T06:14:20Z",
+      "run_id": "20261231T061353Z-j9u4nv",
+      "purpose": "sense links v1 pilot, arm deepseek-flash, 66 calls",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "cost_usd": 0.06405,
+      "tokens_in": 391957,
+      "tokens_out": 17262
+    },
+    {
+      "ts": "2026-12-31T06:14:20Z",
+      "run_id": "20261231T061353Z-j9u4nv",
+      "purpose": "sense links v1 pilot, arm deepseek-flash-20, 175 calls",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "cost_usd": 0.063917,
+      "tokens_in": 454263,
+      "tokens_out": 17371
+    },
+    {
+      "ts": "2026-12-31T06:14:20Z",
+      "run_id": "20261231T061353Z-j9u4nv",
+      "purpose": "sense links v1 pilot, arm gemini-flash, 66 calls",
+      "model": "google/gemini-3.8-flash",
+      "cost_usd": 0.388886,
+      "tokens_in": 398420,
+      "tokens_out": 24019
+    },
+    {
+      "ts": "2026-12-31T06:14:20Z",
+      "run_id": "20261231T061353Z-j9u4nv",
+      "purpose": "sense links v1 pilot, arm haiku, 66 calls",
+      "model": "anthropic/claude-haiku-5.5",
+      "cost_usd": 0.061524,
+      "tokens_in": 528309,
+      "tokens_out": 17394
+    },
+    {
+      "ts": "2026-12-31T06:14:20Z",
+      "run_id": "20261231T061353Z-j9u4nv",
+      "purpose": "sense links v1 pilot, arm haiku-20, 175 calls",
+      "model": "anthropic/claude-haiku-5.5",
+      "cost_usd": 0.069975,
+      "tokens_in": 609823,
+      "tokens_out": 17994
+    },
+    {
+      "ts": "2026-12-31T06:14:20Z",
+      "run_id": "20261231T061353Z-j9u4nv",
+      "purpose": "sense links v1 pilot, arm haiku-low, 66 calls",
+      "model": "anthropic/claude-haiku-5.5",
+      "cost_usd": 0.099544,
+      "tokens_in": 528375,
+      "tokens_out": 93419
+    },
+    {
+      "ts": "2026-12-31T06:14:20Z",
+      "run_id": "20261231T061353Z-j9u4nv",
+      "purpose": "sense links v1 pilot, arm luna, 66 calls",
+      "model": "openai/gpt-6-luna",
+      "cost_usd": 0.057195,
+      "tokens_in": 409608,
+      "tokens_out": 11992
+    },
+    {
+      "ts": "2026-12-31T06:14:20Z",
+      "run_id": "20261231T061353Z-j9u4nv",
+      "purpose": "sense links v1 pilot, arm luna-20, 175 calls",
+      "model": "openai/gpt-6-luna",
+      "cost_usd": 0.064126,
+      "tokens_in": 472238,
+      "tokens_out": 12864
+    },
+    {
+      "ts": "2026-12-31T06:14:20Z",
+      "run_id": "20261231T061353Z-j9u4nv",
+      "purpose": "sense links v1 pilot, arm luna-low, 66 calls",
+      "model": "openai/gpt-6-luna",
+      "cost_usd": 0.068798,
+      "tokens_in": 409608,
+      "tokens_out": 35208
+    },
+    {
+      "ts": "2026-12-31T06:14:20Z",
+      "run_id": "20261231T061353Z-j9u4nv",
+      "purpose": "sense links v1 pilot, arm luna-low-20, 175 calls",
+      "model": "openai/gpt-6-luna",
+      "cost_usd": 0.079965,
+      "tokens_in": 472238,
+      "tokens_out": 44547
+    },
+    {
+      "ts": "2026-12-31T06:14:20Z",
+      "run_id": "20261231T061353Z-j9u4nv",
+      "purpose": "sense links v1 pilot, arm terra, 66 calls",
+      "model": "openai/gpt-6.1-terra",
+      "cost_usd": 0.571921,
+      "tokens_in": 409608,
+      "tokens_out": 11992
     }
   ],
   "history": {

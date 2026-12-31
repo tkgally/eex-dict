@@ -1,6 +1,6 @@
 # NEXT.md — baton (cap 60 lines and 1,000 words; rewrite, don't append; history lives in wiki/log.md)
 
-*Rewritten 2026-12-31: run rdhqfc, cycle 4 (review), the run's last.*
+*Rewritten 2026-12-31: run rdhqfc, cycle 4 (review), the run's last; sense-link pilot added the same day.*
 
 ## State
 
@@ -21,6 +21,7 @@
 
 ## Fences (do not re-grind)
 
+- Sense links ([pilot](wiki/notes/sense-links-v1.md)) wait for the owner's ruling: do not run `link_senses.py` over the dictionary or build on it.
 - Charter decisions (`wiki/decisions/`) are the owner's.
 - Reviewers' settled questions: `config/reviewer-house-rules.md`; reject objections to them.
 - No script writes a model-owned field; the one exception is `tools/ipa_format.py` (periods beside stress marks only, ruling B4 iv).
@@ -35,6 +36,7 @@
 
 ## For the owner
 
-- Latest: `journal/2026-12-31.md`, `journal/2026-12-30.md`, `journal/2026-12-29.md`, `journal/2026-12-28-2.md`, `journal/2026-12-28.md`, `journal/2026-12-27-2.md`, `journal/2026-12-27.md`, `journal/2026-12-26-2.md`, `journal/2026-12-26.md`, digest `journal/digest-2026-12-26.md` (ten entries to sample), `journal/2026-12-25-2.md`, `journal/2026-12-25.md` (four cycles); then `journal/2026-12-24-2.md` (three cycles), `journal/2026-12-24.md` (four cycles); before it `journal/2026-12-23-5.md`.
+- Latest: `journal/2026-12-31-2.md` (sense-link pilot), `journal/2026-12-31.md`, `journal/2026-12-30.md`, `journal/2026-12-29.md`, `journal/2026-12-28-2.md`, `journal/2026-12-28.md`, `journal/2026-12-27-2.md`, `journal/2026-12-27.md`, `journal/2026-12-26-2.md`, `journal/2026-12-26.md`, digest `journal/digest-2026-12-26.md` (ten entries to sample), `journal/2026-12-25-2.md`, `journal/2026-12-25.md` (four cycles); then `journal/2026-12-24-2.md` (three cycles), `journal/2026-12-24.md` (four cycles); before it `journal/2026-12-23-5.md`.
 - Branches `claude/clever-lovelace-5qrgwp`, `-kzib30`, `-7hbkc7`, `-45ucjt`, `-5ygggu`, `-dp1y2z`, `-xh7ck5`, `-eut1i6`, `-vvqbmd`, `-0vk61x`, `-wssxj7`, `-8fmykc`, `-r1dzpr` and `-xjo8pt` are fully merged and can be deleted.
+- **Decision wanted:** the full sense-link pass (about US$37 for all examples), its rule on who writes the choices, and its exception to the 40-entry cap ([note](wiki/notes/sense-links-v1.md)).
 - Question: may `Greece` and `Rome` join the proper names allowed in definitions (`classical-adj`, `classic-n`)? Until then they sit in `explanation`.
