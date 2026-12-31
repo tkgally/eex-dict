@@ -1,10 +1,10 @@
 # NEXT.md — baton (cap 60 lines and 1,000 words; rewrite, don't append; history lives in wiki/log.md)
 
-*Rewritten 2026-12-31: run rdhqfc, cycle 2 (build).*
+*Rewritten 2026-12-31: run rdhqfc, cycle 3 (closure).*
 
 ## State
 
-- 5,681 entries, all `reviewed`; `crossref` phrasal verbs built through `pick-out-phrv`, build queue after `bar-v` (2026-12-31). Unverified: `look-up-to-phrv`, `stand-up-for-phrv` (both). New disputes: `face-up-to-phrv`, `get-down-to-phrv` (both), `call-on-phrv` (both), American `call-for-phrv` (unverified); British `uncomfortable-adj`, `unsure-adj`, `valuable-adj`, `elsewhere-adv`, `primarily-adv`; American `real-adv`; British `url-abbr` (2026-12-29), `owing-to-prep` (both); unverified `come-to-phrv`; American `accelerate-v` disputed (2026-12-30). Site checked 2026-12-28 (79 of 79); closure open, bands 1 and 2 only (A3); `closure` and `family` sources empty; `crossref` now. Digest written 2026-12-26; next due 2027-01-02.
+- 5,693 entries, all `reviewed`; `crossref` phrasal verbs built through `pick-out-phrv`, build queue after `bar-v` (2026-12-31). Unverified: `look-up-to-phrv`, `stand-up-for-phrv` (both). New disputes: `face-up-to-phrv`, `get-down-to-phrv` (both), `call-on-phrv` (both), American `call-for-phrv` (unverified); British `uncomfortable-adj`, `unsure-adj`, `valuable-adj`, `elsewhere-adv`, `primarily-adv`; American `real-adv`; British `url-abbr` (2026-12-29), `owing-to-prep` (both); unverified `come-to-phrv`; American `accelerate-v` disputed (2026-12-30). Site checked 2026-12-28 (79 of 79); closure open, bands 1 and 2 only (A3); `closure` rows with guessed parts of speech are mostly junk (check the word before drafting); `family` empty. Digest written 2026-12-26; next due 2027-01-02.
 - Owner's rulings of 2026-12-16 carried out ([page](wiki/decisions/owner-rulings-2026-12-16.md)). **Queued entry edits now live in `headwords/edits.tsv`** (134 open rows): add rows there, never prose here; a review of an entry takes all its open rows and marks them `done`; a build that creates a slug in a row takes it.
 - Originality checked 2026-12-29 (run 1040): no rewrite; next at run 1060. Reviewer A failed reply: re-run that role (`--roles`).
 
