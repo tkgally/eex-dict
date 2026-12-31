@@ -4343,3 +4343,7 @@ Run 20261231T151548Z-nt9unw, cycle 2. Caps and links clean. Band vote on all 1,3
 ## [2026-12-31] build | twelve common words, from *except* to *project*
 
 Run 20261231T152018Z-nt9unw, cycle 3. Built `except-conj`, `so-that-conj`, `comment-v`, `comment-n`, `dig-v`, `gonna-modal`, `gotta-modal`, `gym-n`, `master-n`, `pizza-n`, `population-n`, `project-n` (band 1; all but *gonna*, *gotta* from queue order). Queue rows for *gonna* and *gotta* changed from verb to modal. Reviewers: 46 issues (11 blocking), 35 applied, 11 rejected. *so that* transcriptions disputed (space-between-words note). Made the missing `entries/gy/` shard by hand. Spend US$0.64.
+
+## [2026-12-31] review | coverage pass, farm to fish
+
+Run 20261231T153211Z-nt9unw, cycle 4, the run's last. Fourteen band-1 entries (`farm-n` to `fish-n`; 1,010 of the pass done). Mostly facts repeated across note fields. Fixed: a health claim (`fat-adj`), an invention claim (`father-n`), invented learner errors (`finger-n`, `final-adj`), *quite a few* listed under "a small number". New: God sense of *father*; phrases *strike fear into*, *few and far between*, *give someone the finger*, *a finger in every pie*, *first and foremost*, *bigger fish to fry*. 139 applied, 12 rejected. Queued `fast-food-n`. One round only: new text had no second reading. Spend US$0.98.
