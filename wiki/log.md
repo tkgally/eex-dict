@@ -4315,3 +4315,7 @@ Run 20261231T034239Z-rdhqfc, cycle 3. Built curl, dig, exclamation, Hinduism, kn
 ## [2026-12-31] review | coverage pass, everywhere to family
 
 Run 20261231T035437Z-rdhqfc, cycle 4, the run's last. Fourteen band-1 entries (`everywhere-adv` to `family-n`; 996 of the pass done). Mostly facts repeated across note fields, dropped with their mirrors. Fixed science claims in examples (`family-n`, `exist-v`), a name outside the list (`except-prep`), clause uses under a preposition. New senses: *extra* (slang, too much), *family* of things. 160 decisions (141 applied, 19 rejected), two rounds. Spend about US$0.98.
+
+## [2026-12-31] experiment | sense links v1
+
+Owner-requested pilot, run 20261231T061353Z-j9u4nv: can a model choose the one sense a word link's pop-up should show? New `tools/link_senses.py` (with tests) lists every sense, phrase, and phrasal verb a word could be and asks a model. On 320 words labelled by hand beforehand, GPT-6.1 Terra was right on 98.8 percent and Gemini 3.8 Flash on 98.4; five cheaper setups reached 90 to 94, Claude Haiku 5.5 54 to 87. The site today shows only the right meaning for 42 percent. A full pass over examples would cost about US$37 with Gemini. "None fits" found true gaps (verbs *skate* and *rock*, noun *well*) and a live error: *come to the party* links to `come-to-phrv`. No entry, site, or pipeline change ([note](notes/sense-links-v1.md)). Prices of `gemini-4-argon` and `deepseek-v4-pro` on OpenRouter are now higher than `config/models.md` says. Spend US$1.59.
