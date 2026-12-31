@@ -4335,3 +4335,7 @@ Owner's second ruling, run 20261231T072628Z-j9u4nv ([sense-links](decisions/sens
 ## [2026-12-31] build | twelve verbs from *barbecue* to *budget*
 
 Run 20261231T150531Z-nt9unw, cycle 1. Built twelve band 3 verbs in queue order (*barbecue*, *bargain*, *bloom*, *boo*, *bookmark*, *brake*, *brand*, *breastfeed*, *bribe*, *brighten*, *broaden*, *budget*). Reviewers raised 44 issues (6 blocking): 40 applied, 6 rejected. *breastfeed* gained a baby sense. Added **breastfed** to the inflection exceptions; placed four back-links by hand. Queued *traitor* and *prospect* from link gaps. Sense links did nothing: the day's reserve was reached. Spend US$0.60.
+
+## [2026-12-31] lint | hundred-and-thirty-fifth pass: band vote on 1,344 words
+
+Run 20261231T151548Z-nt9unw, cycle 2. Caps and links clean. Band vote on all 1,344 `unbanded` rows (US$0.19); 85 wide splits settled, six off the lower median. Back-links: `crossref.py` wrote four entries; six `NO-SENSE` pairs placed by hand; `accommodate-v` needs a housing sense (`edits.tsv`). TYPE-MISMATCH pairs left. Promises report: six, mostly homographs; circular definitions 320, none changed. No reviewer switch-off. Index and notes agree with the pages.
