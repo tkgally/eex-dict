@@ -4303,3 +4303,7 @@ Run 20261230T154230Z-tkwq3v, cycle 4, the run's last. Built considering, given, 
 ## [2026-12-31] review | coverage pass, either to everyone
 
 Run 20261231T030552Z-rdhqfc, cycle 1. Twenty band-1 entries (`either-conj` to `everyone-pron`; 982 of the pass done). Mostly one fact in several note fields, removed. New senses: *had enough* (fed up), *even* before a stronger word, *ever* more and more, *every two weeks*, *every reason*; an *-er* subsense for noun bases; phrases *even as*, *in the event that*, *why ever*, *every so often*, *every once in a while*, *every bit as*, *enough is enough*. Seven re-panelled. 178 decisions (165 applied, 13 rejected). Spend about US$1.59.
+
+## [2026-12-31] build | twelve verbs, appoint to bar
+
+Run 20261231T033226Z-rdhqfc, cycle 2. Built appoint, approximate, arouse, assault, astonish, await, backpack, baffle, balloon, bandage, bankrupt, bar (verbs). Recurring reviewer finds: missing second senses (appoint a time, approximate a figure, assault a place or the senses, balloon with air), participle phrases typed as adverb + verb, wrong *not used in continuous tenses* codes. 79 decisions (73 applied, 6 rejected), two rounds. Back-links placed by hand. Spend about US$0.79.
