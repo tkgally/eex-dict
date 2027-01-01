@@ -337,3 +337,7 @@ The live pairs under 30 percent over twenty or more decisions are the ones alrea
 ## 2026-12-31: hundred-and-thirty-fifth pass, no new switch-offs
 
 `reviewer-a:claude-sonnet-5-5` 0.84 (14979/17854); `grammar-code` 0.53 holds; `inflection` 0.21 stays off. Gemini reviewer B 0.85 (7197/8507); `phrase` 0.20 and `pronunciation` 0.28 stay off; `spelling-or-format` 0.48 is live by the owner's ruling. No family newly under 30 percent.
+
+## 2027-01-01: hundred-and-thirty-sixth pass, no new switch-offs
+
+`reviewer-a:claude-sonnet-5-5` 0.84 (15462/18423); `inflection` 0.21 stays off. Gemini reviewer B 0.85 (7466/8818); `phrase` 0.20 and `pronunciation` 0.28 stay off. No family newly under 30 percent.
