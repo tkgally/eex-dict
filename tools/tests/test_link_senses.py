@@ -314,6 +314,23 @@ class Metering(unittest.TestCase):
             led = json.loads(ledger.read_text())
             self.assertEqual((len(led["calls"]), led["spent_usd"]), (1, 12.0))
 
+    def test_the_first_pass_has_its_own_limit_and_ends_by_itself(self):
+        config = {"max_usd_per_cycle": 1.5, "first_pass_max_usd_per_cycle": 3}
+        with tempfile.TemporaryDirectory() as tmp:
+            ledger = Path(tmp) / "ledger.json"
+            spend = ls.Meter("test", ledger).spend
+            usual = spend.DEFAULT_CAP_USD
+            cap = lambda: json.loads(ledger.read_text())["daily_cap_usd"]       # noqa: E731
+            spend.set_cap(ledger, usual * 2)
+            self.assertEqual(ls.cycle_limit(config, ls.first_pass(spend, ledger)), 3)
+            self.assertFalse(ls.end_first_pass(spend, ledger, True, 0))         # stopped at a limit: entries are left
+            self.assertFalse(ls.end_first_pass(spend, ledger, False, 5000))     # the service failed
+            self.assertEqual(cap(), usual * 2)
+            self.assertTrue(ls.end_first_pass(spend, ledger, False, 3))
+            self.assertEqual(cap(), usual)
+            self.assertFalse(ls.end_first_pass(spend, ledger, False, 0))        # once only
+            self.assertEqual(ls.cycle_limit(config, ls.first_pass(spend, ledger)), 1.5)
+
 
 if __name__ == "__main__":
     unittest.main()

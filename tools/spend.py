@@ -24,6 +24,11 @@ Usage:
         [--tokens-in N] [--tokens-out N] [--run-id R]
         append the billed call and print the new daily total. --run-id
         defaults to the content of .tmp/run-id when present, else "local".
+    python3 tools/spend.py cap 30
+        set the daily cap (the owner's decision only, config/budget.md). The
+        standing cap is DEFAULT_CAP_USD; while the ledger's cap is higher, the
+        first pass of sense links is under way, and tools/link_senses.py puts
+        the standing cap back when that pass is finished.
     python3 tools/spend.py status
         print date, spent, cap, remaining, number of calls and the last 7
         days of history.
@@ -42,7 +47,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_LEDGER = ROOT / "config" / "budget-ledger.json"
-DEFAULT_CAP_USD = 15.0
+DEFAULT_CAP_USD = 15.0   # the standing cap; the ledger holds the cap in force
 DOC = ("OpenRouter spending ledger, see wiki/conventions.md section 5. Written only by "
        "tools/spend.py: 'check --cost' refuses an estimate that would exceed daily_cap_usd "
        "for the current UTC day, 'record --cost' appends the billed usage.cost of a call. "
@@ -190,6 +195,16 @@ def record(path: Path, cost: float, purpose: str, model: str, tokens_in: int = 0
     return ledger
 
 
+def set_cap(path: Path, cap: float, today: str | None = None) -> float:
+    """Set the daily cap in the ledger and return the old one."""
+    if cap <= 0:
+        raise ValueError("the cap must be > 0")
+    ledger, _ = load_ledger(path, today)
+    old, ledger["daily_cap_usd"] = float(ledger["daily_cap_usd"]), money(cap)
+    save_ledger(path, ledger)
+    return old
+
+
 def status_text(ledger: dict) -> str:
     cap = float(ledger["daily_cap_usd"])
     spent = float(ledger["spent_usd"])
@@ -233,6 +248,9 @@ def main(argv=None) -> int:
     p_rec.add_argument("--run-id", default=None,
                        help="run id (default: content of .tmp/run-id, else 'local')")
 
+    p_cap = sub.add_parser("cap", help="set the daily cap (the owner's decision only)")
+    p_cap.add_argument("usd", type=float, help="the new daily cap in USD")
+
     sub.add_parser("status", help="print date, spent, cap, remaining, calls and history")
 
     args = parser.parse_args(argv)
@@ -264,6 +282,13 @@ def main(argv=None) -> int:
         if spent > cap:
             print(f"warning: today's spend ${spent:.6f} is over the ${cap:.2f} cap",
                   file=sys.stderr)
+        return 0
+
+    if args.command == "cap":
+        if args.usd <= 0:
+            parser.error("the cap must be > 0")
+        old = set_cap(args.ledger, args.usd)
+        print(f"daily cap: ${old:.2f} -> ${args.usd:.2f}")
         return 0
 
     if args.command == "status":

@@ -83,6 +83,7 @@ GAP_STATUSES = ("open", "queued", "edit", "no")
 MAX_ITEMS = 60          # words asked about in one call
 PARTICLE_REACH = 6      # how many words after the verb a separated particle may stand
 CHARS_PER_TOKEN = 3.5   # for the cost estimate only
+FIRST_PASS_LEFT = 100   # the first pass is finished when a full pass leaves no more words than this unanswered
 NONE = "none"
 INVALID = "invalid"
 
@@ -924,12 +925,31 @@ def in_threads(work, items, jobs):
         raise errors[0]
 
 
+def first_pass(spend, ledger):
+    """Is the first pass over the existing entries under way?  It is while the owner's raised daily cap is in force."""
+    return float(spend.load_ledger(ledger)[0]["daily_cap_usd"]) > spend.DEFAULT_CAP_USD
+
+
+def cycle_limit(config, under_way):
+    """What one call may spend: more during the first pass."""
+    usual = float(config.get("max_usd_per_cycle", 1.5))
+    return float(config.get("first_pass_max_usd_per_cycle", usual)) if under_way else usual
+
+
+def end_first_pass(spend, ledger, stopped, unanswered):
+    """Put the standing daily cap back once a pass over every entry ran to its end; True when it did."""
+    if stopped or unanswered > FIRST_PASS_LEFT or not first_pass(spend, ledger):
+        return False
+    spend.set_cap(ledger, spend.DEFAULT_CAP_USD)
+    return True
+
+
 def update(args):
     entries = link_words.published_entries()
     config = (eexlib.load_json(eexlib.ROOT / "config" / "routine-config.json").get("sense_links") or {})
-    limit = args.max_usd if args.max_usd is not None else float(config.get("max_usd_per_cycle", 1.5))
     reserve = args.reserve if args.reserve is not None else float(config.get("daily_reserve_usd", 4))
     meter = Meter("sense links")
+    limit = args.max_usd if args.max_usd is not None else cycle_limit(config, first_pass(meter.spend, meter.ledger))
     up = Updater(entries, call=lambda *a, **kw: meter(*a, extra=FLEX, timeout=600, **kw))
     up.linker.index.lemmatizer          # built once, before the threads
     slugs = args.slugs or order(entries)
@@ -979,6 +999,9 @@ def update(args):
         print("stopped: %s" % stop[0])
     print("%d of %d entries have links; %d gap rows open" % (
         sum(links_path(e["slug"]).is_file() for e in entries), len(entries), sum(r["status"] == "open" for r in rows)))
+    if not args.slugs and end_first_pass(meter.spend, meter.ledger, bool(stop), total["unanswered"]):
+        print("FIRST PASS FINISHED: every entry has its links, and the daily cap is back to US$%.2f. Tell the owner, and "
+              "bring config/budget.md and NEXT.md up to date." % meter.spend.DEFAULT_CAP_USD)
     return 0
 
 
