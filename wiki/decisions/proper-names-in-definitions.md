@@ -10,6 +10,8 @@
 
 **Added.** The seven continent names (**Africa**, **Antarctica**, **Asia**, **Australia**, **Europe**, **North America**, **South America**), 2026-11-05, by the owner's ruling ([owner-rulings-2026-11-05](owner-rulings-2026-11-05.md)), answering the open question of 2026-10-10; a definition no longer moves a continent name into its explanation.
 
+**Added.** **Greece** and **Rome**, 2027-01-01, by the owner's ruling, given in a session (*Yes, Greece and Rome may appear in definitions*), answering the open question of 2026-12-22; `classical-adj` and `classic-n` now name them in their definitions.
+
 **What the tools do.** `tools/lint_vocab.py` reads the list and accepts each word of a listed name wherever it meets it in prose, so `--gate` passes a definition that uses one, and `--queue` never queues one as a headword. A name not on the list is still reported. The names are not headwords and get no entries.
 
 **Writing with them.** Use a listed name only where no plain wording is accurate (a religion and its followers, defined by the person it is named after or follows). Keep the definition neutral: what followers believe or follow, not whether it is true.
