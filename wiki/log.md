@@ -4363,3 +4363,7 @@ Run 20270101T031838Z-a7fb7s, cycle 2 (forced: run 1060). Ten sampled fields sear
 ## [2027-01-01] build | twelve verbs, from *bow* to *dump*
 
 Run 20270101T032256Z-a7fb7s, cycle 3. Built `bow-v`, `bully-v`, `carve-v`, `chill-v`, `circulate-v`, `compromise-v`, `convert-v`, `coordinate-v`, `dial-v`, `dive-v`, `drown-v`, `dump-v`. Reviewers: 70 issues (11 blocking), 57 applied, 13 rejected. *compromise your principles* was defined wrongly at first. Three back-links placed by hand. Sense links: 45 more entries; rows in `edits.tsv` for `go-v`, `direct-adj`, `introduce-v`. Queued `bow out`, `carve up`, `chill out`, `press ahead`. Spend US$2.62.
+
+## [2027-01-01] review | coverage pass, fit to glasses
+
+Run 20270101T033536Z-a7fb7s, cycle 4, the run's last. Twenty band-1 entries (`fit-adj` to `glasses-n`; 1,030 of the pass done). Mostly facts repeated across note fields. Added missing senses to `for-prep`, `from-prep`, `forward-adv`, `garage-n`, and idioms under `foot-n`; fixed contradictions in `fun-adj`; removed invented learner errors. The four entries with new senses were read a second time. Sense links: 38 more entries. Next lint pass is due within about four cycles.
