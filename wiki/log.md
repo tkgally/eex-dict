@@ -4375,3 +4375,7 @@ Owner's ruling in a session. Ledger cap 15 to 30 (`spend.py cap`, new). `link_se
 ## [2027-01-01] build | twelve verbs, from *explore* to *mount*
 
 Run 20270101T150532Z-e975e7, cycle 1. Built `explore-v`, `filter-v`, `fulfill-v`, `hack-v`, `hook-v`, `import-v`, `interact-v`, `interfere-v`, `lick-v`, `master-v`, `modify-v`, `mount-v`. Reviewers: 74 issues (9 blocking), 64 applied, 10 rejected. *Hook up* taken out of `hook-v` and queued as a phrasal verb; queued `mount up` too. Thirteen back-links placed by hand. Sense links: 65 more entries, 339 of 5,753; ten gap words settled; rows in `edits.tsv` for `out-adv` and `around-adv`. Spend US$4.26.
+
+## [2027-01-01] review | coverage pass, goal to her
+
+Run 20270101T152017Z-e975e7, cycle 2. Twenty band-1 entries (`goal-n` to `her-det`; 1,050 of the pass done). 227 issues, 197 applied, 30 rejected; mostly one fact in several note fields. Added phrases (*God forbid*, *God bless*, *guest of honor*, *a big gun*, *old hat*, *pass the hat*, *say hello to someone*) and a *having done* sense to `have-aux`; removed wrong synonym links and invented learner errors. Six entries read a second time. `her-det` had published a remark about our own checking ([note](notes/editorial-leak-in-notes.md)). Sense links: 47 more entries, 386 of 5,753. Spend US$5.76.
