@@ -4347,3 +4347,7 @@ Run 20261231T152018Z-nt9unw, cycle 3. Built `except-conj`, `so-that-conj`, `comm
 ## [2026-12-31] review | coverage pass, farm to fish
 
 Run 20261231T153211Z-nt9unw, cycle 4, the run's last. Fourteen band-1 entries (`farm-n` to `fish-n`; 1,010 of the pass done). Mostly facts repeated across note fields. Fixed: a health claim (`fat-adj`), an invention claim (`father-n`), invented learner errors (`finger-n`, `final-adj`), *quite a few* listed under "a small number". New: God sense of *father*; phrases *strike fear into*, *few and far between*, *give someone the finger*, *a finger in every pie*, *first and foremost*, *bigger fish to fry*. 139 applied, 12 rejected. Queued `fast-food-n`. One round only: new text had no second reading. Spend US$0.98.
+
+## [2027-01-01] setup | Greece and Rome allowed in definitions
+
+Owner's ruling in a session. Both added to `proper_names`; `classical-adj` sense 2 and `classic-n` sense 3 now name them in the definition, and the explanations are gone. Two-reviewer pass: 2 issues, 1 applied, 1 rejected. Spend US$0.11.

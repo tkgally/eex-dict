@@ -4,10 +4,11 @@
 
 ## Open
 
-- **Greece and Rome in definitions** (raised 2026-12-22). May both join `proper_names`? *Working assumption:* no; definitions say *the great ancient cultures of southern Europe* and the `explanation` names them (`classical-adj`, `classic-n`).
+None.
 
 ## Answered
 
+- **Greece and Rome in definitions** (raised 2026-12-22). *Answered 2027-01-01 by the owner in a session:* yes; both joined `proper_names` ([proper-names-in-definitions](decisions/proper-names-in-definitions.md)).
 *All seven were answered by the owner on 2026-10-05 (inbox file archived as `inbox/archive/20261005_owner_rulings.txt`).*
 
 - **Continent names in definitions** (raised 2026-10-10). *Answered 2026-11-05 by the owner:* yes; the seven continent names joined `proper_names` ([owner-rulings-2026-11-05](decisions/owner-rulings-2026-11-05.md)).
