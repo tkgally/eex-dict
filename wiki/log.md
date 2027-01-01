@@ -4371,3 +4371,7 @@ Run 20270101T033536Z-a7fb7s, cycle 4, the run's last. Twenty band-1 entries (`fi
 ## [2027-01-01] setup | daily cap US$30 until the sense links are done
 
 Owner's ruling in a session. Ledger cap 15 to 30 (`spend.py cap`, new). `link_senses.py update` may spend US$3 a cycle while the cap is raised (`first_pass_max_usd_per_cycle`), and puts US$15 back by itself when a pass gets through every entry; tests for both. One `update` at the new limit: 50 entries, 10,423 words, none unanswered, US$3.07, a little over two minutes; 275 of 5,741 entries have links, 716,000 words left (about US$210, some ten days). `PROJECT.md` still gives US$15, the standing cap: it is the owner's file. Decision in `sense-links.md`, "Pace".
+
+## [2027-01-01] build | twelve verbs, from *explore* to *mount*
+
+Run 20270101T150532Z-e975e7, cycle 1. Built `explore-v`, `filter-v`, `fulfill-v`, `hack-v`, `hook-v`, `import-v`, `interact-v`, `interfere-v`, `lick-v`, `master-v`, `modify-v`, `mount-v`. Reviewers: 74 issues (9 blocking), 64 applied, 10 rejected. *Hook up* taken out of `hook-v` and queued as a phrasal verb; queued `mount up` too. Thirteen back-links placed by hand. Sense links: 65 more entries, 339 of 5,753; ten gap words settled; rows in `edits.tsv` for `out-adv` and `around-adv`. Spend US$4.26.
