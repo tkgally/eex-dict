@@ -1,6 +1,6 @@
 # NEXT.md — baton (cap 60 lines and 1,000 words; rewrite, don't append; history lives in wiki/log.md)
 
-*Rewritten 2027-01-01: run a7fb7s, cycle 3 (build).*
+*Rewritten 2027-01-01: run a7fb7s, cycle 4 (review), the run's last.*
 
 ## State
 
@@ -11,8 +11,8 @@
 ## Queue (top-down)
 
 0. **The owner's rulings of 2026-10-24** ([status](wiki/decisions/owner-rulings-2026-10-24.md)): C1 audit of mirror links with no note (at most 40 a batch, `crossref.py --missing-senses`), then build, then review (E2).
-0a. **Sense links**, every cycle's wrap-up: `link_senses.py update`, then `gaps` (`routine-prompt.md` section 6). It now covers examples, definitions, collocations, and notes, an entry at a time. First pass: 187 of 5,741 entries with links (2027-01-01); about US$220 and four weeks to go. `so-that-conj` built 2026-12-31. If `have`, `do`, or another common word keeps coming back as a gap, its definition is too narrow: fix the entry first.
-1. **review**: the owner's spot check of 2026-12-16 is finished (all 25). Next: drafts, entry reports, the B1 coverage pass (1,010 done; wrapped, next in slug order after `fish-n`; take only entries last reviewed before 2026-10-24; phrasal verbs skipped; check new senses against subsenses), then backlog by band. Every review takes the entry's open rows in `edits.tsv`.
+0a. **Sense links**, every cycle's wrap-up: `link_senses.py update`, then `gaps` (`routine-prompt.md` section 6). It now covers examples, definitions, collocations, and notes, an entry at a time. First pass: 225 of 5,741 entries with links (2027-01-01); about US$220 and four weeks to go. `so-that-conj` built 2026-12-31. If `have`, `do`, or another common word keeps coming back as a gap, its definition is too narrow: fix the entry first.
+1. **review**: the owner's spot check of 2026-12-16 is finished (all 25). Next: drafts, entry reports, the B1 coverage pass (1,030 done; wrapped, next in slug order after `glasses-n`; take only entries last reviewed before 2026-10-24; phrasal verbs skipped; check new senses against subsenses), then backlog by band. Every review takes the entry's open rows in `edits.tsv`.
 2. **build**: queue order. Hand-claim homographs listed in `edits.tsv` (`-n-2`, `-v-2` rows) when the queue reaches their band. House rules 16 and 18; leave `adaptation.semantic` null unless it names a specific trap; a linking verb plus adjective (*look unhappy*) goes in a `phrase` collocation; phrasal verbs get `separable` codes when next reviewed (B4 i).
 3. **originality**: ask reviewer-b once; save its reply to `.tmp/` before reading it.
 4. **review rejects**: reject B on quotes in examples, phrasal verbs or compounds as senses, hand marks, idioms keyed elsewhere. `verb + adjective` is not a collocation type; *usually passive* is a pattern, not a code. Reviewer A calling `comparative with more` "not a grammar code" or noun modifiers (*peak season*) adjectives: reject.
