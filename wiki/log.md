@@ -4379,3 +4379,7 @@ Run 20270101T150532Z-e975e7, cycle 1. Built `explore-v`, `filter-v`, `fulfill-v`
 ## [2027-01-01] review | coverage pass, goal to her
 
 Run 20270101T152017Z-e975e7, cycle 2. Twenty band-1 entries (`goal-n` to `her-det`; 1,050 of the pass done). 227 issues, 197 applied, 30 rejected; mostly one fact in several note fields. Added phrases (*God forbid*, *God bless*, *guest of honor*, *a big gun*, *old hat*, *pass the hat*, *say hello to someone*) and a *having done* sense to `have-aux`; removed wrong synonym links and invented learner errors. Six entries read a second time. `her-det` had published a remark about our own checking ([note](notes/editorial-leak-in-notes.md)). Sense links: 47 more entries, 386 of 5,753. Spend US$5.76.
+
+## [2027-01-01] lint | hundred-and-thirty-sixth pass
+
+Run 20270101T155242Z-e975e7, cycle 3. Caps and links clean. Back-links written by the tool in three entries; four `NO-SENSE` pairs placed by hand. Claim files pruned. 53 unbanded rows banded by the panel (three wide splits settled at the lower median) and set pending, then one more. Six promised entries lack a queue row, mostly homographs already in `edits.tsv`; queued `butter up`, `double up`. Reviewer precision: no new switch-off. 319 definitions use their own headword and 1,565 one-sided mirror pairs remain, left to reviews. Sense links: 26 more entries, 412 of 5,753. Next lint in about ten cycles.
