@@ -4359,3 +4359,7 @@ Run 20270101T030543Z-a7fb7s, cycle 1. Built `rose-n`, `sandwich-n`, `source-n`, 
 ## [2027-01-01] originality | ten fields checked, no rewrite
 
 Run 20270101T031838Z-a7fb7s, cycle 2 (forced: run 1060). Ten sampled fields searched by exact phrase and put to reviewer B (question about copying); 5 original, 5 generic overlap, none to rewrite. Reviewer B called `fried-adj` copied from Cambridge; search did not confirm it and the five plain words are what any dictionary would write. Next originality check at run 1080. Sense links: 77 more entries (US$2.01); ten gap words settled.
+
+## [2027-01-01] build | twelve verbs, from *bow* to *dump*
+
+Run 20270101T032256Z-a7fb7s, cycle 3. Built `bow-v`, `bully-v`, `carve-v`, `chill-v`, `circulate-v`, `compromise-v`, `convert-v`, `coordinate-v`, `dial-v`, `dive-v`, `drown-v`, `dump-v`. Reviewers: 70 issues (11 blocking), 57 applied, 13 rejected. *compromise your principles* was defined wrongly at first. Three back-links placed by hand. Sense links: 45 more entries; rows in `edits.tsv` for `go-v`, `direct-adj`, `introduce-v`. Queued `bow out`, `carve up`, `chill out`, `press ahead`. Spend US$2.62.
