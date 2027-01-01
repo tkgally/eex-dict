@@ -4383,3 +4383,7 @@ Run 20270101T152017Z-e975e7, cycle 2. Twenty band-1 entries (`goal-n` to `her-de
 ## [2027-01-01] lint | hundred-and-thirty-sixth pass
 
 Run 20270101T155242Z-e975e7, cycle 3. Caps and links clean. Back-links written by the tool in three entries; four `NO-SENSE` pairs placed by hand. Claim files pruned. 53 unbanded rows banded by the panel (three wide splits settled at the lower median) and set pending, then one more. Six promised entries lack a queue row, mostly homographs already in `edits.tsv`; queued `butter up`, `double up`. Reviewer precision: no new switch-off. 319 definitions use their own headword and 1,565 one-sided mirror pairs remain, left to reviews. Sense links: 26 more entries, 412 of 5,753. Next lint in about ten cycles.
+
+## [2027-01-01] build | twelve words, from *fast food* to *scramble*
+
+Run 20270101T155842Z-e975e7, cycle 4, the run's last. Built `fast-food-n`, `export-v`, `pinch-v`, `poke-v`, `project-v`, `pump-v`, `punch-v`, `reckon-v`, `recruit-v`, `renew-v`, `rock-v`, `scramble-v`. Reviewers: 84 issues; idiom-placement objections rejected (keyword rule). *Batteries are renewed* and a photo-*export* example were wrong. Thirteen back-links placed by hand. Rows in `edits.tsv` for `nose-n`, `hole-n`, `iron-n`, `grow-v`, `heavy-adj`; queued `punch out`. Sense links: none this cycle, the daily reserve of US$4 was reached.
