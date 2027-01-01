@@ -63,7 +63,7 @@ One JSON file per entry at `entries/<shard>/<slug>.json`, shaped by `schema/entr
 
 ## 5. Spending
 
-`config/budget-ledger.json`: `{"daily_cap_usd", "date", "spent_usd", "calls": [{"ts", "run_id", "purpose", "model", "cost_usd", "tokens_in", "tokens_out"}], "history": {"YYYY-MM-DD": spent}}`. Only `tools/spend.py` writes it; `check --cost <estimate>` refuses when the estimate would exceed the cap for the current UTC day, `record --cost <actual>` appends the billed amount from the response's `usage.cost`. The key is read from `OPENROUTER_API_KEY` and never written anywhere.
+`config/budget-ledger.json`: `{"daily_cap_usd", "date", "spent_usd", "calls": [{"ts", "run_id", "purpose", "model", "cost_usd", "tokens_in", "tokens_out"}], "history": {"YYYY-MM-DD": spent}}`. Only `tools/spend.py` writes it; `check --cost <estimate>` refuses when the estimate would exceed the cap for the current UTC day, `record --cost <actual>` appends the billed amount from the response's `usage.cost`, `cap` sets the cap. The key is read from `OPENROUTER_API_KEY` and never written anywhere.
 
 ## 6. Metrics, journal, inbox
 

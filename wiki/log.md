@@ -4367,3 +4367,7 @@ Run 20270101T032256Z-a7fb7s, cycle 3. Built `bow-v`, `bully-v`, `carve-v`, `chil
 ## [2027-01-01] review | coverage pass, fit to glasses
 
 Run 20270101T033536Z-a7fb7s, cycle 4, the run's last. Twenty band-1 entries (`fit-adj` to `glasses-n`; 1,030 of the pass done). Mostly facts repeated across note fields. Added missing senses to `for-prep`, `from-prep`, `forward-adv`, `garage-n`, and idioms under `foot-n`; fixed contradictions in `fun-adj`; removed invented learner errors. The four entries with new senses were read a second time. Sense links: 38 more entries. Next lint pass is due within about four cycles.
+
+## [2027-01-01] setup | daily cap US$30 until the sense links are done
+
+Owner's ruling in a session. Ledger cap 15 to 30 (`spend.py cap`, new). `link_senses.py update` may spend US$3 a cycle while the cap is raised (`first_pass_max_usd_per_cycle`), and puts US$15 back by itself when a pass gets through every entry; tests for both. One `update` at the new limit: 50 entries, 10,423 words, none unanswered, US$3.07, a little over two minutes; 275 of 5,741 entries have links, 716,000 words left (about US$210, some ten days). `PROJECT.md` still gives US$15, the standing cap: it is the owner's file. Decision in `sense-links.md`, "Pace".

@@ -96,7 +96,7 @@ Minor issues: fix the clear ones while the entry is open; log them with the same
 
 ## 6. Wrap up
 
-1. `python3 tools/link_senses.py update` (paid, two to three minutes, keeps to its own limits; `wiki/decisions/sense-links.md`), then `python3 tools/link_senses.py gaps`: settle up to ten words (`queue.py add`, a row in `headwords/edits.tsv`, or `no`; then `gaps --set`). Then `python3 tools/metrics.py --mode <mode> --changed <entries created or changed> [--site-build ok|failed]`.
+1. `python3 tools/link_senses.py update` (paid, two to four minutes, keeps to its own limits; `wiki/decisions/sense-links.md`; do what a `FIRST PASS FINISHED` line says), then `python3 tools/link_senses.py gaps`: settle up to ten words (`queue.py add`, a row in `headwords/edits.tsv`, or `no`; then `gaps --set`). Then `python3 tools/metrics.py --mode <mode> --changed <entries created or changed> [--site-build ok|failed]`.
 2. `wiki/index.md` for any page added or changed; one `wiki/log.md` entry (header `## [YYYY-MM-DD] <mode> | <title>`, at most 200 words: what changed, adjudication counts, spend, anything a later run must know).
 3. The local gate, and fix what it reports: `python3 tools/validate.py --gate && python3 tools/check_caps.py && python3 tools/check_links.py && python3 -m unittest discover -s tools/tests -t . && python3 tools/lint_vocab.py --gate --changed && python3 tools/crossref.py --gate`.
 4. Rewrite `NEXT.md` from scratch (State, Queue, Fences, For the owner; sixty lines).
