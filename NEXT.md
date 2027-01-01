@@ -1,17 +1,17 @@
 # NEXT.md — baton (cap 60 lines and 1,000 words; rewrite, don't append; history lives in wiki/log.md)
 
-*Rewritten 2027-01-01: run a7fb7s, cycle 1 (build).*
+*Rewritten 2027-01-01: run a7fb7s, cycle 2 (originality).*
 
 ## State
 
 - 5,729 entries, all `reviewed`; disputed both `so-that-conj`; `crossref` phrasal verbs built through `pick-out-phrv`, build queue after `bounce-v` (2027-01-01). Unverified: `look-up-to-phrv`, `stand-up-for-phrv` (both). New disputes: `face-up-to-phrv`, `get-down-to-phrv` (both), `call-on-phrv` (both), American `call-for-phrv` (unverified); British `uncomfortable-adj`, `unsure-adj`, `valuable-adj`, `elsewhere-adv`, `primarily-adv`; American `real-adv`; British `url-abbr` (2026-12-29), `owing-to-prep` (both); unverified `come-to-phrv`; American `accelerate-v` disputed (2026-12-30). Site checked 2026-12-28 (79 of 79); closure open, bands 1 and 2 only (A3); no rows `unbanded` (vote of 2026-12-31: 1,344 rows, many with guessed parts of speech, so check the word before drafting; `closure` rows with guessed parts of speech are mostly junk); `family` empty. Digest written 2026-12-26; next due 2027-01-02.
 - Owner's rulings of 2026-12-16 carried out ([page](wiki/decisions/owner-rulings-2026-12-16.md)). **Queued entry edits now live in `headwords/edits.tsv`** (144 open rows): add rows there, never prose here; a review of an entry takes all its open rows and marks them `done`; a build that creates a slug in a row takes it.
-- Originality checked 2026-12-29 (run 1040): no rewrite; next at run 1060. Reviewer A failed reply: re-run that role (`--roles`).
+- Originality checked 2027-01-01 (run 1060): no rewrite; next at run 1080. Reviewer A failed reply: re-run that role (`--roles`).
 
 ## Queue (top-down)
 
 0. **The owner's rulings of 2026-10-24** ([status](wiki/decisions/owner-rulings-2026-10-24.md)): C1 audit of mirror links with no note (at most 40 a batch, `crossref.py --missing-senses`), then build, then review (E2).
-0a. **Sense links**, every cycle's wrap-up: `link_senses.py update`, then `gaps` (`routine-prompt.md` section 6). It now covers examples, definitions, collocations, and notes, an entry at a time. First pass: 65 of 5,729 entries with links (2027-01-01); about US$220 and four weeks to go. `so-that-conj` built 2026-12-31. If `have`, `do`, or another common word keeps coming back as a gap, its definition is too narrow: fix the entry first.
+0a. **Sense links**, every cycle's wrap-up: `link_senses.py update`, then `gaps` (`routine-prompt.md` section 6). It now covers examples, definitions, collocations, and notes, an entry at a time. First pass: 142 of 5,729 entries with links (2027-01-01); about US$220 and four weeks to go. `so-that-conj` built 2026-12-31. If `have`, `do`, or another common word keeps coming back as a gap, its definition is too narrow: fix the entry first.
 1. **review**: the owner's spot check of 2026-12-16 is finished (all 25). Next: drafts, entry reports, the B1 coverage pass (1,010 done; wrapped, next in slug order after `fish-n`; take only entries last reviewed before 2026-10-24; phrasal verbs skipped; check new senses against subsenses), then backlog by band. Every review takes the entry's open rows in `edits.tsv`.
 2. **build**: queue order. Hand-claim homographs listed in `edits.tsv` (`-n-2`, `-v-2` rows) when the queue reaches their band. House rules 16 and 18; leave `adaptation.semantic` null unless it names a specific trap; a linking verb plus adjective (*look unhappy*) goes in a `phrase` collocation; phrasal verbs get `separable` codes when next reviewed (B4 i).
 3. **originality**: ask reviewer-b once; save its reply to `.tmp/` before reading it.

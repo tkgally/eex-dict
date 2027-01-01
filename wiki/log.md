@@ -4355,3 +4355,7 @@ Owner's ruling in a session. Both added to `proper_names`; `classical-adj` sense
 ## [2027-01-01] build | twelve words, from *rose* to *bounce*
 
 Run 20270101T030543Z-a7fb7s, cycle 1. Built `rose-n`, `sandwich-n`, `source-n`, `tennis-n`, `zoo-n`, `yeah-interj`, `abuse-v`, `beg-v`, `betray-v`, `blast-v`, `blink-v`, `bounce-v`. Reviewers: 65 issues (15 blocking), 55 applied, 10 rejected. American *yeah* first came back disputed; changed to `jæ` (panel and CMU agree). Five back-links placed by hand. Sense links: 57 more entries; `base-n` and `out-adv` rows in `edits.tsv`. Queued `blast off`, `bounce back`, `bring out`, `armed`. Spend US$2.27.
+
+## [2027-01-01] originality | ten fields checked, no rewrite
+
+Run 20270101T031838Z-a7fb7s, cycle 2 (forced: run 1060). Ten sampled fields searched by exact phrase and put to reviewer B (question about copying); 5 original, 5 generic overlap, none to rewrite. Reviewer B called `fried-adj` copied from Cambridge; search did not confirm it and the five plain words are what any dictionary would write. Next originality check at run 1080. Sense links: 77 more entries (US$2.01); ten gap words settled.
