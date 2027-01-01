@@ -4351,3 +4351,7 @@ Run 20261231T153211Z-nt9unw, cycle 4, the run's last. Fourteen band-1 entries (`
 ## [2027-01-01] setup | Greece and Rome allowed in definitions
 
 Owner's ruling in a session. Both added to `proper_names`; `classical-adj` sense 2 and `classic-n` sense 3 now name them in the definition, and the explanations are gone. Two-reviewer pass: 2 issues, 1 applied, 1 rejected. Spend US$0.11.
+
+## [2027-01-01] build | twelve words, from *rose* to *bounce*
+
+Run 20270101T030543Z-a7fb7s, cycle 1. Built `rose-n`, `sandwich-n`, `source-n`, `tennis-n`, `zoo-n`, `yeah-interj`, `abuse-v`, `beg-v`, `betray-v`, `blast-v`, `blink-v`, `bounce-v`. Reviewers: 65 issues (15 blocking), 55 applied, 10 rejected. American *yeah* first came back disputed; changed to `jæ` (panel and CMU agree). Five back-links placed by hand. Sense links: 57 more entries; `base-n` and `out-adv` rows in `edits.tsv`. Queued `blast off`, `bounce back`, `bring out`, `armed`. Spend US$2.27.
