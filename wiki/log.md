@@ -4403,3 +4403,7 @@ Run 20270102T035314Z-5yl4x3, cycle 3, the run's last (ended on context). Built `
 ## [2027-01-02] review | coverage pass, hungry to instead
 
 Run 20270102T071220Z-f3uzs5, cycle 1. Twenty band-1 entries (`hungry-adj` to `instead-adv`; 1,090 of the pass done). 168 issues, 154 applied, 14 rejected (idioms keyed under other entries; listed codes and patterns). Added to `in-prep` the senses *language or material* and *work or group*; phrases *cut no ice*, *for your information*; `information-n` sense 2 now shows *at Information*, not *the information desk*. Removed weak synonyms and their mirrors (`think-v`, `develop-v`, `enrich-v`, `reform-v` and others). Sense links: 691 of 5,789 entries. Spend so far today US$19.09. Queued `enhance`.
+
+## [2027-01-02] build | twelve nouns, from *adventure* to *behalf*
+
+Run 20270102T073136Z-f3uzs5, cycle 2. Built `adventure-n`, `almond-n`, `aluminum-n`, `ambassador-n`, `architect-n`, `architecture-n`, `arrow-n`, `aspirin-n`, `astronaut-n`, `avocado-n`, `barrel-n`, `behalf-n`. Reviewers: 56 issues, 51 applied, 5 rejected. *Behalf* became two senses (*on behalf of*, *on someone's behalf*) instead of one sense plus duplicate phrases. *Aspirin* disputed both varieties; *aluminum* British unverified. Sense links: 760 of 5,801 entries. Spend so far today US$23.84. Marked the stray queue row `liters` as a duplicate.
