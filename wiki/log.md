@@ -4407,3 +4407,7 @@ Run 20270102T071220Z-f3uzs5, cycle 1. Twenty band-1 entries (`hungry-adj` to `in
 ## [2027-01-02] build | twelve nouns, from *adventure* to *behalf*
 
 Run 20270102T073136Z-f3uzs5, cycle 2. Built `adventure-n`, `almond-n`, `aluminum-n`, `ambassador-n`, `architect-n`, `architecture-n`, `arrow-n`, `aspirin-n`, `astronaut-n`, `avocado-n`, `barrel-n`, `behalf-n`. Reviewers: 56 issues, 51 applied, 5 rejected. *Behalf* became two senses (*on behalf of*, *on someone's behalf*) instead of one sense plus duplicate phrases. *Aspirin* disputed both varieties; *aluminum* British unverified. Sense links: 760 of 5,801 entries. Spend so far today US$23.84. Marked the stray queue row `liters` as a duplicate.
+
+## [2027-01-02] closure | twelve words, from *blast* to *campus*
+
+Run 20270102T074722Z-f3uzs5, cycle 3, the run's last (ended on context). Built `blast-n`, `blog-n`, `bow-n`, `buck-n`, `butt-n`, `butterfly-n`, `cabbage-n`, `cabin-n`, `caffeine-n`, `cage-n`, `camel-n`, `campus-n`. Reviewers: 52 issues, 45 applied, 7 rejected (idioms keyed under other words). The other **bow** (bend; front of a ship) waits as `bow-n-2` in `edits.tsv`; a row for `strong-adj` (*strong demand*). Sense links: 797 of 5,813 entries. Spend today US$26.84.
