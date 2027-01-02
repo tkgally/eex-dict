@@ -4391,3 +4391,7 @@ Run 20270101T155842Z-e975e7, cycle 4, the run's last. Built `fast-food-n`, `expo
 ## [2027-01-02] build | twelve verbs, from *seal* to *subscribe*
 
 Run 20270102T030544Z-5yl4x3, cycle 1. Wrote the weekly digest. Built `seal-v`, `sigh-v`, `ski-v`, `skip-v`, `sneak-v`, `spit-v`, `splash-v`, `sponsor-v`, `stab-v`, `stamp-v`, `steer-v`, `subscribe-v`. Reviewers: 116 issues, 95 applied, 21 rejected (idioms keyed under another word; listed forms such as *spat* need no hand mark). Senses added for protective coatings, skipping stones, and spitting fat; one invented learner error removed. Sense links: 484 of 5,777 entries. Spend so far today US$4.60. Queued `spit up`, `any` adverb. Merged branch `claude/clever-lovelace-e975e7` recorded for pruning.
+
+## [2027-01-02] review | coverage pass, her to hundred
+
+Run 20270102T032516Z-5yl4x3, cycle 2. Twenty band-1 entries (`her-pron` to `hundred-num`; 1,070 of the pass done). About 210 issues, mostly applied: one fact held in several note fields, and wrong synonym links. Added a *block from view* sense to `hide-v`, a question sense to `however-adv`, phrases *not herself*, *not himself*, *to herself*, *to himself*. Rejected: hand marks on listed forms (*hid*), noun senses on `hundred-num`, idioms keyed elsewhere. Sense links: 549 of 5,777 entries. Queued `hide out`, `hard drive`, `hard copy`.

@@ -47,7 +47,7 @@
     "currency": [],
     "attitude": []
   },
-  "core_idea": "To hide is to keep someone or something where others cannot see, find, or know about it.",
+  "core_idea": "To **hide** is to put, keep, or be where others cannot see, find, or know about someone or something.",
   "senses": [
     {
       "n": 1,
@@ -84,9 +84,9 @@
           "pattern": "verb + object"
         },
         {
-          "text": "The house was hidden behind tall trees.",
-          "note": "passive",
-          "pattern": "verb + object"
+          "text": "Someone had hidden the presents in the closet.",
+          "note": null,
+          "pattern": "verb + object + preposition + object"
         },
         {
           "text": "He hid the letter from his wife.",
@@ -127,10 +127,6 @@
       "synonyms": [
         {
           "slug": "conceal-v",
-          "note": null
-        },
-        {
-          "slug": "bury-v",
           "note": null
         }
       ],
@@ -220,8 +216,63 @@
     },
     {
       "n": 3,
+      "signpost": "block from view",
+      "definition": "be in front of something so that it cannot be seen",
+      "explanation": null,
+      "grammar": {
+        "countability": null,
+        "transitivity": "transitive",
+        "codes": [],
+        "patterns": [
+          "verb + object"
+        ]
+      },
+      "labels": {
+        "register": [],
+        "region": [],
+        "domain": [],
+        "currency": [],
+        "attitude": []
+      },
+      "pronunciation": null,
+      "examples": [
+        {
+          "text": "The clouds hid the sun.",
+          "note": null,
+          "pattern": "verb + object"
+        },
+        {
+          "text": "The house was hidden behind tall trees.",
+          "note": null,
+          "pattern": null
+        }
+      ],
+      "collocations": [
+        {
+          "type": "verb + noun",
+          "items": [
+            "hide the view",
+            "hide the sun"
+          ]
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "compare": [],
+      "subsenses": [],
+      "adaptation": {
+        "semantic": null,
+        "grammar": null,
+        "culture": null,
+        "false_friends": null,
+        "pronunciation": null
+      },
+      "l1": {}
+    },
+    {
+      "n": 4,
       "signpost": "keep secret",
-      "definition": "not let other people know your feelings, the truth, or a fact",
+      "definition": "keep your feelings, the truth, or a fact secret from other people",
       "explanation": null,
       "grammar": {
         "countability": null,
@@ -318,11 +369,6 @@
   "usage_note": null,
   "learner_errors": [
     {
-      "incorrect": "The children hided in the garden.",
-      "correct": "The children hid in the garden.",
-      "note": "**Hide** is irregular: the past tense is **hid** and the past participle is **hidden**."
-    },
-    {
       "incorrect": "She hid me the truth.",
       "correct": "She hid the truth from me.",
       "note": "The person who must not know comes after **from**: *hide something from someone*."
@@ -335,12 +381,12 @@
     "grammar": null,
     "culture": null,
     "false_friends": null,
-    "pronunciation": "\"hide\": the vowel changes in the past forms. **Hide** rhymes with **ride**, but **hid** and **hidden** have the short **i** of **sit**."
+    "pronunciation": null
   },
   "l1": {},
   "provenance": {
     "created": "2026-09-26T00:45:54Z",
-    "modified": "2026-11-01T19:05:39Z",
+    "modified": "2027-01-02T03:46:39Z",
     "drafted_by": "anthropic/claude-sonnet-5",
     "run_id": "20260926T004257Z-f05pzl",
     "reviews": [
@@ -383,6 +429,26 @@
         "ok": 41,
         "issues": 2,
         "blocking": 0
+      },
+      {
+        "run_id": "20270102T032516Z-5yl4x3",
+        "role": "reviewer-a",
+        "model": "claude-cli/claude-sonnet-5-5",
+        "date": "2027-01-02",
+        "file": "reviews/20270102T032516Z-5yl4x3/hide-v.json",
+        "ok": 37,
+        "issues": 10,
+        "blocking": 1
+      },
+      {
+        "run_id": "20270102T032516Z-5yl4x3",
+        "role": "reviewer-b",
+        "model": "google/gemini-4-argon",
+        "date": "2027-01-02",
+        "file": "reviews/20270102T032516Z-5yl4x3/hide-v.json",
+        "ok": 39,
+        "issues": 10,
+        "blocking": 2
       }
     ],
     "status": "reviewed",
