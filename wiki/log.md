@@ -4395,3 +4395,7 @@ Run 20270102T030544Z-5yl4x3, cycle 1. Wrote the weekly digest. Built `seal-v`, `
 ## [2027-01-02] review | coverage pass, her to hundred
 
 Run 20270102T032516Z-5yl4x3, cycle 2. Twenty band-1 entries (`her-pron` to `hundred-num`; 1,070 of the pass done). About 210 issues, mostly applied: one fact held in several note fields, and wrong synonym links. Added a *block from view* sense to `hide-v`, a question sense to `however-adv`, phrases *not herself*, *not himself*, *to herself*, *to himself*. Rejected: hand marks on listed forms (*hid*), noun senses on `hundred-num`, idioms keyed elsewhere. Sense links: 549 of 5,777 entries. Queued `hide out`, `hard drive`, `hard copy`.
+
+## [2027-01-02] build | twelve words, from *suck* to *addict*
+
+Run 20270102T035314Z-5yl4x3, cycle 3, the run's last (ended on context). Built `suck-v`, `surf-v`, `swing-v`, `transfer-v`, `transform-v`, `trigger-v`, `whistle-v`, `yawn-v`, `abuse-n`, `accommodation-n`, `ace-n`, `addict-n`. Reviewers: 93 issues, 88 applied, 5 rejected. *Accommodation* now leads with the American plural; *whistle* gained a bird sense and *transfer* a phone-call sense. Added `transfer` to the doubling list (**transfered** was generated). Four back-links placed by hand. Sense links: 628 of 5,789 entries. Queued `suck up`, `swing by`. Spend today US$14.20.
