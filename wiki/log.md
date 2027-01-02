@@ -4411,3 +4411,7 @@ Run 20270102T073136Z-f3uzs5, cycle 2. Built `adventure-n`, `almond-n`, `aluminum
 ## [2027-01-02] closure | twelve words, from *blast* to *campus*
 
 Run 20270102T074722Z-f3uzs5, cycle 3, the run's last (ended on context). Built `blast-n`, `blog-n`, `bow-n`, `buck-n`, `butt-n`, `butterfly-n`, `cabbage-n`, `cabin-n`, `caffeine-n`, `cage-n`, `camel-n`, `campus-n`. Reviewers: 52 issues, 45 applied, 7 rejected (idioms keyed under other words). The other **bow** (bend; front of a ship) waits as `bow-n-2` in `edits.tsv`; a row for `strong-adj` (*strong demand*). Sense links: 797 of 5,813 entries. Spend today US$26.84.
+
+## [2027-01-03] build | twelve nouns, from *best* to *chalk*
+
+Run 20270102T150543Z-2wlxhb, cycle 1. Built `best-n`, `bully-n`, `bullying-n`, `captain-n`, `carbon-n`, `cargo-n`, `casino-n`, `catalog-n`, `cellphone-n`, `cement-n`, `chairman-n`, `chalk-n`; moved *make the best of a bad job* from `job-n` to `best-n`. Reviewers: 90 issues, 80 applied, 10 rejected. Rewrote science claims in `carbon-n` examples. `to the best of my knowledge` stays under `knowledge-n`. Settled eight gap words; new edit row for `give-v`. Sense links: none this cycle (the reserve of US$4 was reached). Spend so far today US$27.57.
