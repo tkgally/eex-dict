@@ -47,7 +47,7 @@
     "currency": [],
     "attitude": []
   },
-  "core_idea": "To imagine is to make a picture or an idea in your mind of something that you cannot see, or that may not be true.",
+  "core_idea": "To imagine is to make a picture or an idea in your mind, often of something that is not there or not true, or to think that something is probably so.",
   "senses": [
     {
       "n": 1,
@@ -62,7 +62,8 @@
           "verb + object",
           "verb + -ing form",
           "verb + wh-clause",
-          "verb + object + -ing form"
+          "verb + object + -ing form",
+          "verb + that-clause"
         ]
       },
       "labels": {
@@ -90,9 +91,9 @@
           "pattern": "verb + wh-clause"
         },
         {
-          "text": "Try to imagine yourself lying on a quiet beach.",
+          "text": "Imagine that you are the only person on the island.",
           "note": null,
-          "pattern": "verb + object + -ing form"
+          "pattern": "verb + that-clause"
         }
       ],
       "collocations": [
@@ -120,10 +121,6 @@
         },
         {
           "slug": "dream-v",
-          "note": null
-        },
-        {
-          "slug": "think-v",
           "note": null
         }
       ],
@@ -319,7 +316,7 @@
   "l1": {},
   "provenance": {
     "created": "2026-09-26T06:46:00Z",
-    "modified": "2026-10-04T16:55:00Z",
+    "modified": "2027-01-02T07:25:30Z",
     "drafted_by": "anthropic/claude-sonnet-5",
     "run_id": "20260926T064312Z-c2ms4g",
     "reviews": [
@@ -361,6 +358,26 @@
         "file": "reviews/20261002T130113Z-cjp1fw/imagine-v.json",
         "ok": 42,
         "issues": 1,
+        "blocking": 0
+      },
+      {
+        "run_id": "20270102T071220Z-f3uzs5",
+        "role": "reviewer-a",
+        "model": "claude-cli/claude-sonnet-5-5",
+        "date": "2027-01-02",
+        "file": "reviews/20270102T071220Z-f3uzs5/imagine-v.json",
+        "ok": 42,
+        "issues": 3,
+        "blocking": 1
+      },
+      {
+        "run_id": "20270102T071220Z-f3uzs5",
+        "role": "reviewer-b",
+        "model": "google/gemini-4-argon",
+        "date": "2027-01-02",
+        "file": "reviews/20270102T071220Z-f3uzs5/imagine-v.json",
+        "ok": 45,
+        "issues": 0,
         "blocking": 0
       }
     ],

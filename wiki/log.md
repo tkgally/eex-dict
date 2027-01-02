@@ -4399,3 +4399,7 @@ Run 20270102T032516Z-5yl4x3, cycle 2. Twenty band-1 entries (`her-pron` to `hund
 ## [2027-01-02] build | twelve words, from *suck* to *addict*
 
 Run 20270102T035314Z-5yl4x3, cycle 3, the run's last (ended on context). Built `suck-v`, `surf-v`, `swing-v`, `transfer-v`, `transform-v`, `trigger-v`, `whistle-v`, `yawn-v`, `abuse-n`, `accommodation-n`, `ace-n`, `addict-n`. Reviewers: 93 issues, 88 applied, 5 rejected. *Accommodation* now leads with the American plural; *whistle* gained a bird sense and *transfer* a phone-call sense. Added `transfer` to the doubling list (**transfered** was generated). Four back-links placed by hand. Sense links: 628 of 5,789 entries. Queued `suck up`, `swing by`. Spend today US$14.20.
+
+## [2027-01-02] review | coverage pass, hungry to instead
+
+Run 20270102T071220Z-f3uzs5, cycle 1. Twenty band-1 entries (`hungry-adj` to `instead-adv`; 1,090 of the pass done). 168 issues, 154 applied, 14 rejected (idioms keyed under other entries; listed codes and patterns). Added to `in-prep` the senses *language or material* and *work or group*; phrases *cut no ice*, *for your information*; `information-n` sense 2 now shows *at Information*, not *the information desk*. Removed weak synonyms and their mirrors (`think-v`, `develop-v`, `enrich-v`, `reform-v` and others). Sense links: 691 of 5,789 entries. Spend so far today US$19.09. Queued `enhance`.
