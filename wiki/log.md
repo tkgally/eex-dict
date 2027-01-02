@@ -4412,10 +4412,10 @@ Run 20270102T073136Z-f3uzs5, cycle 2. Built `adventure-n`, `almond-n`, `aluminum
 
 Run 20270102T074722Z-f3uzs5, cycle 3, the run's last (ended on context). Built `blast-n`, `blog-n`, `bow-n`, `buck-n`, `butt-n`, `butterfly-n`, `cabbage-n`, `cabin-n`, `caffeine-n`, `cage-n`, `camel-n`, `campus-n`. Reviewers: 52 issues, 45 applied, 7 rejected (idioms keyed under other words). The other **bow** (bend; front of a ship) waits as `bow-n-2` in `edits.tsv`; a row for `strong-adj` (*strong demand*). Sense links: 797 of 5,813 entries. Spend today US$26.84.
 
-## [2027-01-03] build | twelve nouns, from *best* to *chalk*
+## [2027-01-02] build | twelve nouns, from *best* to *chalk*
 
 Run 20270102T150543Z-2wlxhb, cycle 1. Built `best-n`, `bully-n`, `bullying-n`, `captain-n`, `carbon-n`, `cargo-n`, `casino-n`, `catalog-n`, `cellphone-n`, `cement-n`, `chairman-n`, `chalk-n`; moved *make the best of a bad job* from `job-n` to `best-n`. Reviewers: 90 issues, 80 applied, 10 rejected. Rewrote science claims in `carbon-n` examples. `to the best of my knowledge` stays under `knowledge-n`. Settled eight gap words; new edit row for `give-v`. Sense links: none this cycle (the reserve of US$4 was reached). Spend so far today US$27.57.
 
-## [2027-01-03] review | coverage pass, interested to kind
+## [2027-01-02] review | coverage pass, interested to kind
 
 Run 20270102T151835Z-2wlxhb, cycle 2, the run's last (ended on context). Fourteen band-1 entries (`interested-adj` to `kind-n`; 1,104 of the pass done). Reviewers: 126 issues, 119 applied, 7 rejected. New senses: `internet-n` *connection*, `iron-n` *in food*; `invite-v` sense 2 is now asking for questions or comments; phrases *pump iron* (edit row closed), *an iron will*, *in itself*, *of its kind*. Removed loose synonyms and antonyms and their mirrors, and duplicated notes. Sense links: none (reserve reached). Spend today US$28.49.
