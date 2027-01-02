@@ -4387,3 +4387,7 @@ Run 20270101T155242Z-e975e7, cycle 3. Caps and links clean. Back-links written b
 ## [2027-01-01] build | twelve words, from *fast food* to *scramble*
 
 Run 20270101T155842Z-e975e7, cycle 4, the run's last. Built `fast-food-n`, `export-v`, `pinch-v`, `poke-v`, `project-v`, `pump-v`, `punch-v`, `reckon-v`, `recruit-v`, `renew-v`, `rock-v`, `scramble-v`. Reviewers: 84 issues; idiom-placement objections rejected (keyword rule). *Batteries are renewed* and a photo-*export* example were wrong. Thirteen back-links placed by hand. Rows in `edits.tsv` for `nose-n`, `hole-n`, `iron-n`, `grow-v`, `heavy-adj`; queued `punch out`. Sense links: none this cycle, the daily reserve of US$4 was reached.
+
+## [2027-01-02] build | twelve verbs, from *seal* to *subscribe*
+
+Run 20270102T030544Z-5yl4x3, cycle 1. Wrote the weekly digest. Built `seal-v`, `sigh-v`, `ski-v`, `skip-v`, `sneak-v`, `spit-v`, `splash-v`, `sponsor-v`, `stab-v`, `stamp-v`, `steer-v`, `subscribe-v`. Reviewers: 116 issues, 95 applied, 21 rejected (idioms keyed under another word; listed forms such as *spat* need no hand mark). Senses added for protective coatings, skipping stones, and spitting fat; one invented learner error removed. Sense links: 484 of 5,777 entries. Spend so far today US$4.60. Queued `spit up`, `any` adverb. Merged branch `claude/clever-lovelace-e975e7` recorded for pruning.
